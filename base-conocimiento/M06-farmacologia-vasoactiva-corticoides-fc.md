@@ -2,7 +2,7 @@
 id: M06
 titulo: "Farmacología Vasoactiva, Inotrópicos, Betabloqueantes y Corticoides"
 subtitulo: "Conversión base/sal, VASSPR 2026, TRICYCLE, Dubin 2024, De Backer 2024, Weibel 2026, FluDReSS y VICTORY 2026"
-ultima_actualizacion: 2026-11-25
+ultima_actualizacion: 2026-11-30
 piloto_fase2: false
 fuentes_nlm:
   - "Farmacoterapia y manejo hemodinamico"
@@ -69,7 +69,11 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
   - **VASSPR 2026 (Peltan et al., *JAMA* 2026):** comparó inicio temprano ($0{,}1\ \mu\text{g/kg/min}$ de noradrenalina) frente a inicio tardío ($0{,}4\ \mu\text{g/kg/min}$); resultó neutro en el desenlace primario (**$31{,}8\%$ vs $33{,}0\%$**).
   - **2.º Consenso Suizo de Vasopresina (2025):** acuñó la regla pragmática ***"earlier in, slower out"***: considerar vasopresina sin esperar dosis extremas de NA (umbral orientativo **$\ge 0{,}20\ \mu\text{g/kg/min}$** de dosis estandarizada, especialmente si hay taquicardia/FA, disfunción renal incipiente o requerimiento creciente), y realizar un **destete lento escalonado (*step-down taper*)**.
   - **Orden de destete (DOVSS — Jeon 2018; Musallam 2018; 2nd Swiss Consensus 2025):** suspender vasopresina antes que noradrenalina duplica la incidencia de hipotensión de rebote frente a descender primero la noradrenalina hasta dosis bajas y luego retirar vasopresina lentamente. *(Corrección de auditoría Ítem #8d: este dato proviene de DOVSS/Musallam/Swiss Consensus 2025, no de guías ESICM 2025).*
-- **Fenómeno "piso sin techo" y pérdida de ventana (Wieruszewski et al. 2026 — TRICYCLE):** observó que en práctica real el rescate con vasopresina/angiotensina II suele demorarse hasta una mediana de **$0{,}39\ \mu\text{g/kg/min}$** de NA ("floor without ceiling"), pero rebasar **$> 0{,}25\ \mu\text{g/kg/min}$** antes de añadir un segundo mecanismo atenúa el beneficio incremental tanto de vasopresina como de angiotensina II.
+- **TRICYCLE (Kalamar et al., *Crit Care* 2026;30:508, `PMID 42827265`, fase II, $n = 79$):** angiotensina II + vasopresina + noradrenalina **desde el inicio** frente al esquema escalonado clásico, en shock séptico con noradrenalina base $\ge 0{,}15\ \mu\text{g/kg/min}$ e índice cardíaco $> 2{,}3$.
+  - **Primario (un biomarcador):** la renina plasmática bajó más rápido, **$-2{,}61\%$/h vs $-1{,}67\%$/h** ($p = 0{,}015$). También lactato ($-1{,}53$ vs $-1{,}01\%$/h), ΔSOFA a 72 h ($-3$ vs $0$) y taquiarritmias (**$15{,}6\%$ vs $68{,}6\%$**).
+  - **Mortalidad sin diferencia significativa:** en UTI $26{,}3\%$ vs $41{,}5\%$ (RR $0{,}635$; IC95% $0{,}33\text{–}1{,}21$) y a 28 d $36{,}8\%$ vs $46{,}3\%$ (RR $0{,}795$; IC95% $0{,}47\text{–}1{,}35$). La noradrenalina equivalente bajó más rápido en las primeras 24 h ($-6{,}87$ vs $-3{,}03\%$/h, análisis no prespecificado), pero **a las 72 h fue igual** ($p = 0{,}47$).
+  - *Lectura crítica R3:* el brazo de intervención partió con renina ($203{,}6$ vs $66{,}7\text{ mU/L}$), lactato y SOFA más altos, así que parte de la caída más rápida puede ser regresión a la media. Con pendientes aleatorias por paciente, la diferencia de renina deja de ser significativa. Médicos tratantes sin cegar, datos de arritmias faltantes en 12 pacientes y una noradrenalina equivalente basal de $0{,}35\text{–}0{,}39\ \mu\text{g/kg/min}$. Es una hipótesis para un trial grande, no una conducta. Texto completo leído, sin el apéndice.
+- **"Piso sin techo" (carta de Wieruszewski y Khanna sobre TRICYCLE, *Crit Care* 2026;30:516, DOI 10.1186/s13054-026-06378-y):** señala que TRICYCLE exigió noradrenalina equivalente $\ge 0{,}15$ **sin techo** y que sus pacientes entraron con una mediana de $0{,}35\text{–}0{,}39\ \mu\text{g/kg/min}$, es decir, una población más de rescate que "precoz". Para sostenerlo cita que el beneficio de sumar un segundo mecanismo se atenúa al subir la dosis de fondo (por ejemplo, el post-hoc de ATHOS-3: beneficio en supervivencia a 28 d solo si la angiotensina II se iniciaba con NEE $\le 0{,}25$). **Ese gradiente no sale de TRICYCLE:** viene de literatura observacional y post-hoc que la carta cita. Es una carta de opinión, de autores que defienden la hipótesis multimodal precoz.
 - **Angiotensina II, Selepresina, Epinefrina y Dopamina:**
   - **ATHOS-3:** restauró PAM en shock vasodilatador resistente a catecolaminas con señal adicional de recuperación renal en subgrupo con LRA estadio 3 dialítica ([M10](#module-M10)).
   - **SEPSIS-ACT (selepresina):** negativa en días libres de soporte y mortalidad.
@@ -182,12 +186,13 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 2. **Caso 2 — "Paciente obeso de 145 kg con '0,45 µg/kg/min' de noradrenalina: tiene shock refractario extremo, sumemos corticoides, azul de metileno y angiotensina II":** La farmacia entrega ampollas de bitartrato monohidrato ($2:1$) y el médico indexó por $145\text{ kg}$ reales cuando su peso ideal es $70\text{ kg}$.
    - *Error oculto:* $0{,}45$ bitartrato $= 0{,}225$ base nominal; además el peso real duplica al ideal (sesgo Severino 2026 $-14{,}5\%$ a $-26\%$ y sobreestimación aparente de dosis total absoluta).
 
-### 5.3 Flashcards de repaso rápido (5 tarjetas)
+### 5.3 Flashcards de repaso rápido (6 tarjetas)
 1. **¿Cómo se convierte noradrenalina bitartrato monohidrato, tartrato/bitartrato anhidro y HCl a NE base?** → Dividir por **$2{,}00$**, **$1{,}89$** y **$1{,}22$**, respectivamente (SOFA-2 / Ítem #11).
-2. **¿Qué mostró VASSPR 2026 sobre iniciar vasopresina a 0,1 vs 0,4 µg/kg/min de NA?** → Resultado neutro ($31{,}8\%$ vs $33{,}0\%$); **TRICYCLE (Wieruszewski 2026)** mostró además que rebasar $0{,}25$ atenúa el rescate.
+2. **¿Qué mostró VASSPR 2026 sobre iniciar vasopresina a 0,1 vs 0,4 µg/kg/min de NA?** → Resultado neutro ($31{,}8\%$ vs $33{,}0\%$). La carta de **Wieruszewski y Khanna** sobre TRICYCLE recuerda, con datos observacionales y del post-hoc de ATHOS-3, que el beneficio de sumar un segundo mecanismo se atenúa por encima de unos $0{,}25\ \mu\text{g/kg/min}$ de noradrenalina equivalente.
 3. **¿Qué ocurre con la dobutamina $> 5\ \mu\text{g/kg/min}$ según Dubin 2024?** → $66\%$ taquifilaxia a $72\text{ h}$, $43\%$ caída de PAM, $48\%$ disfunción diastólica y $22\%$ LVOTO.
 4. **¿Qué hallaron Weibel 2026 y FluDReSS 2024 sobre corticoides/fludrocortisona?** → $90\%$ de 42 RS de corticoides tuvieron AMSTAR-2 críticamente baja (**Weibel**); $97\%$ de shock séptico mostró absorción enteral errática de fludrocortisona (**FluDReSS**).
 5. **¿Qué demostró VICTORY 2026 sobre Vitamina C en grandes quemados?** → **Daño significativo ($\text{HR/RR } 1{,}96$)**, clausurando la terapia metabólica con vitamina C IV en dosis altas.
+6. **¿Qué mostró TRICYCLE (Kalamar 2026)?** → Fase II, $n = 79$: angiotensina II + vasopresina + noradrenalina desde el inicio bajaron la renina más rápido ($-2{,}61$ vs $-1{,}67\%$/h) y redujeron las taquiarritmias ($15{,}6\%$ vs $68{,}6\%$), pero la mortalidad no difirió (RR $0{,}635$; IC95% $0{,}33\text{–}1{,}21$). Primario sustituto: genera hipótesis, no conducta (`PMID 42827265`).
 
 ---
 
@@ -195,7 +200,7 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 
 1. **Wendel-Garcia / Severino et al.** Actual vs ideal body weight norepinephrine dosing bias ($-14.5\%$ to $-26\%$, $n=10.246$). *Anesthesiology*. 2026.
 2. **Peltan ID et al. (VASSPR Trial).** Early vs delayed vasopressin in septic shock ($31.8\%$ vs $33.0\%$). *JAMA*. 2026.
-3. **2nd Swiss Vasopressin Consensus (2025); Wieruszewski PM et al. (TRICYCLE, 2026); Jeon K et al. (DOVSS 2018); Musallam A et al. (2018).**
+3. **2nd Swiss Vasopressin Consensus (2025); Jeon K et al. (DOVSS 2018); Musallam A et al. (2018).** *(Corrección de auditoría Ítem #18: antes figuraba aquí «Wieruszewski PM et al. (TRICYCLE, 2026)»; ver los ítems 11 y 12.)*
 4. **Cohen et al.** Methylene blue vs hydroxocobalamin in refractory vasoplegia. 2026. `PMID 42565679`.
 5. **Dubin A et al.** Stereoisomeric pharmacology and adverse hemodynamic effects of dobutamine in sepsis. 2024.
 6. **Gordon AC et al. (LeoPARDS, *NEJM* 2016); Rodríguez et al. (Levosimendan meta-analysis + TSA $31\text{–}40\%$, 2025).**
@@ -204,8 +209,11 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 9. **Venkatesh B (ADRENAL, *NEJM* 2018); Annane D (APROCCHSS, *NEJM* 2018; 2025); Pirracchio R et al. (*NEJM Evid* 2023); Teja B (2024); FluDReSS Investigators (2024).**
 9b. **Donaldson 2025** (HC y TRR), *JAMA Netw Open*, `PMID 40423970`; **Khan 2026** (continua vs intermitente), `PMID 41678431`; **Meersseman 2025** (cirróticos), `PMID 40757786`; **Lai 2024** (red bayesiana), *Crit Care Med*, `PMID 38156911`; **Sun 2026** (HC+FC vs HC), `PMID 41756379`; **Lock 2023**, `PMID 37026172`; **Deng 2024** (HAT), `PMID 38870923`; **Marik 2017**, *Chest*, `PMID 27940189`; **CEMVIS** (vitamina C), *Crit Care* 2026, `PMID 43053147`. Fuente: búsqueda propia *Corticoides en sepsis — HC, HC+FC y HAT (2026-11)*, cifras solo de abstracts.
 10. **VICTORY Trial Investigators.** High-dose intravenous vitamin C in severe burns ($\text{HR/RR } 1.96$). 2026. `PMID 42267875`.
+11. **Kalamar Ž, Landoni G, Gorenjak M, et al.** Early multimodal vasopressor strategy in septic shock: results of the TRICYCLE randomized controlled trial. *Crit Care*. 2026;30:508. DOI 10.1186/s13054-026-06323-z. `PMID 42827265`. *(Nota de auditoría 2026-11-30: texto completo leído, sin el apéndice suplementario.)*
+12. **Wieruszewski PM, Khanna AK.** Clinical trials testing early multimodal vasopressor therapy require a dose ceiling, not a dose floor. *Crit Care*. 2026;30:516. DOI 10.1186/s13054-026-06378-y. *(Carta que comenta el ítem 11; los datos que cita de ATHOS-3 y de cohortes observacionales no se verificaron contra sus fuentes.)*
 
 ### Registro de correcciones de auditoría (`00-matriz-fuentes.md`)
 - **Ítem #8d:** Corregida atribución del orden de retirada vasopresina/noradrenalina hacia **DOVSS / Musallam 2018 / 2nd Swiss Consensus 2025** (no ESICM 2025).
 - **Ítem #11:** Incorporada tabla exacta de conversión base/sales de noradrenalina (`1 : 2,00 : 1,89 : 1,22`) y el sesgo de peso real en obesidad (**Severino/Wendel-Garcia 2026**).
 - **Ítem #13 & #15:** Documentado **Weibel 2026** ($90\%$ AMSTAR-2 críticamente baja), **FluDReSS 2024** ($97\%$ errática), **VICTORY 2026** ($\text{HR } 1{,}96$) y descartados como fuentes los archivos `vasopresina vs nora en sepsis.pdf` e `hidrocortisona 1.pdf`.
+- **Ítem #18:** Corregida la atribución de **TRICYCLE**: es el RCT fase II de **Kalamar et al.** (*Crit Care* 2026;30:508, `PMID 42827265`), no de Wieruszewski, que firma solo una carta que lo comenta. El «piso sin techo», la mediana de $0{,}39\ \mu\text{g/kg/min}$ y el umbral de $0{,}25$ **no** son hallazgos de TRICYCLE ni de una cohorte de práctica real: $0{,}35\text{–}0{,}39$ es la noradrenalina equivalente basal del propio trial, y el $0{,}25$ viene del post-hoc de ATHOS-3 y de datos observacionales que cita la carta. Se agregó TRICYCLE a §2.2 con sus resultados y su lectura crítica, más una flashcard (6) y las referencias 11 y 12.

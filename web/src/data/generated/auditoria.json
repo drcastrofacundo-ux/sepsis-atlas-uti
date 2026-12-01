@@ -161,5 +161,14 @@
     "modulos": [
       "M05"
     ]
+  },
+  {
+    "numero": 18,
+    "fuenteError": "`M06` §2.2, flashcard 2 y referencia 3 (atribución de **TRICYCLE**)",
+    "afirmacionErronea": "TRICYCLE figuraba como trabajo de **Wieruszewski 2026** que \"observó en práctica real\" una mediana de 0,39 µg/kg/min y que rebasar 0,25 atenúa el beneficio",
+    "correccionVerificada": "**TRICYCLE** es el RCT fase II de **Kalamar et al.** (*Crit Care* 2026;30:508, `PMID 42827265`, n=79; primario renina −2,61 vs −1,67 %/h, p=0,015; mortalidad en UTI 26,3% vs 41,5%, RR 0,635, IC95% 0,33–1,21, sin significancia). **Wieruszewski y Khanna** firman solo una carta (*Crit Care* 2026;30:516) que lo comenta: 0,35–0,39 es la NEE basal del propio trial y el umbral 0,25 viene del post-hoc de ATHOS-3 y de datos observacionales que la carta cita. Texto completo leído, sin apéndice.",
+    "modulos": [
+      "M06"
+    ]
   }
 ]
