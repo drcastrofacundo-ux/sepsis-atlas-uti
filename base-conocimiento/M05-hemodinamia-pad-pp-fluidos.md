@@ -2,7 +2,7 @@
 id: M05
 titulo: "Hemodinamia de Guardia: PAD, Presión de Pulso, Retorno Venoso y Resucitación con Fluidos"
 subtitulo: "De Windkessel y Guyton al ANDROMEDA-SHOCK-2, ARISE FLUIDS 2026 y desresucitación sin congestión"
-ultima_actualizacion: 2026-11-25
+ultima_actualizacion: 2026-11-30
 piloto_fase2: true
 fuentes_nlm:
   - "Microcirculacion - Bibliografia extensa"
@@ -129,6 +129,11 @@ En el lecho venoso de capacitancia (fundamentalmente esplácnico), el volumen sa
   - **Mortalidad a 28 d:** **$26{,}5\%$ vs $26{,}6\%$** ($\text{HR } 0{,}99$, neutra en forma aislada).
   - **Fluidos en las primeras 6 h:** **$595$ vs $847\text{ mL}$** ($-251\text{ mL}$).
 - **Metaanálisis de resucitación guiada por CRT (Mendes et al. 2026, 7 ECAs, `n = 2.408`):** $\text{RR } 0{,}87$ en mortalidad (IC95% $0{,}76\text{–}1{,}01$), con probabilidad posterior bayesiana de beneficio del **$97{,}2\%$** (señal altamente consistente aunque en el límite de significación frecuentista clásica).
+- **¿Qué cristaloide en shock séptico? FISSH (Rochwerg et al., *Lancet Respir Med* 2026, `PMID 43078115`, $n = 1.103$ analizados, RCT ciego en 30 hospitales):** Ringer lactato vs salino 0,9% para **todo** bolo y mantenimiento hasta el alta de UTI o el día 30, dentro de las 6 h del shock (media de 5.844 mL de fluido de estudio, 78% en mantenimiento).
+  - **Mortalidad hospitalaria a 30 d (primario):** **33,6% vs 33,0%** (RR 1,02; IC95% 0,86–1,21; $p = 0{,}80$). Mortalidad en UTI 28,5% vs 29,3%; AKI KDIGO ≥2 40,8% vs 39,6% (RR 1,04); días libres de UTI, de ventilador, de vasopresores y de TRR sin diferencia; sin eventos adversos serios.
+  - **Bioquímica a favor del RL:** hipercloremia 42,2% vs 56,9% (RR 0,74; 0,65–0,84), hipernatremia 27,0% vs 33,3% (RR 0,81; 0,68–0,98) y acidosis metabólica 32,1% vs 39,8% (RR 0,83; 0,70–0,98). La hiperkalemia no difirió (RR 1,09). Es un resultado de laboratorio: no se tradujo en mortalidad ni en AKI.
+  - *Lectura crítica R3:* se calculó para una reducción absoluta del 8%, y el IC deja lugar a un beneficio de 2 a 4 puntos, así que **neutro no es equivalente**. Del 13% al 18% de cada brazo recibió el otro cristaloide abierto, y el 44% recibió cristaloide fuera del estudio. Los laboratorios no estaban cegados. El subgrupo con AKI KDIGO ≥2 (RR 0,76) frente a sin AKI (RR 1,17), $p_{\text{interacción}} = 0{,}016$, tiene credibilidad baja por ICEMAN: genera hipótesis y no decide conducta. Excluyó diálisis, HTIC, quemados y traslados desde otro hospital, y el 97% eran pacientes médicos. Texto completo leído, sin los apéndices.
+  - *Implicancia clínica junto a Cochrane 2026, PLUS y BaSICS:* el Ringer lactato es una opción segura y con mejor bioquímica, sin ganancia demostrada en mortalidad. En HTIC, TEC o neurocrítico se sigue con salino, porque el RL es hipotónico y no se evaluó ahí.
 
 ### 2.4 Metas de PAM e Individualización (2009–2026)
 - **Dünser et al. 2009 (`n = 274`):** en las primeras 24 h de shock séptico, episodios por debajo de **$\text{PAM } 60\text{ mmHg}$** predijeron mortalidad ($\text{AUC } 0{,}779$, $\text{OR } 2{,}96$), mientras la necesidad de terapia de reemplazo renal ($\text{TRR}$) aumentó cuando la $\text{PAM}$ cayó debajo de **$75\text{ mmHg}$** ($\text{AUC } 0{,}724$).
@@ -350,6 +355,7 @@ Motor ANDROMEDA-SHOCK-2:
 5. **¿Qué es el punto z de Magder (2015) al administrar un bolo de fluidos?** → Si $\Delta\text{PVC} \ge 2\text{ mmHg}$ sin aumento concomitante de $\text{VS}/\text{GC}$, el corazón alcanzó su meseta de llenado/restricción y hay que **frenar inmediatamente el volumen**.
 6. **¿Cuándo falla específicamente la PLR como test de fluido-respuesta?** → En hipertensión intraabdominal (**$\text{PIA} \ge 12\text{ mmHg}$**), donde el AUROC cae de **$0{,}96$ a $0{,}71$** por falsos negativos al comprimirse el retorno de la vena cava inferior.
 7. **¿Restrictivo vs liberal cambia la cognición o la discapacidad al año?** → No: SHAMROC (seguimiento de CLOVERS) no mostró diferencias a 6 y 12 meses (`PMID 42093058`).
+8. **¿Qué mostró FISSH (2026) sobre Ringer lactato vs salino en shock séptico?** → Mortalidad hospitalaria a 30 d neutra (**33,6% vs 33,0%**, RR 1,02; 0,86–1,21). Con RL, menos hipercloremia (42% vs 57%), hipernatremia y acidosis metabólica, sin eventos adversos serios. Neutro no es equivalente: el trial se calculó para 8 puntos (`PMID 43078115`).
 
 ---
 
@@ -379,8 +385,10 @@ Motor ANDROMEDA-SHOCK-2:
 21. **Cioccari L et al.** Cardiac output in untreated native sepsis. 2016.
 22. **Takala J et al.** Continuous cardiac output monitoring without protocolized therapy. 2011.
 23. **Guinot PG et al.** Dynamic arterial elastance ($E_{\text{adyn}} < 0.94$) predicts arterial pressure decrease during norepinephrine weaning. *Crit Care*. 2015.
+24. **Rochwerg B et al. (Canadian Critical Care Trials Group).** Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial. *Lancet Respir Med*. 2026 (online 24-nov). DOI 10.1016/S2213-2600(26)00347-4. `PMID 43078115`. *(Nota de auditoría 2026-11-30: texto completo leído, sin los apéndices 1 y 2.)*
 
 ### 6.2 Registro de correcciones de auditoría (vinculado a `00-matriz-fuentes.md`)
 - **Ítem #2 y #5:** Corregida la recomendación de PAM $80\text{–}85\text{ mmHg}$ en hipertensos (**OPTPRESS**, `PMID 40358717`, mayor mortalidad sin beneficio) e integrados **ARISE FLUIDS 2026** y **CLOVERS 2025** / **ARISS 2026** frente a bolos liberales.
 - **Ítem #9 y #10:** Retiradas afirmaciones docentes pre-auditoría sin respaldo primario (`PAD MasterClass` antigua); corregida la atribución de **Sarkar et al. 2026** (*IJCCM* 30:99–106; Sharma es segundo autor), señalada la inconsistencia numérica interna de tabla en **Ko 2026** (`PMID 41593462`), aclarado el origen cardiogénico/ECMO-CS de **Lim 2025** ($\text{DPP } 37\text{ mmHg}$) y sustituidos cortes antiguos aproximados por los umbrales verificados de **Goury 2025** ($2{,}6 / 6{,}7 / 10{,}8$).
 - **Ítem #11:** Documentada la conversión estricta entre noradrenalina **base** y **bitartrato monohidrato** ($\times 2{,}00$) / **bitartrato anhidro** ($\times 1{,}89$) / **clorhidrato** ($\times 1{,}22$) antes de interpretar el VNERi (**Goury 2025**).
+- **Ítem #17:** Incorporado **FISSH 2026** (`PMID 43078115`) a §2.3: primer RCT grande de cristaloides restringido a shock séptico. Neutro en mortalidad (33,6% vs 33,0%, RR 1,02) y con mejor bioquímica con Ringer lactato. Completa el vacío que dejaban BaSICS y PLUS (crítico general) y la Cochrane 2026 (`PMID 42011817`, solo abstract); no cambia la recomendación condicional de balanceados de SSC 2026.

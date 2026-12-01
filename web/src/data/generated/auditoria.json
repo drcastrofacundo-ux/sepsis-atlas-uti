@@ -152,5 +152,14 @@
       "M02",
       "M11"
     ]
+  },
+  {
+    "numero": 17,
+    "fuenteError": "Barrido PubMed 2026 en `M05` (Cochrane de balanceados vs salino, solo abstract) y evidencia de crítico general (BaSICS, PLUS) para elegir cristaloide",
+    "afirmacionErronea": "Extrapolar a shock séptico lo visto en el crítico general, o apoyarse solo en un abstract, para decidir Ringer lactato vs salino",
+    "correccionVerificada": "**FISSH** (Rochwerg, *Lancet Respir Med* 2026, `PMID 43078115`, n=1.103, RCT ciego solo en shock séptico): mortalidad a 30 d **33,6% vs 33,0%**, RR 1,02 (0,86–1,21), neutra; menos hipercloremia (RR 0,74) y acidosis metabólica (RR 0,83) con RL, sin eventos adversos serios. **Neutro no es equivalente** (calculado para 8 puntos) y el subgrupo AKI ≥2 (RR 0,76, p interacción 0,016) tiene credibilidad baja. Texto completo leído, sin apéndices.",
+    "modulos": [
+      "M05"
+    ]
   }
 ]
