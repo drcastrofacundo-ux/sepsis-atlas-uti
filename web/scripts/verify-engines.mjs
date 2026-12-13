@@ -18,7 +18,7 @@ import {
   redCapilar,
 } from '../src/engines/heroPaths.ts';
 import { calcDualAliIfc, M03_PRESETS, simulateM03 } from '../src/engines/m03Engine.ts';
-import { simulateM05 } from '../src/engines/m05Engine.ts';
+import { M05_PRESETS, simulateM05 } from '../src/engines/m05Engine.ts';
 import { construirGuyton, crearEscalas, flujoRetornoVenoso } from '../src/engines/m05Guyton.ts';
 import { M15_PRESETS, pesoPredicho, simulateM15 } from '../src/engines/m15Engine.ts';
 import { M14_PRESETS, simulateM14 } from '../src/engines/m14Engine.ts';
@@ -49,7 +49,7 @@ import {
   mortalidadAparente,
   simulateM20,
 } from '../src/engines/m20Engine.ts';
-import { simulateM09 } from '../src/engines/m09Engine.ts';
+import { M09_PRESETS, simulateM09 } from '../src/engines/m09Engine.ts';
 
 // ---- M03 Verification ----
 const aliA = calcDualAliIfc(180, 'mg/L', 20, 'g/L');
@@ -1222,6 +1222,99 @@ assert.ok(
   GLOSARIO.VNERi.formula.includes('bitartrato'),
   'Glosario: la formula del VNERi debe aclarar la sal, porque los cortes se calibraron en bitartrato'
 );
+
+// ---- Auditoria 2026-12-13: ninguna entrada invalida puede tranquilizar ----
+// M15: con meseta <= PEEP la mecanica no se interpreta.
+for (const presionMeseta of [0, 10, 23, 24]) {
+  const r = simulateM15({ ...M15_PRESETS[0].inputs, peep: 24, presionMeseta });
+  assert.equal(r.proteccion, 'no_interpretable', `M15 meseta ${presionMeseta} con PEEP 24 no se interpreta`);
+  assert.equal(r.driving, null, 'M15 sin ΔP valida no se muestra un numero');
+  assert.equal(r.compliance, null, 'M15 sin ΔP valida no hay distensibilidad');
+  assert.equal(r.corPulmonale.puntaje, null, 'M15 sin ΔP valida no hay puntaje de VD');
+  assert.ok(r.conductas.every((c) => c.titulo !== 'Ventilación protectora' || c.tono !== 'ok'), 'M15 invalido no va en verde');
+}
+assert.equal(simulateM15({ ...M15_PRESETS[0].inputs, vtMl: 0 }).proteccion, 'no_interpretable', 'M15 VT 0 no es protector');
+assert.equal(simulateM15(M15_PRESETS[0].inputs).proteccion, 'protectora', 'M15 el escenario inicial sigue siendo protector');
+// Meseta > 30 con ΔP chica: el encabezado tiene que coincidir con el detalle.
+assert.equal(
+  simulateM15({ ...M15_PRESETS[0].inputs, peep: 22, presionMeseta: 32 }).proteccion,
+  'fuera',
+  'M15 meseta 32 queda fuera de rango aunque la ΔP sea 10'
+);
+assert.equal(simulateM15({ ...M15_PRESETS[0].inputs, presionMeseta: 25 }).proteccion, 'limite', 'M15 ΔP 15 es zona limite');
+// M15: alto flujo y VNI no heredan mecanica, PROSEVA, ROSE ni el puntaje de VD.
+for (const soporte of ['alto_flujo', 'vni']) {
+  for (const base of M15_PRESETS) {
+    const r = simulateM15({ ...base.inputs, soporte });
+    assert.equal(r.proteccion, 'no_aplica', `M15 ${soporte}: la mecanica no aplica`);
+    assert.equal(r.driving, null, `M15 ${soporte}: sin ΔP`);
+    assert.equal(r.corPulmonale.puntaje, null, `M15 ${soporte}: sin puntaje de VD`);
+    assert.equal(r.pronoIndicado, false, `M15 ${soporte}: PROSEVA no aplica`);
+    assert.ok(r.conductas.every((c) => c.tono === 'neutro'), `M15 ${soporte}: semaforo neutro`);
+    assert.ok(!r.alerts.some((a) => /distensión|meseta|cor pulmonale|Volumen corriente/.test(a.titulo)), `M15 ${soporte}: sin alertas de mecanica`);
+  }
+}
+// PROSEVA pedia ademas FiO2 >= 0,6 y PEEP >= 5.
+assert.equal(simulateM15({ ...M15_PRESETS[0].inputs, pao2: 60, fio2: 0.5 }).pronoIndicado, false, 'M15 FiO2 0,5 no reproduce PROSEVA');
+assert.equal(simulateM15({ ...M15_PRESETS[0].inputs, pao2: 72, fio2: 0.6 }).pronoIndicado, true, 'M15 PaFi 120 con FiO2 0,6 si');
+
+// M09 vancomicina: cada aviso nombra la variable que lo activa.
+const vanco = {
+  farmaco: 'vancomicina',
+  modalidad: 'continua_24h',
+  conCarga: true,
+  dosisCargaMg: 2000,
+  dosisDiariaMg: 4000,
+  pesoKg: 80,
+  uClcrMlMin: 155,
+  sepsisVdExp: true,
+  ckrtEfluenteMlKgH: 0,
+  adsorcion: 'ninguna',
+  albuminaGdL: 2.8,
+  micMgL: 1,
+  bolsaMeropenem: 'cambio_6_8h',
+};
+const titulos = (r) => r.alerts.map((a) => a.title).join(' | ');
+const vCont = simulateM09(vanco);
+assert.ok(vCont.auc48OverMic > 400 && vCont.auc48Total < 600, 'M09 vanco: caso de la auditoria, AUC 520');
+assert.equal(vCont.vancoEstado, 'en_rango', 'M09 vanco AUC 520 esta dentro de 400-600');
+assert.ok(!/nefrotox/i.test(titulos(vCont)), 'M09 vanco AUC 520 en continua no dispara nefrotoxicidad');
+assert.equal(vCont.umbralConcTotal, 25, 'M09 vanco continua: 25 mg/L equivale a AUC 600');
+// La MIC cambia el cociente, no la exposicion.
+const vMic2 = simulateM09({ ...vanco, micMgL: 2 });
+assert.equal(vMic2.auc48Total, vCont.auc48Total, 'M09 la MIC no cambia el AUC');
+assert.equal(vMic2.vancoEstado, 'cociente_bajo_por_mic', 'M09 MIC 2 con AUC 520 no es simple subexposicion');
+assert.notEqual(simulateM09({ ...vanco, micMgL: 0.5 }).vancoEstado, 'sobreexposicion', 'M09 MIC 0,5 no crea toxicidad');
+assert.equal(simulateM09({ ...vanco, dosisDiariaMg: 2000 }).vancoEstado, 'subexposicion', 'M09 AUC < 400 es subexposicion');
+// Con AUC > 600 manda la toxicidad, aunque la MIC alta baje el cociente.
+const vTox = simulateM09({ ...vanco, uClcrMlMin: 60, micMgL: 4 });
+assert.ok(vTox.auc48Total > 600 && vTox.auc48OverMic < 400, 'M09 caso inverso: AUC alta y cociente bajo');
+assert.equal(vTox.vancoEstado, 'sobreexposicion', 'M09 la toxicidad se juzga por AUC, no por AUC/MIC');
+// Intermitente: AUC en rango con valle > 20 avisa por el valle y lo dice.
+const vInt = [20, 25, 30, 35, 40, 50, 60]
+  .flatMap((uClcrMlMin) => [1000, 1250, 1500, 2000].map((dosisDiariaMg) => simulateM09({ ...vanco, modalidad: 'bolo_30m', pesoKg: 120, uClcrMlMin, dosisDiariaMg })))
+  .filter((r) => r.auc48Total <= 600 && r.troughTotal48h > 20);
+assert.ok(vInt.length > 0, 'M09 debe existir un caso intermitente con valle > 20 y AUC <= 600');
+for (const r of vInt) {
+  assert.notEqual(r.vancoEstado, 'sobreexposicion');
+  assert.ok(/valle/i.test(titulos(r)), 'M09 el aviso por valle tiene que nombrar el valle');
+}
+assert.ok(!/valle/i.test(titulos(simulateM09({ ...vanco, uClcrMlMin: 40 }))), 'M09 en infusion continua no se habla de valle');
+// Pip/tazo 18 g de mezcla = 16 g de piperacilina (4 g + 0,5 g).
+assert.equal(M09_PRESETS[0].inputs.dosisDiariaMg, 16000, 'M09 el motor recibe piperacilina, no la mezcla');
+
+// M05: si la PPV no es valida, Eadyn no puede sostener una conclusion.
+const eadynBase = { ...M05_PRESETS[0].inputs, ppv: 11, svv: 12 };
+assert.equal(simulateM05(eadynBase).alertaDesteteNa, true, 'M05 Eadyn 0,92 con PPV valida si avisa');
+for (const falla of [{ sinusalVmVt8: false }, { disfuncionVd: true }, { piaAlta: true }]) {
+  const r = simulateM05({ ...eadynBase, ...falla });
+  assert.equal(r.eadynInterpretable, false, `M05 ${Object.keys(falla)} anula la lectura de Eadyn`);
+  assert.equal(r.alertaDesteteNa, false, `M05 ${Object.keys(falla)} inhibe la alerta de destete`);
+  assert.ok(Math.abs(r.eadyn - 11 / 12) < 1e-9, 'M05 el cociente se conserva como explicacion');
+}
+const optp = simulateM05(M05_PRESETS.find((p) => p.id === 'anciano_rigido').inputs);
+const optpHta = simulateM05({ ...M05_PRESETS[0].inputs, pas: 100, pad: 52, htaCronica: true });
+assert.ok(!/28,6% en hipertensos/.test(JSON.stringify([optp.alerts, optpHta.alerts])), 'M05 OPTPRESS: 39,3 vs 28,6 es la poblacion general');
 
 console.log(
   `OK verify-engines: M03(ALI=${aliA.aliDirecto}/IFC=${aliA.ifcPalacios}), M05(VNERi=${m05Bit.vneri?.toFixed(2)}, PIA block=OK, Guyton punto sobre ambas curvas), M09(ARC ${m09Cont.pctFt4xMic_24_48.toFixed(0)}% vs ${m09Bolus.pctFt4xMic_24_48.toFixed(0)}%, Cefepime trough=${cefLra.troughTotal48h.toFixed(1)} mg/L), M14(hemocultivos ${m14Ok.rendimientoFinal.toFixed(1)}% vs ${m14Mal.rendimientoFinal.toFixed(1)}%), M15(PCP=${m15Trampa.pcpKg.toFixed(0)} kg, VT=${m15Trampa.vtPorKgPcp.toFixed(1)} mL/kg, cor pulmonale ${m15Vd.corPulmonale.puntaje}/4), M16(NDM ${m16Ndm.activas.length} activas / ${m16Ndm.noActivas.length} no activas), M17(${m17Shock.kcalKgDia} kcal/kg en shock, basal ${m17Trans.basalUi} U, PACER plaquetas=${m17Pacer.transfundirPlaquetas}), M18(qSOFA ${m18Emb.qsofa} vs qSOFA-P ${m18Emb.qsofaP} en la embarazada, PAM anciano=${m18Anc.pam.toFixed(0)}), M19(Caso 1 → ${m19Caso1.subtipo.nombre}, ${activas.length}/5 banderas), M20(codificación 30%→${m20Cod.mortalidadAparente.toFixed(0)}%, Epic ${m20Epic.alertasPorSepsisDetectada.toFixed(1)} alertas/sepsis), Glosario(${Object.keys(GLOSARIO).length} siglas, ${clavesPedidas} referencias desde los simuladores)`

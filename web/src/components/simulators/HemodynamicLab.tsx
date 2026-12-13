@@ -448,7 +448,7 @@ export const HemodynamicLab: React.FC = () => {
               <div className="kpi-value" style={{ color: vneriColor }}>
                 {out.vneri !== null ? out.vneri.toFixed(2) : '—'}
               </div>
-              <div className="kpi-sub">Nadir 6,7 · Crítico &lt;2,6 · Exceso &gt;10,8</div>
+              <div className="kpi-sub">Cortes 2,6 y 10,8: pronóstico, no meta</div>
             </div>
 
             <div className="kpi-card">
@@ -469,12 +469,20 @@ export const HemodynamicLab: React.FC = () => {
               <div className="kpi-label">E_adyn (PPV / SVV)</div>
               <div
                 className="kpi-value"
-                style={{ color: out.alertaDesteteNa ? 'var(--prot)' : 'var(--ok)' }}
+                style={{ color: !out.eadynInterpretable
+                    ? 'var(--muted)'
+                    : out.eadyn !== null && out.eadyn < 0.94
+                      ? 'var(--prot)'
+                      : 'var(--ok)' }}
               >
                 {out.eadyn !== null ? out.eadyn.toFixed(2) : '—'}
               </div>
               <div className="kpi-sub">
-                {out.alertaDesteteNa ? '<0,94 riesgo destete NA (Guinot)' : '≥0,94 tono acoplado'}
+                {!out.eadynInterpretable
+                  ? 'No interpretable: PPV no válida'
+                  : out.eadyn !== null && out.eadyn < 0.94
+                    ? '<0,94 riesgo destete NA (Guinot)'
+                    : '≥0,94 tono acoplado'}
               </div>
             </div>
           </div>

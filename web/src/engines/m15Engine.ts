@@ -32,6 +32,9 @@ export interface M15Inputs {
   horasDeEvolucion: number;
 }
 
+/** Estado unico de la mecanica: encabezado, semaforo e indicadores salen de aca. */
+export type Proteccion = 'protectora' | 'limite' | 'fuera' | 'no_interpretable' | 'no_aplica';
+
 export type Severidad = 'sin_criterio' | 'leve' | 'moderado' | 'grave';
 
 export interface M15Output {
@@ -39,7 +42,10 @@ export interface M15Output {
   vtPorKgPcp: number;
   vtPorKgReal: number;
   vtSiUsaraPesoRealMl: number;
-  driving: number;
+  /** Meseta - PEEP. null si no hay ventilacion invasiva o las presiones son incompatibles. */
+  driving: number | null;
+  proteccion: Proteccion;
+  pronoIndicado: boolean;
   compliance: number | null;
   pafi: number;
   safi: number | null;
@@ -47,9 +53,9 @@ export interface M15Output {
   severidadBerlin: Severidad;
   cumpleGlobal: boolean;
   motivoGlobal: string;
-  corPulmonale: { puntaje: number; factores: Array<{ nombre: string; presente: boolean }> };
+  corPulmonale: { puntaje: number | null; factores: Array<{ nombre: string; presente: boolean }> };
   criterioEolia: boolean;
-  conductas: Array<{ tono: 'ok' | 'amber' | 'red'; titulo: string; detalle: string }>;
+  conductas: Array<{ tono: 'ok' | 'amber' | 'red' | 'neutro'; titulo: string; detalle: string }>;
   alerts: Array<{ tono: 'red' | 'amber' | 'cyan'; titulo: string; detalle: string }>;
 }
 
@@ -75,8 +81,18 @@ export function simulateM15(raw: M15Inputs): M15Output {
   const vtPorKgReal = raw.vtMl / Math.max(1, raw.pesoRealKg);
   const vtSiUsaraPesoRealMl = 6 * raw.pesoRealKg;
 
-  const driving = raw.presionMeseta - raw.peep;
-  const compliance = driving > 0 ? raw.vtMl / driving : null;
+  // En un modelo pasivo, con VT > 0 la meseta tiene que superar a la PEEP.
+  const invasiva = raw.soporte === 'invasiva';
+  const mecanicaValida = invasiva && raw.vtMl > 0 && raw.presionMeseta > raw.peep;
+  const driving = mecanicaValida ? raw.presionMeseta - raw.peep : null;
+  const compliance = driving !== null ? raw.vtMl / driving : null;
+
+  let proteccion: Proteccion;
+  if (!invasiva) proteccion = 'no_aplica';
+  else if (driving === null) proteccion = 'no_interpretable';
+  else if (vtPorKgPcp > 8 || driving >= 18 || raw.presionMeseta > 30) proteccion = 'fuera';
+  else if (driving >= 15) proteccion = 'limite';
+  else proteccion = 'protectora';
 
   const pafi = raw.pao2 / fio2;
   const safi = raw.spo2 <= 97 ? raw.spo2 / fio2 : null;
@@ -101,11 +117,15 @@ export function simulateM15(raw: M15Inputs): M15Output {
   // Cor pulmonale agudo (Mekontso Dessap 2016): 4 factores, prevalencia del 22%.
   const factores = [
     { nombre: 'Neumonía como causa', presente: raw.causa === 'neumonia' },
-    { nombre: 'ΔP ≥ 18 cmH₂O', presente: driving >= 18 },
+    { nombre: 'ΔP ≥ 18 cmH₂O', presente: driving !== null && driving >= 18 },
     { nombre: 'PaO₂/FiO₂ < 150', presente: pafi < 150 },
     { nombre: 'PaCO₂ ≥ 48 mmHg', presente: raw.paco2 >= 48 },
   ];
-  const puntaje = factores.filter((f) => f.presente).length;
+  // El puntaje se derivo en SDRA con ventilacion invasiva y necesita una ΔP valida.
+  const puntaje = mecanicaValida ? factores.filter((f) => f.presente).length : null;
+
+  // PROSEVA: ventilacion invasiva, PaO2/FiO2 < 150, FiO2 >= 0,6 y PEEP >= 5.
+  const pronoIndicado = invasiva && pafi < 150 && fio2 >= 0.6 && raw.peep >= 5;
 
   // Criterios de EOLIA para ECMO venovenosa.
   const criterioEolia =
@@ -113,41 +133,48 @@ export function simulateM15(raw: M15Inputs): M15Output {
     (pafi < 50 || (pafi < 80 && raw.horasDeEvolucion >= 6) || (raw.ph < 7.25 && raw.paco2 >= 60));
 
   const alerts: M15Output['alerts'] = [];
-  if (vtPorKgPcp > 8) {
+  if (proteccion === 'no_interpretable') {
+    alerts.push({
+      tono: 'red',
+      titulo: 'Datos incompatibles: no se puede interpretar la mecánica',
+      detalle: `Con volumen corriente de ${raw.vtMl} mL, meseta ${raw.presionMeseta} y PEEP ${raw.peep} cmH₂O no hay una ΔP válida: en un paciente pasivo la meseta tiene que superar a la PEEP. Revisá la pausa inspiratoria, el esfuerzo del paciente y los valores cargados.`,
+    });
+  }
+  if (invasiva && vtPorKgPcp > 8) {
     alerts.push({
       tono: 'red',
       titulo: `Volumen corriente ${vtPorKgPcp.toFixed(1)} mL/kg de peso predicho`,
       detalle: `ARMA usó 6 mL/kg de PCP con meseta ≤ 30 y bajó la mortalidad de 39,8% a 31,0%. Con esta talla, 6 mL/kg son ${(6 * pcpKg).toFixed(0)} mL.`,
     });
   }
-  if (Math.abs(vtPorKgPcp - vtPorKgReal) > 1) {
+  if (invasiva && Math.abs(vtPorKgPcp - vtPorKgReal) > 1) {
     alerts.push({
       tono: 'cyan',
       titulo: 'El peso real y el predicho no coinciden',
       detalle: `Con el peso real serían ${vtPorKgReal.toFixed(1)} mL/kg y 6 mL/kg darían ${vtSiUsaraPesoRealMl.toFixed(0)} mL. El volumen se calcula por la talla: el pulmón no crece con el peso.`,
     });
   }
-  if (driving >= 18) {
+  if (driving !== null && driving >= 18) {
     alerts.push({
       tono: 'red',
       titulo: `Presión de distensión ${driving.toFixed(0)} cmH₂O`,
       detalle: 'Cada 7 cmH₂O más se asociaron a un RR de mortalidad de 1,41 (Amato 2015), incluso con meseta y volumen protectores. Además es predictor de cor pulmonale.',
     });
-  } else if (driving >= 15) {
+  } else if (driving !== null && driving >= 15) {
     alerts.push({
       tono: 'amber',
       titulo: `Presión de distensión ${driving.toFixed(0)} cmH₂O`,
       detalle: 'Zona de atención: conviene bajar el volumen corriente antes que subir la PEEP.',
     });
   }
-  if (raw.presionMeseta > 30) {
+  if (invasiva && raw.presionMeseta > 30) {
     alerts.push({
       tono: 'red',
       titulo: `Presión meseta ${raw.presionMeseta} cmH₂O`,
       detalle: 'Por encima de 30 se sale del rango de ARMA. Sin medirla con pausa inspiratoria no se puede calcular la ΔP.',
     });
   }
-  if (puntaje >= 2) {
+  if (puntaje !== null && puntaje >= 2) {
     alerts.push({
       tono: 'amber',
       titulo: `Riesgo de cor pulmonale agudo: ${puntaje} de 4 factores`,
@@ -155,36 +182,58 @@ export function simulateM15(raw: M15Inputs): M15Output {
     });
   }
 
-  const conductas: M15Output['conductas'] = [
-    {
-      tono: vtPorKgPcp <= 8 && driving < 15 && raw.presionMeseta <= 30 ? 'ok' : 'red',
-      titulo: 'Ventilación protectora',
-      detalle: 'Siempre: 6 mL/kg de peso predicho, meseta ≤ 30 y la ΔP lo más baja posible (ARMA, Amato).',
-    },
-    {
-      tono: pafi < 150 ? 'red' : 'ok',
-      titulo: 'Prono',
-      detalle:
-        pafi < 150
-          ? 'Indicado: con PaO₂/FiO₂ < 150, PROSEVA bajó la mortalidad a 28 días de 32,8% a 16,0% con sesiones de al menos 16 h. Es temprano, no un último recurso.'
-          : 'Todavía no: PROSEVA incluyó PaO₂/FiO₂ < 150 con FiO₂ ≥ 0,6 y PEEP ≥ 5.',
-    },
-    {
-      tono: sev === 'grave' && raw.horasDeEvolucion <= 48 ? 'amber' : 'ok',
-      titulo: 'Bloqueo neuromuscular',
-      detalle:
-        sev === 'grave' && raw.horasDeEvolucion <= 48
-          ? 'Solo a considerar: la ATS 2024 lo sugiere en el SDRA grave temprano (condicional, certeza baja). En ROSE, frente a sedación liviana, no cambió la mortalidad.'
-          : 'No de rutina: en ROSE no cambió la mortalidad (42,5% vs 42,8%) y sumó eventos cardiovasculares.',
-    },
-    {
-      tono: criterioEolia ? 'amber' : 'ok',
-      titulo: 'ECMO venovenosa',
-      detalle: criterioEolia
-        ? 'Cumple criterios de EOLIA. Es para centros con experiencia y después de haber hecho bien la ventilación protectora y el prono.'
-        : 'No cumple criterios de EOLIA (PaO₂/FiO₂ < 50, o < 80 por más de 6 h, o pH < 7,25 con PaCO₂ ≥ 60).',
-    },
-  ];
+  const conductas: M15Output['conductas'] = invasiva
+    ? [
+        {
+          tono: proteccion === 'protectora' ? 'ok' : proteccion === 'fuera' ? 'red' : 'amber',
+          titulo: 'Ventilación protectora',
+          detalle:
+            proteccion === 'no_interpretable'
+              ? 'Con los datos actuales no se puede interpretar la mecánica respiratoria. Revisá las condiciones de medición antes de continuar.'
+              : 'Siempre: 6 mL/kg de peso predicho, meseta ≤ 30 y la ΔP lo más baja posible (ARMA, Amato).',
+        },
+        {
+          tono: pronoIndicado ? 'red' : pafi < 150 ? 'amber' : 'ok',
+          titulo: 'Prono',
+          detalle: pronoIndicado
+            ? 'Indicado: con PaO₂/FiO₂ < 150, PROSEVA bajó la mortalidad a 28 días de 32,8% a 16,0% con sesiones de al menos 16 h. Es temprano, no un último recurso.'
+            : pafi < 150
+              ? 'PaO₂/FiO₂ < 150, pero PROSEVA exigía además FiO₂ ≥ 0,6 y PEEP ≥ 5. Conviene optimizar el soporte y volver a medir antes de extrapolar el ensayo.'
+              : 'Todavía no: PROSEVA incluyó PaO₂/FiO₂ < 150 con FiO₂ ≥ 0,6 y PEEP ≥ 5.',
+        },
+        {
+          tono: sev === 'grave' && raw.horasDeEvolucion <= 48 ? 'amber' : 'ok',
+          titulo: 'Bloqueo neuromuscular',
+          detalle:
+            sev === 'grave' && raw.horasDeEvolucion <= 48
+              ? 'Solo a considerar: la ATS 2024 lo sugiere en el SDRA grave temprano (condicional, certeza baja). En ROSE, frente a sedación liviana, no cambió la mortalidad.'
+              : 'No de rutina: en ROSE no cambió la mortalidad (42,5% vs 42,8%) y sumó eventos cardiovasculares.',
+        },
+        {
+          tono: criterioEolia ? 'amber' : 'ok',
+          titulo: 'ECMO venovenosa',
+          detalle: criterioEolia
+            ? 'Cumple criterios de EOLIA. Es para centros con experiencia y después de haber hecho bien la ventilación protectora y el prono.'
+            : 'No cumple criterios de EOLIA (PaO₂/FiO₂ < 50, o < 80 por más de 6 h, o pH < 7,25 con PaCO₂ ≥ 60).',
+        },
+      ]
+    : [
+        {
+          tono: 'neutro',
+          titulo: 'Mecánica respiratoria: no aplica',
+          detalle: 'Sin ventilación invasiva no se miden meseta ni ΔP de forma pasiva, así que el volumen corriente, la ΔP y la distensibilidad no se interpretan acá.',
+        },
+        {
+          tono: 'neutro',
+          titulo: 'Prono de PROSEVA: no aplica',
+          detalle: 'PROSEVA incluyó pacientes con ventilación invasiva. El prono vigil es otra intervención, con otra población y otros desenlaces: sus resultados no se deducen de este ensayo.',
+        },
+        {
+          tono: 'neutro',
+          titulo: 'Bloqueo neuromuscular y ECMO: no aplican',
+          detalle: 'ROSE y EOLIA estudiaron pacientes con ventilación invasiva.',
+        },
+      ];
 
   return {
     pcpKg,
@@ -192,6 +241,8 @@ export function simulateM15(raw: M15Inputs): M15Output {
     vtPorKgReal,
     vtSiUsaraPesoRealMl,
     driving,
+    proteccion,
+    pronoIndicado,
     compliance,
     pafi,
     safi,

@@ -62,9 +62,9 @@ export const PkPdAntibioticLab: React.FC = () => {
       0
     );
     const toxicFreeRef =
-      drugCfg.toxicTroughTotalMgL !== null ? drugCfg.toxicTroughTotalMgL * out.fu : 0;
+      out.umbralConcTotal !== null ? out.umbralConcTotal * out.fu : 0;
     return Math.max(4 * inputs.micMgL * 1.4, maxCurve * 1.12, toxicFreeRef * 1.25, 24);
-  }, [out.points, out.fu, inputs.micMgL, drugCfg.toxicTroughTotalMgL]);
+  }, [out.points, out.fu, inputs.micMgL, out.umbralConcTotal]);
 
   const toX = (h: number) => padL + (h / 48) * plotW;
   const toY = (mgL: number) => padT + plotH - (Math.min(yMax, Math.max(0, mgL)) / yMax) * plotH;
@@ -97,16 +97,35 @@ export const PkPdAntibioticLab: React.FC = () => {
   );
 
   const toxicFreeThreshold =
-    drugCfg.toxicTroughTotalMgL !== null ? drugCfg.toxicTroughTotalMgL * out.fu : null;
+    out.umbralConcTotal !== null ? out.umbralConcTotal * out.fu : null;
+  const esVanco = out.vancoEstado !== null;
+  const nombreConc = inputs.modalidad === 'continua_24h' ? 'Concentración' : 'Valle';
 
   const pkVerdict = useMemo(() => {
-    if (drugCfg.toxicTroughTotalMgL !== null && out.troughTotal48h > drugCfg.toxicTroughTotalMgL) {
+    // La vancomicina se lee por AUC: la meta de fT > 4×MIC es de betalactámicos.
+    if (out.vancoEstado !== null) {
+      const alerta = out.alerts.find((a) => a.title.startsWith('Vancomicina:'));
+      const [rgb, color] =
+        out.vancoEstado === 'sobreexposicion'
+          ? ['255, 92, 122', 'var(--alert)']
+          : out.vancoEstado === 'en_rango'
+            ? ['52, 211, 153', 'var(--ok)']
+            : ['233, 180, 76', 'var(--prot)'];
+      return {
+        border: `rgba(${rgb}, 0.5)`,
+        bg: `rgba(${rgb}, 0.08)`,
+        color,
+        title: alerta?.title ?? 'Vancomicina',
+        detail: alerta?.detail ?? '',
+      };
+    }
+    if (out.umbralConcTotal !== null && out.troughTotal48h > out.umbralConcTotal) {
       return {
         border: 'rgba(255, 92, 122, 0.5)',
         bg: 'rgba(255, 92, 122, 0.08)',
         color: 'var(--alert)',
         title: `Alerta de acumulación y toxicidad (${drugCfg.nombre})`,
-        detail: `Valle total a las 48 h en ${out.troughTotal48h.toFixed(1)} mg/L (supera el umbral ${drugCfg.toxicTroughTotalMgL} mg/L): ajustá mantenimiento tras las primeras 48 h.`,
+        detail: `${nombreConc} total a las 48 h en ${out.troughTotal48h.toFixed(1)} mg/L (supera el umbral ${out.umbralConcTotal} mg/L): ajustá mantenimiento tras las primeras 48 h.`,
       };
     }
     if (out.pctFt4xMic_24_48 >= 99) {
@@ -134,7 +153,7 @@ export const PkPdAntibioticLab: React.FC = () => {
       title: `Subdosificación crítica (${out.pctFt4xMic_24_48.toFixed(0)}% fT > 4×MIC)`,
       detail: 'Concentración libre insuficiente frente a la MIC elegida: alto riesgo de falla clínica y selección resistente.',
     };
-  }, [drugCfg.nombre, drugCfg.toxicTroughTotalMgL, inputs.conCarga, inputs.micMgL, out.pctFt4xMic_24_48, out.troughTotal48h]);
+  }, [drugCfg.nombre, inputs.conCarga, inputs.micMgL, nombreConc, out]);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
@@ -267,7 +286,10 @@ export const PkPdAntibioticLab: React.FC = () => {
               value={inputs.dosisDiariaMg}
               onChange={(e) => setField('dosisDiariaMg', Number(e.target.value))}
             />
-            <div className="slider-help">Sube el nivel meseta C_libre(t) en 24–48 h; vigilá acumulación si cae el filtrado renal.</div>
+            <div className="slider-help">Sube el nivel meseta C_libre(t) en 24–48 h; vigilá acumulación si cae el filtrado renal.
+              {inputs.farmaco === 'piperacilina' &&
+                ` Está en gramos de piperacilina: equivale a ${((inputs.dosisDiariaMg / 1000) * 1.125).toLocaleString('es-AR')} g/día de pip/tazo (4 g + 0,5 g).`}
+            </div>
           </div>
 
           <div className="slider-control">
@@ -422,18 +444,20 @@ export const PkPdAntibioticLab: React.FC = () => {
               <div className="kpi-label">% fT &gt; 4×MIC (24–48 h)</div>
               <div
                 className="kpi-value"
-                style={{ color: out.pctFt4xMic_24_48 >= 99 ? 'var(--ok)' : out.pctFt4xMic_24_48 >= 70 ? 'var(--prot)' : 'var(--alert)' }}
+                style={{ color: esVanco ? 'var(--muted)' : out.pctFt4xMic_24_48 >= 99 ? 'var(--ok)' : out.pctFt4xMic_24_48 >= 70 ? 'var(--prot)' : 'var(--alert)' }}
               >
                 {out.pctFt4xMic_24_48.toFixed(0)}%
               </div>
               <div className="kpi-sub">
-                0–24 h: {out.pctFt4xMic_0_24.toFixed(0)}% vs Bolo ref {out.pctFt4xMic_RefBolus_0_24.toFixed(0)}%
+                {esVanco
+                  ? 'No es la meta de vancomicina: mirar AUC'
+                  : `0–24 h: ${out.pctFt4xMic_0_24.toFixed(0)}% vs Bolo ref ${out.pctFt4xMic_RefBolus_0_24.toFixed(0)}%`}
               </div>
             </div>
 
             <div className="kpi-card">
               <div className="kpi-label">% fT &gt; 1×MIC (24–48 h)</div>
-              <div className="kpi-value" style={{ color: out.pctFt1xMic_24_48 >= 99 ? 'var(--gag)' : 'var(--alert)' }}>
+              <div className="kpi-value" style={{ color: esVanco ? 'var(--muted)' : out.pctFt1xMic_24_48 >= 99 ? 'var(--gag)' : 'var(--alert)' }}>
                 {out.pctFt1xMic_24_48.toFixed(0)}%
               </div>
               <div className="kpi-sub">0–24 h: {out.pctFt1xMic_0_24.toFixed(0)}%</div>
@@ -444,16 +468,16 @@ export const PkPdAntibioticLab: React.FC = () => {
               <div className="kpi-value" style={{ color: 'var(--hyal)' }}>
                 {out.auc48OverMic.toFixed(0)}
               </div>
-              <div className="kpi-sub">0–24 h: {out.auc24OverMic.toFixed(0)} · meta Vanco 400–600</div>
+              <div className="kpi-sub">AUC {out.auc48Total.toFixed(0)} mg·h/L · 0–24 h: {out.auc24Total.toFixed(0)}</div>
             </div>
 
             <div className="kpi-card">
-              <div className="kpi-label">Valle 48 h (Total / Libre)</div>
+              <div className="kpi-label">{nombreConc} 48 h (Total / Libre)</div>
               <div
                 className="kpi-value"
                 style={{
                   color:
-                    drugCfg.toxicTroughTotalMgL !== null && out.troughTotal48h > drugCfg.toxicTroughTotalMgL
+                    out.umbralConcTotal !== null && out.troughTotal48h > out.umbralConcTotal
                       ? 'var(--alert)'
                       : 'var(--ink)',
                 }}
@@ -575,7 +599,7 @@ export const PkPdAntibioticLab: React.FC = () => {
                     fontSize="10"
                     fontFamily="IBM Plex Mono"
                   >
-                    Umbral Toxicidad (valle total &gt; {drugCfg.toxicTroughTotalMgL} mg/L)
+                    Umbral de aviso ({nombreConc.toLowerCase()} total &gt; {out.umbralConcTotal} mg/L)
                   </text>
                 </>
               )}

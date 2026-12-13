@@ -177,8 +177,18 @@ export interface M09Outputs {
   troughFree48h: number;
   troughTotal48h: number;
   peakFree: number;
+  /** Concentracion total a 48 h por encima de la cual se avisa; depende de la modalidad. */
+  umbralConcTotal: number | null;
+  /** Solo en vancomicina; null en betalactamicos. */
+  vancoEstado: VancoEstado | null;
   alerts: M09Alert[];
 }
+
+/**
+ * Eficacia y toxicidad se juzgan por separado: el cociente AUC/MIC depende de la MIC,
+ * la exposicion que se asocia a nefrotoxicidad (AUC en mg·h/L) no.
+ */
+export type VancoEstado = 'subexposicion' | 'cociente_bajo_por_mic' | 'en_rango' | 'sobreexposicion';
 
 export interface M09Preset {
   id: string;
@@ -361,6 +371,20 @@ export function simulateM09(inputs: M09Inputs): M09Outputs {
 
   const alerts: M09Alert[] = [];
 
+  const esContinua = inputs.modalidad === 'continua_24h';
+  // En infusion continua no hay valle: en estado estable AUC24 = 24 x C, y 600/24 = 25 mg/L.
+  const umbralConcTotal =
+    cfg.id === 'vancomicina' && esContinua ? 25 : cfg.toxicTroughTotalMgL;
+  const nombreConc = esContinua ? 'concentración en infusión continua' : 'valle';
+
+  let vancoEstado: VancoEstado | null = null;
+  if (cfg.id === 'vancomicina') {
+    if (auc48Total > 600) vancoEstado = 'sobreexposicion';
+    else if (auc48OverMic >= 400) vancoEstado = 'en_rango';
+    else if (auc48Total >= 400) vancoEstado = 'cociente_bajo_por_mic';
+    else vancoEstado = 'subexposicion';
+  }
+
   if (inputs.uClcrMlMin > 130) {
     alerts.push({
       tone: 'amber',
@@ -386,30 +410,44 @@ export function simulateM09(inputs: M09Inputs): M09Outputs {
   ) {
     alerts.push({
       tone: 'red',
-      title: `ALERTA NEUROTOXICIDAD CEFEPIME (valle modelado a 48 h: ${troughTotal48h.toFixed(1)} mg/L)`,
+      title: `ALERTA NEUROTOXICIDAD CEFEPIME (${nombreConc} a 48 h en el modelo: ${troughTotal48h.toFixed(1)} mg/L)`,
       detail:
         'Supera el umbral de 20–32 mg/L asociado a neurotoxicidad (incidencia 10–15% en UCI: encefalopatía, mioclonías, estatus no convulsivo). Si la LRA persiste al día 2–3, correspondería considerar reducir la dosis o rotar.',
     });
   }
 
   if (cfg.id === 'vancomicina') {
-    if (auc48OverMic < 400) {
-      alerts.push({
-        tone: 'amber',
-        title: `Vancomicina subexpuesta (AUC₂₄₋₄₈/MIC: ${auc48OverMic.toFixed(0)} < 400)`,
-        detail: 'Rybak 2020 recomienda carga por peso real (20–35 mg/kg, máx 3.000 mg) y ajuste hacia una meta de 400–600.',
-      });
-    } else if (auc48OverMic > 600 || troughTotal48h > 20) {
+    const expo = `AUC₂₄₋₄₈ ${auc48Total.toFixed(0)} mg·h/L`;
+    if (vancoEstado === 'sobreexposicion') {
       alerts.push({
         tone: 'red',
-        title: `Riesgo nefrotoxicidad Vancomicina (AUC/MIC: ${auc48OverMic.toFixed(0)})`,
-        detail: 'Supera el rango de Rybak 2020 (400–600). En la práctica, el ajuste se guía por AUC₂₄/MIC con estimación bayesiana.',
+        title: `Vancomicina: exposición alta (${expo} > 600)`,
+        detail: `Lo activa el AUC de 24–48 h, que no depende de la MIC. Por encima de 600 mg·h/L aumenta el riesgo de nefrotoxicidad (Rybak 2020).${auc48OverMic < 400 ? ` El cociente AUC/MIC es ${auc48OverMic.toFixed(0)} por la MIC elegida: subir la dosis agregaría toxicidad.` : ''}`,
+      });
+    } else if (vancoEstado === 'cociente_bajo_por_mic') {
+      alerts.push({
+        tone: 'amber',
+        title: `Vancomicina: AUC/MIC ${auc48OverMic.toFixed(0)} por MIC de ${inputs.micMgL} mg/L`,
+        detail: `La exposición está en rango (${expo}); lo que baja el cociente es la MIC. Rybak 2020 plantea la meta 400–600 para SAMR grave asumiendo MIC de 1 mg/L por microdilución. Antes que subir la dosis, confirmar el método de MIC y discutir otra droga.`,
+      });
+    } else if (vancoEstado === 'subexposicion') {
+      alerts.push({
+        tone: 'amber',
+        title: `Vancomicina: exposición baja (${expo} < 400)`,
+        detail: `Lo activa el AUC de 24–48 h (AUC/MIC ${auc48OverMic.toFixed(0)}). Rybak 2020 recomienda carga por peso real (20–35 mg/kg, máx 3.000 mg) y ajuste hacia una meta de 400–600.`,
       });
     } else {
       alerts.push({
         tone: 'green',
-        title: `Vancomicina en rango óptimo (AUC/MIC: ${auc48OverMic.toFixed(0)})`,
-        detail: 'Dentro de la ventana terapéutica 400–600 mg·h/L.',
+        title: `Vancomicina: exposición en rango (${expo})`,
+        detail: `AUC/MIC ${auc48OverMic.toFixed(0)} con MIC de ${inputs.micMgL} mg/L. El rango 400–600 de Rybak 2020 es para SAMR grave con MIC de 1 mg/L por microdilución.`,
+      });
+    }
+    if (umbralConcTotal !== null && troughTotal48h > umbralConcTotal && vancoEstado !== 'sobreexposicion') {
+      alerts.push({
+        tone: 'amber',
+        title: `Vancomicina: ${nombreConc} de ${troughTotal48h.toFixed(1)} mg/L a las 48 h (> ${umbralConcTotal})`,
+        detail: `Lo activa la concentración, no el AUC (${auc48Total.toFixed(0)} mg·h/L, dentro o por debajo del rango). Rybak 2020 ya no recomienda ajustar solo por el valle: se guía por AUC.`,
       });
     }
   } else {
@@ -469,6 +507,8 @@ export function simulateM09(inputs: M09Inputs): M09Outputs {
     troughFree48h,
     troughTotal48h,
     peakFree,
+    umbralConcTotal,
+    vancoEstado,
     alerts,
   };
 }
@@ -477,13 +517,13 @@ export const M09_PRESETS: M09Preset[] = [
   {
     id: 'arc_trauma',
     nombre: '1 · Sepsis/Trauma con ARC (uCLcr 175)',
-    resumen: 'Pip/Tazo 18 g/d Continua vs Bolo 30 min frente a P. aeruginosa MIC 4',
+    resumen: 'Pip/Tazo 18 g/d (16 g de piperacilina) Continua vs Bolo 30 min frente a P. aeruginosa MIC 4',
     inputs: {
       farmaco: 'piperacilina',
       modalidad: 'continua_24h',
       conCarga: true,
       dosisCargaMg: 4000,
-      dosisDiariaMg: 18000,
+      dosisDiariaMg: 16000, // 18 g de mezcla 4 g + 0,5 g; el motor modela piperacilina
       pesoKg: 80,
       uClcrMlMin: 175,
       sepsisVdExp: true,

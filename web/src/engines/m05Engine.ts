@@ -31,6 +31,8 @@ export interface M05Outputs {
   vneri: number | null;
   vneriBand: 'sin_na' | 'critica' | 'estable' | 'sobreexposicion';
   eadyn: number | null;
+  /** Eadyn usa PPV y SVV: si la medicion no es valida, el cociente no se interpreta. */
+  eadynInterpretable: boolean;
   alertaDesteteNa: boolean;
   ppvValida: boolean;
   plrConfiable: boolean;
@@ -88,8 +90,9 @@ export function simulateM05(raw: M05Inputs): M05Outputs {
   }
 
   const eadyn = svv > 0 ? ppv / svv : null;
-  const alertaDesteteNa = naBitEq > 0 && eadyn !== null && eadyn < 0.94;
   const ppvValida = raw.sinusalVmVt8 && !raw.disfuncionVd && !raw.piaAlta;
+  const eadynInterpretable = eadyn !== null && ppvValida;
+  const alertaDesteteNa = eadynInterpretable && eadyn !== null && naBitEq > 0 && eadyn < 0.94;
   const plrConfiable = !raw.piaAlta;
 
   const ppZona: M05Outputs['ppZona'] =
@@ -109,7 +112,7 @@ export function simulateM05(raw: M05Inputs): M05Outputs {
     alerts.push({
       tone: 'red',
       title: 'Vasoplejia diastólica (PAD < 50 mmHg)',
-      detail: `PAD ${pad} mmHg con FC ${fc} lpm (DSI ${dsi.toFixed(2)}). Posible riesgo de hipoperfusión coronaria y renal; el módulo cita ARISE FLUIDS 2026 a favor de priorizar el sostén α₁ sobre el volumen.`,
+      detail: `PAD ${pad} mmHg con FC ${fc} lpm (DSI ${dsi.toFixed(2)}). Posible riesgo de hipoperfusión coronaria y renal. ARISE FLUIDS 2026 no define una conducta según la PAD: comparó menos volumen con vasopresor precoz frente a más volumen y el desenlace primario fue neutro (76 vs 76 días), con menos edema pulmonar (0,6% vs 5,0%).`,
     });
   }
 
@@ -161,13 +164,13 @@ export function simulateM05(raw: M05Inputs): M05Outputs {
     alerts.push({
       tone: 'red',
       title: `VNERi crítico (${vneri.toFixed(2)} < 2,6 · ref. bitartrato)`,
-      detail: 'Zona inferior de la curva en J invertida de Goury 2025 (mortalidad 56±6%). En ese contexto se discute un segundo vasopresor (vasopresina) y la búsqueda de confusores.',
+      detail: 'Zona inferior de la curva en J invertida de Goury 2025 (mortalidad 56±6%). Es una asociación pronóstica de un análisis post hoc, no una meta para titular.',
     });
   } else if (vneri !== null && vneri > 10.8) {
     alerts.push({
       tone: 'amber',
       title: `VNERi elevado (${vneri.toFixed(2)} > 10,8)`,
-      detail: 'Rama derecha de Goury 2025 (mortalidad 39±19%): podría reflejar bradicardia relativa o una exposición vasopresora mayor que la necesaria.',
+      detail: 'Rama derecha de Goury 2025 (mortalidad 39±19%): podría reflejar bradicardia relativa. Es una asociación pronóstica, no una indicación de bajar la noradrenalina.',
     });
   }
 
@@ -175,7 +178,7 @@ export function simulateM05(raw: M05Inputs): M05Outputs {
     alerts.push({
       tone: 'amber',
       title: `Riesgo en destete vasopresor (Eadyn ${eadyn.toFixed(2)} < 0,94)`,
-      detail: 'Guinot 2015 (AUC 0,87) lo asocia a mayor probabilidad de caída ≥15% de la PAM al bajar la noradrenalina.',
+      detail: 'Guinot 2015 (35 pacientes, AUC 0,87) lo asocia a mayor probabilidad de caída ≥15% de la PAM al bajar la noradrenalina.',
     });
   }
 
@@ -183,7 +186,7 @@ export function simulateM05(raw: M05Inputs): M05Outputs {
     alerts.push({
       tone: 'cyan',
       title: 'Recordatorio OPTPRESS 2025 en HTA crónica',
-      detail: 'OPTPRESS 2025 no mostró beneficio de apuntar a PAM 80–85 mmHg solo por el antecedente (mortalidad 39,3% vs 28,6% en hipertensos). Una prueba corta con PAM más alta se consideraría solo en Tier 2 y con CRT > 3 s.',
+      detail: 'En OPTPRESS 2025 (≥ 65 años) apuntar a PAM 80–85 mmHg aumentó la mortalidad a 90 días en la población total (39,3% vs 28,6%), y el subgrupo con HTA crónica tampoco mostró beneficio. Una prueba corta con PAM más alta se consideraría solo en Tier 2 y con CRT > 3 s.',
     });
   }
 
@@ -236,6 +239,7 @@ export function simulateM05(raw: M05Inputs): M05Outputs {
     vneri,
     vneriBand,
     eadyn,
+    eadynInterpretable,
     alertaDesteteNa,
     ppvValida,
     plrConfiable,

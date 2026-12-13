@@ -28,6 +28,7 @@ export const LungLab: React.FC = () => {
   const [activePresetId, setActivePresetId] = useState<string>(M15_PRESETS[0].id);
 
   const out = useMemo(() => simulateM15(inputs), [inputs]);
+  const invasiva = inputs.soporte === 'invasiva';
 
   const setField = <K extends keyof M15Inputs>(key: K, val: M15Inputs[K]) => {
     setActivePresetId('custom');
@@ -46,9 +47,10 @@ export const LungLab: React.FC = () => {
     [activePresetId],
   );
 
-  const vtColor = out.vtPorKgPcp > 8 ? 'var(--alert)' : out.vtPorKgPcp > 6.5 ? 'var(--prot)' : 'var(--ok)';
-  const dpColor = out.driving >= 18 ? 'var(--alert)' : out.driving >= 15 ? 'var(--prot)' : 'var(--ok)';
-  const invasiva = inputs.soporte === 'invasiva';
+  const vtColor = !invasiva
+    ? 'var(--muted)'
+    : out.vtPorKgPcp > 8 ? 'var(--alert)' : out.vtPorKgPcp > 6.5 ? 'var(--prot)' : 'var(--ok)';
+  const dpColor = out.driving === null ? 'var(--muted)' : out.driving >= 18 ? 'var(--alert)' : out.driving >= 15 ? 'var(--prot)' : 'var(--ok)';
 
   // Esquema del pulmon chico: la fraccion aireada se achica con la distensibilidad.
   // Es ilustrativo, no una medicion de volumen pulmonar.
@@ -59,16 +61,41 @@ export const LungLab: React.FC = () => {
   const ocupacion = Math.min(1.6, out.vtPorKgPcp / 6 / Math.max(0.3, fraccionAireada) / 2.2);
 
   const verdict = useMemo(() => {
-    if (out.vtPorKgPcp > 8 || out.driving >= 18) {
+    const ambar = {
+      border: 'rgba(233, 180, 76, 0.5)',
+      bg: 'rgba(233, 180, 76, 0.08)',
+      color: 'var(--prot)',
+    };
+    const resumen = `${out.vtPorKgPcp.toFixed(1)} mL/kg de peso predicho, ΔP ${out.driving?.toFixed(0)} cmH₂O y meseta ${inputs.presionMeseta} cmH₂O.`;
+    if (out.proteccion === 'no_aplica') {
+      return {
+        border: 'var(--line)',
+        bg: 'transparent',
+        color: 'var(--ink)',
+        title: 'Mecánica respiratoria: no aplica',
+        detail: `Con ${SOPORTE_LABEL[inputs.soporte].toLowerCase()} no se interpretan ΔP, distensibilidad ni riesgo de cor pulmonale, y PROSEVA no incluyó a estos pacientes.`,
+      };
+    }
+    if (out.proteccion === 'no_interpretable') {
+      return {
+        ...ambar,
+        title: 'No se puede interpretar la mecánica respiratoria',
+        detail: 'Revisá el soporte seleccionado y las condiciones de medición de las presiones antes de continuar.',
+      };
+    }
+    if (out.proteccion === 'fuera') {
       return {
         border: 'rgba(255, 92, 122, 0.5)',
         bg: 'rgba(255, 92, 122, 0.08)',
         color: 'var(--alert)',
         title: 'Ventilación fuera del rango protector',
-        detail: `${out.vtPorKgPcp.toFixed(1)} mL/kg de peso predicho y ΔP de ${out.driving.toFixed(0)} cmH₂O. Bajar el volumen corriente es lo primero.`,
+        detail: `${resumen} Bajar el volumen corriente es lo primero.`,
       };
     }
-    if (out.pafi < 150) {
+    if (out.proteccion === 'limite') {
+      return { ...ambar, title: 'Presión de distensión en zona de atención', detail: resumen };
+    }
+    if (out.pronoIndicado) {
       return {
         border: 'rgba(233, 180, 76, 0.5)',
         bg: 'rgba(233, 180, 76, 0.08)',
@@ -82,9 +109,9 @@ export const LungLab: React.FC = () => {
       bg: 'rgba(52, 211, 153, 0.07)',
       color: 'var(--ok)',
       title: 'Ventilación dentro del rango protector',
-      detail: `${out.vtPorKgPcp.toFixed(1)} mL/kg de peso predicho, ΔP ${out.driving.toFixed(0)} cmH₂O y meseta ${inputs.presionMeseta} cmH₂O.`,
+      detail: resumen,
     };
-  }, [out.vtPorKgPcp, out.driving, out.pafi, inputs.presionMeseta]);
+  }, [out, inputs.presionMeseta, inputs.soporte]);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
@@ -189,7 +216,7 @@ export const LungLab: React.FC = () => {
             <div className="slider-head">
               <label>Volumen corriente</label>
               <span className="val" style={{ color: vtColor }}>
-                {inputs.vtMl} mL · {out.vtPorKgPcp.toFixed(1)} mL/kg PCP
+                {invasiva ? `${inputs.vtMl} mL · ${out.vtPorKgPcp.toFixed(1)} mL/kg PCP` : 'No aplica'}
               </span>
             </div>
             <input
@@ -222,8 +249,8 @@ export const LungLab: React.FC = () => {
           <div className="slider-control">
             <div className="slider-head">
               <label>Presión meseta (pausa inspiratoria)</label>
-              <span className="val" style={{ color: inputs.presionMeseta > 30 ? 'var(--alert)' : 'var(--gag)' }}>
-                {inputs.presionMeseta} cmH₂O
+              <span className="val" style={{ color: !invasiva ? 'var(--muted)' : inputs.presionMeseta > 30 ? 'var(--alert)' : 'var(--gag)' }}>
+                {invasiva ? `${inputs.presionMeseta} cmH₂O` : 'No aplica'}
               </span>
             </div>
             <input
@@ -374,7 +401,7 @@ export const LungLab: React.FC = () => {
             <div className="kpi-card">
               <div className="kpi-label">VT / kg de PCP</div>
               <div className="kpi-value" style={{ color: vtColor }}>
-                {out.vtPorKgPcp.toFixed(1)}
+                {invasiva ? out.vtPorKgPcp.toFixed(1) : '—'}
               </div>
               <div className="kpi-sub">Meta ≈ 6 · alerta &gt; 8</div>
             </div>
@@ -382,9 +409,11 @@ export const LungLab: React.FC = () => {
             <div className="kpi-card">
               <div className="kpi-label">Presión de distensión</div>
               <div className="kpi-value" style={{ color: dpColor }}>
-                {out.driving.toFixed(0)}
+                {out.driving !== null ? out.driving.toFixed(0) : '—'}
               </div>
-              <div className="kpi-sub">ΔP = meseta − PEEP</div>
+              <div className="kpi-sub">
+                {out.driving !== null ? 'ΔP = meseta − PEEP' : invasiva ? 'Datos incompatibles' : 'No aplica'}
+              </div>
             </div>
 
             <div className="kpi-card">
@@ -405,11 +434,11 @@ export const LungLab: React.FC = () => {
               <div className="kpi-label">Cor pulmonale</div>
               <div
                 className="kpi-value"
-                style={{ color: out.corPulmonale.puntaje >= 2 ? 'var(--prot)' : 'var(--ok)' }}
+                style={{ color: out.corPulmonale.puntaje === null ? 'var(--muted)' : out.corPulmonale.puntaje >= 2 ? 'var(--prot)' : 'var(--ok)' }}
               >
-                {out.corPulmonale.puntaje}/4
+                {out.corPulmonale.puntaje !== null ? `${out.corPulmonale.puntaje}/4` : '—'}
               </div>
-              <div className="kpi-sub">Mekontso Dessap 2016</div>
+              <div className="kpi-sub">{out.corPulmonale.puntaje !== null ? 'Mekontso Dessap 2016' : 'No interpretable sin ΔP'}</div>
             </div>
           </div>
 
@@ -441,15 +470,15 @@ export const LungLab: React.FC = () => {
                 <rect x="20" y="100" width={anchoAireado} height="42" rx="6" fill="rgba(63,216,200,0.22)" stroke="#3FD8C8" />
 
                 {/* Volumen corriente sobre el pulmón aireado */}
-                <rect
+                {out.compliance !== null && <rect
                   x="20"
                   y="100"
                   width={Math.min(anchoAireado, anchoAireado * ocupacion)}
                   height="42"
                   rx="6"
                   fill={out.vtPorKgPcp > 8 ? 'rgba(255,92,122,0.55)' : 'rgba(52,211,153,0.45)'}
-                />
-                {ocupacion > 1 && (
+                />}
+                {out.compliance !== null && ocupacion > 1 && (
                   <rect
                     x={20 + anchoAireado}
                     y="100"
@@ -460,7 +489,7 @@ export const LungLab: React.FC = () => {
                   />
                 )}
                 <text x="20" y="160" fill="#9DB1C8" fontSize="9.5" fontFamily="IBM Plex Mono">
-                  VT {inputs.vtMl} mL = {out.vtPorKgPcp.toFixed(1)} mL/kg de PCP
+                  {out.compliance !== null ? `VT ${inputs.vtMl} mL = ${out.vtPorKgPcp.toFixed(1)} mL/kg de PCP` : 'Sin mecánica interpretable: el esquema no representa a este paciente.'}
                 </text>
                 <text x="20" y="172" fill="#6F8BA8" fontSize="8.5" fontFamily="IBM Plex Mono">
                   Esquema didáctico: el mismo volumen ocupa una fracción mayor cuanto menos pulmón queda.
@@ -474,7 +503,12 @@ export const LungLab: React.FC = () => {
                 B · Riesgo de cor pulmonale agudo
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
-                {out.corPulmonale.factores.map((f) => (
+                {out.corPulmonale.puntaje === null && (
+                  <div style={{ fontSize: 12.5, color: 'var(--muted)' }}>
+                    No interpretable: el puntaje se derivó en SDRA con ventilación invasiva y necesita una ΔP válida.
+                  </div>
+                )}
+                {out.corPulmonale.puntaje !== null && out.corPulmonale.factores.map((f) => (
                   <div
                     key={f.nombre}
                     style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 12.5 }}
@@ -528,7 +562,9 @@ export const LungLab: React.FC = () => {
             <div style={{ display: 'flex', flexDirection: 'column', gap: 9 }}>
               {out.conductas.map((c) => (
                 <div key={c.titulo} style={{ display: 'flex', gap: 9, alignItems: 'flex-start' }}>
-                  {c.tono === 'red' ? (
+                  {c.tono === 'neutro' ? (
+                    <Wind size={15} color="#6F8BA8" style={{ marginTop: 2, flexShrink: 0 }} />
+                  ) : c.tono === 'red' ? (
                     <Wind size={15} color="#FF5C7A" style={{ marginTop: 2, flexShrink: 0 }} />
                   ) : c.tono === 'amber' ? (
                     <Stethoscope size={15} color="#E9B44C" style={{ marginTop: 2, flexShrink: 0 }} />
@@ -538,7 +574,7 @@ export const LungLab: React.FC = () => {
                   <div style={{ fontSize: 12.5 }}>
                     <strong
                       style={{
-                        color: c.tono === 'red' ? 'var(--alert)' : c.tono === 'amber' ? 'var(--prot)' : 'var(--ok)',
+                        color: c.tono === 'neutro' ? 'var(--ink)' : c.tono === 'red' ? 'var(--alert)' : c.tono === 'amber' ? 'var(--prot)' : 'var(--ok)',
                       }}
                     >
                       {c.titulo}

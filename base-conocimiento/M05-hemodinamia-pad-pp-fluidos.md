@@ -251,7 +251,7 @@ Motor ANDROMEDA-SHOCK-2:
 
 ### 4.4 Presets clínicos obligatorios (mínimo 4)
 1. **Preset 1 — Vasoplejia temprana pura (Perfil Ko 2026):** `PAS 96 / PAD 40 / FC 120 / PVC 6 / NA 0,18 bitartrato / PPV 14% / SVV 12% / CRT 4,0 s / Sinusal+VM ON`.
-   - *Lectura:* $\text{PAM } 59$, $\text{PP } 56$ (en zona $40\text{–}70$), $\text{DSI } 3{,}00$, $\text{VNERi } 1{,}85$ ($<2{,}6$). Dispara recomendación ANDROMEDA-2 Tier 1 + ARISE FLUIDS: iniciar/escalar NA precoz para llevar $\text{PAD} \ge 50$ y recuperar $\text{VNERi}$ hacia zona estable sin inundar de cristaloides.
+   - *Lectura:* $\text{PAM } 59$, $\text{PP } 56$ (en zona $40\text{–}70$), $\text{DSI } 3{,}00$, $\text{VNERi } 1{,}85$ ($<2{,}6$). Escenario del Tier 1 de ANDROMEDA-SHOCK-2 ($\text{PAD} < 50$ con $\text{CRT}$ prolongado): considerar NA precoz. ARISE FLUIDS fue neutro en su desenlace primario y no define una conducta por $\text{PAD}$. El $\text{VNERi}$ es una asociación pronóstica, no una meta para titular.
 2. **Preset 2 — Anciano rígido "normotenso falso" ($\text{PP} > 70\text{ mmHg}$):** `PAS 138 / PAD 48 / FC 104 / PVC 10 / NA 0,25 bitartrato / PPV 11% / SVV 11% / CRT 3,8 s / HTA crónica ON`.
    - *Lectura:* $\text{PAM } 78\text{ mmHg}$ aparente tranquilizadora, pero **$\text{PP } 90\text{ mmHg}$** ($>70$, riesgo Ji 2026 en $>65\text{ años}$), **$\text{PAD } 48 < 50$**, $\text{DSI } 2{,}17$. Enseña a no subir a ciegas PAM a $85\text{ mmHg}$ (OPTPRESS 2025) ni suspender NA solo por ver PAS 138.
 3. **Preset 3 — Bajo volumen sistólico ($\text{PP} < 40\text{ mmHg}$):** `PAS 78 / PAD 46 / FC 128 / PVC 4 / NA 0,10 bitartrato / PPV 21% / SVV 16% / CRT 4,8 s / Sinusal+VM ON`.
