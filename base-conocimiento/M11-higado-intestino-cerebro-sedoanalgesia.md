@@ -64,7 +64,7 @@ El epitelio intestinal monocapa renovado desde criptas depende del acoplamiento 
 - **Microbioma, Fibra, Probióticos y SDD:**
   - **Wozniak et al. 2024:** la pérdida rápida de diversidad $\alpha$ del microbioma intestinal (caída del índice de **Shannon $-0{,}1/\text{día}$**) duplicó el riesgo de muerte/sobreinfección (**$\text{HR } 1{,}99$**), fundamentando la restricción de antianaeróbicos innecesarios en **SSC 2026** ([M09](#module-M09)).
   - **Fibra enteral:** la inulina fue neutra en un ECA fase 2 en sepsis (2025), y una fórmula con fructooligosacáridos en trauma ventilado (**Serbanescu 2025**) **aceleró** la pérdida de *Bifidobacterium* y la expansión de enterobacterias, sobre todo en quienes venían con antibióticos antianaeróbicos. No agregar fibra "para reparar el microbioma" (la fibra por motilidad es otra discusión). El trasplante de microbiota fecal en críticos tiene solo un piloto sin desenlaces clínicos.
-  - **Probióticos en críticos — Contraindicados en sepsis grave:** **PROSPECT (2021)** documentó bacteriemia/fungemia atribuible al probiótico con **$\text{OR } 14{,}02$**, y **PROPATRIA** demostró exceso de isquemia intestinal letal en pancreatitis grave.
+  - **Probióticos en críticos — Contraindicados en sepsis grave:** **PROSPECT (2021)** encontró *L. rhamnosus* en un sitio estéril, o como germen único o predominante en uno no estéril, con **$\text{OR } 14{,}02$** ($15$ vs $1$ casos; `PMID 34546300`), sin reducir la neumonía, y **PROPATRIA** demostró exceso de isquemia intestinal letal en pancreatitis grave.
   - **Descontaminación Digestiva Selectiva (SuDDICU 2026, `PMID 41159880`, $n = 9.289$):** **neutra en mortalidad hospitalaria a 90 días ($27{,}9\%$ vs $29{,}5\%$; $\text{OR } 0{,}94$)**, con menos bacteriemias (4,9% vs 6,8%) y **menos organismos resistentes ($16{,}8\%$ vs $26{,}8\%$)**: el temor a que "seleccione resistencia" no está sostenido por los datos. El metaanálisis bayesiano actualizado (32 ECAs, $n = 27.687$) sí da **$\text{RR } 0{,}91$** con probabilidad posterior del 99,2% de reducir mortalidad. Ensayado en ecologías con baja prevalencia de multirresistentes, distintas de la nuestra.
 - **Gradación de la injuria gastrointestinal:** AGI III–IV o GIDS 2–4 se asociaron a mortalidad ($\text{OR } 2{,}78$). Sirve como score pronóstico y lenguaje común, no para decidir conducta; el GIDS de 24 h no es confiable y su validación prospectiva (GUTPHOS) no está publicada.
 - **Nutrición en Shock y POCUS Gástrico:**
@@ -119,7 +119,7 @@ El epitelio intestinal monocapa renovado desde criptas depende del acoplamiento 
 1. **Mito: "Un paciente con midazolam en CKRT no acumula droga porque la máquina 'lava' los sedantes."**
    - **Realidad (Smeets 2024; Le Carpentier 2022):** la CKRT depura **$43\%$ de $1\text{-OH-MG}$**, pero **NO depura el midazolam padre**, mientras la IL-6 alta bloquea su metabolismo CYP3A4 ($-24\%$) y el fluconazol multiplica su exposición hasta **$4\times$** (**Ahonen 1999**).
 2. **Mito: "Medimos 'zonulina' sérica comercial y probióticos para sellar el intestino en shock séptico."**
-   - **Realidad (Scheffler 2018; PROSPECT 2021; PROPATRIA):** el ELISA comercial mide **properdina**, no zonulina; y los probióticos aumentan bacteriemia ($\text{OR } 14{,}02$) e isquemia letal en críticos inestables.
+   - **Realidad (Scheffler 2018; PROSPECT 2021; PROPATRIA):** el ELISA comercial mide **properdina**, no zonulina; y los probióticos no redujeron la neumonía y se asociaron a más aislamientos del propio *L. rhamnosus* ($\text{OR } 14{,}02$; PROSPECT), y a más isquemia intestinal en pancreatitis grave (PROPATRIA).
 3. **Mito: "El paciente en shock con vasopresores necesita nutrición enteral plena (25–30 kcal/kg/d) desde el día 1."**
    - **Realidad (NUTRIREA-2/3):** en shock con vasopresores altos, enteral plena precoz dispara isquemia mesentérica ($\text{HR } 3{,}84$); mejor inicio hipocalórico trófico ($6\text{ kcal/kg/d}$).
 4. **Mito: "Solo buscamos síndrome por propofol (PRIS) cuando supera 7 días, y solo buscamos abstinencia opioide después del día 5."**
@@ -142,59 +142,57 @@ El epitelio intestinal monocapa renovado desde criptas depende del acoplamiento 
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Varón de $59\text{ años}$ con shock séptico pulmonar sedado con **propofol a $6{,}5\text{ mg/kg/h}$** durante $44\text{ h}$ para control de asincronía en SDRA. Pese a estabilidad hemodinámica previa, desarrolla bradicardia súbita con patrón ECG tipo Brugada en V1–V2, **lactato $9{,}2\text{ mmol/L}$, $\text{K}^+\ 6{,}4\text{ mEq/L}$, lipemia macroscópica y $\text{CPK } 14.500\text{ U/L}$**. ¿Cuál es la fisiopatología y conducta terapéutica de rescate MÁS adecuada?
-- A) Se trata de un infarto agudo de miocardio por hipovolemia; mantener propofol para bajar consumo cerebral de $\text{O}_2$ e iniciar bicarbonato en bolos rápidos repetidos.
-- B) Es un **Síndrome por Infusión de Propofol (PRIS)** por falla mitocondrial; suspender el propofol ya, cambiar de sedante, tratar la hiperkalemia, iniciar **CKRT** temprana y sostener la hemodinamia, con **ECMO-VA** si el shock es refractario.
-- C) Cambiar a **sevoflurano inhalado** porque SESAR (2025) demostró su superioridad sobre propofol en SDRA grave.
-- D) El umbral de seguridad del propofol para PRIS garantiza ausencia total de riesgo mientras la infusión dure menos de 72 horas sin importar los $\text{mg/kg/h}$.
-- E) Indicar epinefrina en dosis crecientes como único sostén hasta que baje la CPK espontáneamente.
+**Pregunta 1.** Varón de $59\text{ años}$ con SDRA, sedado con **propofol a $6{,}5\text{ mg/kg/h}$ durante $44\text{ h}$**. Aparecen bradicardia, patrón tipo Brugada, lactato de $9{,}2\text{ mmol/L}$, $\text{K}^+\ 6{,}4\text{ mEq/L}$, suero lipémico y $\text{CPK}$ de $14.500\text{ U/L}$. ¿Qué es lo primero?
+- A) Reducir el propofol a la mitad y controlar la CPK y el lactato cada seis horas.
+- B) Mantener el propofol y pedir una coronariografía urgente por las alteraciones nuevas del ECG.
+- C) Mantener el propofol y dar dantroleno por sospecha de hipertermia maligna.
+- D) Cambiar a sevoflurano inhalado, porque mejoró la supervivencia en el SDRA.
+- E) Suspender el propofol, tratar la hiperkalemia y considerar temprano la hemofiltración.
 
-**Pregunta 2.** Una paciente adulta séptica en **CKRT** con inflamación sistémica intensa ($\text{IL-6 } 300\text{ pg/mL}$), creatinina previa en ascenso ($100 \to 200\ \mu\text{mol/L}$) y candidiasis tratada con **fluconazol IV** recibe infusión de **midazolam** por tubuladura de PVC estándar. A partir de los hallazgos de **Smeets (2022, 2024)**, **Le Carpentier (2022)**, **Shudofsky (2026)** y **Ahonen (1999)**, señale la opción CORRECTA:
-- A) La CKRT depura eficientemente el $90\%$ del midazolam padre, anulando el efecto inhibidor de la IL-6 y del fluconazol sobre el CYP3A4.
-- B) El ascenso de IL-6 reduce $\sim 24\%$ el aclaramiento hepático de midazolam vía CYP3A4, fluconazol multiplica hasta $4\times$ la exposición, la caída renal frena $-60\%$ la salida de **$1\text{-OH-MG}$** (aunque la CKRT logra aclarar ~$43\%$ de $1\text{-OH-MG}$, **no** depura midazolam padre) y el plástico de PVC adsorbe droga; todo junto vuelve caótico e impredecible el despertar.
-- C) La evidencia adulta principal para este fenómeno proviene del ensayo de Neupane et al. (2022).
-- D) El metabolito $1\text{-OH-midazolam}$ es farmacológicamente inactivo ($\text{Ki} > 1.000\text{ nM}$).
-- E) Si la paciente convulsiona por encefalopatía, añadir **meropenem a su ácido valproico** mantiene o potencia los niveles de valproato.
+**Pregunta 2.** Paciente séptica en reemplazo renal continuo. Recibió **midazolam durante 6 días y fluconazol durante 4**. La infusión se suspendió hace $36\text{ h}$ y sigue sin despertar. ¿Cuál es la explicación farmacológica más completa?
+- A) Eliminación rápida por el filtro: el midazolam ya no puede explicar la falta de despertar.
+- B) Menor metabolismo por inflamación y fluconazol, con metabolitos activos acumulados.
+- C) Inducción del metabolismo por fluconazol, con una abstinencia que simula el coma.
+- D) Tolerancia al midazolam: a los seis días los receptores dejan de responder al fármaco.
+- E) Falta de metabolitos activos: el midazolam se elimina sin cambios por vía biliar.
 
-**Pregunta 3.** Respecto al eje hepato-intestinal, microbioma y encefalopatía séptica (2018–2026), marque la afirmación CORRECTA:
-- A) Los kits comerciales de "zonulina" sérica miden exclusivamente pre-haptoglobina 2 específica de uniones estrechas intestinales según Scheffler (2018).
-- B) En el monitoreo electroencefalográfico continuo (**Ferlini 2023**, $7.431\text{ h}$), las convulsiones electrográficas francas aparecieron en el $65\%$ de los pacientes sépticos con encefalopatía.
-- C) En **NUTRIREA-2**, la nutrición enteral plena precoz durante shock con vasopresores altos incrementó la isquemia mesentérica (**$\text{HR } 3{,}84$**), y **PROSPECT (2021)** mostró riesgo de bacteriemia con probióticos ($\text{OR } 14{,}02$).
-- D) SuDDICU (2026) demostró que la descontaminación digestiva selectiva reduce la mortalidad hospitalaria en un $20\%$ absoluto en cualquier UCI.
-- E) La vigilancia de abstinencia iatrogénica a opioides (IWS) recién comienza cuando el paciente supera los 7 días de fentanilo sin importar la dosis diaria.
+**Pregunta 3.** Paciente ventilado, en las primeras $24\text{ h}$ de un shock séptico, con noradrenalina a $0{,}6\ \mu\text{g/kg/min}$ en ascenso, abdomen distendido y lactato en aumento. ¿Qué conducta nutricional es la más prudente?
+- A) Iniciar nutrición enteral con todas las calorías, para proteger la mucosa intestinal.
+- B) Iniciar nutrición enteral con todas las calorías y probióticos, para evitar neumonía.
+- C) Postergar la nutrición enteral hasta estabilizar el shock y evaluar isquemia intestinal.
+- D) Iniciar nutrición parenteral con todas las calorías, porque redujo la mortalidad.
+- E) Iniciar nutrición enteral por sonda pospilórica, porque elimina el riesgo de isquemia.
 
-**Pregunta 4.** ¿Qué demostraron **Chen et al. (2026)** sobre la disfunción hepática asociada a sepsis (SALD/SRLI) y **Ferlini / PRORETRO** sobre evaluación neurológica?
-- A) En Chen 2026 (SHAP), valores sutiles de **bilirrubina $> 0{,}75\text{–}0{,}80\text{ mg/dL}$ e $\text{INR} > 1{,}45$** anticipan SRLI antes del criterio clásico ($\text{Bb}>2$, $\text{INR}>1{,}5$), mientras **Ferlini 2023** ($0\%$ convulsiones, $25\%$ descargas periódicas $\text{OR } 8{,}98$) y **PRORETRO** ($\text{P14}>16\text{ ms}$, $\text{HR } 3{,}0$) estratifican gravedad en SAE.
-- B) En shock séptico puro sin drogas, el hígado hipóxico eleva primero la fosfatasa alcalina $>10\times$ con transaminasas normales.
-- C) El estudio de Peng 2024 ($n=51$) demostró definitivamente en un ensayo fase III multicéntrico que todo séptico debe mantenerse con $\text{PAM } 85\text{ mmHg}$.
-- D) El ensayo MENDS2 probó que la dexmedetomidina elimina completamente el delirio respecto al propofol ligero ($0\%$ vs $40\%$).
-- E) La lactatemia y el INR normal excluyen por completo cualquier fallo de glucuronidación o metabolismo de fármacos en el día 5.
+**Pregunta 4.** Se suspende la dexmedetomidina después de $4\text{ días}$. Diez horas más tarde, el paciente tiene una taquicardia supraventricular de $150\text{ lpm}$ que requiere un antiarrítmico. ¿Cómo se relaciona con el fármaco?
+- A) La relación está descartada, porque después de 10 horas ya no queda droga en sangre.
+- B) La relación está confirmada, porque la arritmia apareció después de suspenderla.
+- C) La arritmia indica una sepsis nueva, y corresponde ampliar los antibióticos sin más datos.
+- D) La asociación es posible, pero antes hay que buscar foco, hipovolemia, potasio y dolor.
+- E) La arritmia es una bradicardia compensada, y corresponde indicar atropina en bolo.
 
-<!-- practica-2026-11-26 -->
-**Pregunta 5.** En 7.431 horas de EEG continuo en sépticos sin enfermedad neurológica previa (Ferlini 2023):
-- A) El 25% tuvo estatus epiléptico no convulsivo.
-- B) No hubo convulsiones; las descargas periódicas (25%) se asociaron a encefalopatía, peor función y mortalidad: el cEEG sirve como escala de severidad.
-- C) El EEG fue normal en el 90%.
-- D) Las descargas periódicas requieren antiepilépticos.
-- E) La reactividad del EEG no tuvo valor pronóstico.
+**Pregunta 5.** Paciente séptico sin enfermedad neurológica previa, con encefalopatía. El EEG continuo muestra **descargas periódicas, sin crisis**. Hay reactividad y no hay movimientos anormales. ¿Cómo se interpreta?
+- A) Como marcador de gravedad: buscar causas y no tratarlas como estatus en forma automática.
+- B) Como estatus no convulsivo confirmado: iniciar tres antiepilépticos por vía endovenosa.
+- C) Como un hallazgo sin valor: suspender el monitoreo y no buscar otras causas del cuadro.
+- D) Como signo de muerte encefálica: iniciar la evaluación formal durante ese mismo día.
+- E) Como efecto esperable de la sepsis: la reactividad descarta cualquier mal pronóstico funcional.
 
-**Pregunta 6.** Ensayo **A2B** (*JAMA* 2025) en ventilados: frente a propofol, la dexmedetomidina y la clonidina:
-- A) Acortaron la extubación en 2 días.
-- B) No acortaron el tiempo a extubación y dieron más agitación y más bradicardia grave.
-- C) Redujeron la mortalidad a 180 días.
-- D) Eliminaron el delirium.
-- E) Solo se compararon con midazolam.
+**Pregunta 6.** Paciente séptico ventilado, con buena analgesia y meta de **sedación ligera**. Recibe propofol $1{,}5\text{ mg/kg/h}$ y tiene frecuencia de $54\text{ lpm}$. Se propone cambiar a dexmedetomidina "para extubarlo antes y con menos agitación". ¿Qué respondés?
+- A) Conviene el cambio: en A2B redujo la mortalidad a 180 días frente al propofol.
+- B) Conviene el cambio: en A2B hubo menos agitación, aunque la extubación fue igual.
+- C) Conviene clonidina: en A2B acortó dos días la extubación, sin causar bradicardia.
+- D) No hay motivo para el cambio: en A2B no acortó la extubación y hubo más bradicardia.
+- E) Conviene midazolam: en A2B fue el sedante más seguro para el paciente bradicárdico.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–4)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–6)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* Dosis $> 5\text{ mg/kg/h}$ (Cremer 2001), acidosis láctica, hiperkalemia, lipemia, $\text{CPK}$ muy alta y patrón tipo Brugada hacen el diagnóstico probable. Suspender el propofol es la medida central; la CKRT temprana es recomendación de expertos (Hemphill 2019) y la ECMO-VA se apoya en reportes de casos. La glucosa a dosis altas no es un rescate probado. SESAR 2025 no favoreció al sevoflurano en SDRA.
-2. **Respuesta correcta: B.** *Justificación:* Integra exactamente los hallazgos de la tesis MIRA-PK (**Ítem #4**): Smeets 2022/2024, Le Carpentier 2022, Shudofsky 2026 (descartando Neupane pediátrico), Ahonen 1999 (fluconazol $\times 4$), adsorción en PVC y alerta carbapenem+valproato ($-96\%$).
-3. **Respuesta correcta: C.** *Justificación:* NUTRIREA-2 ($\text{HR } 3{,}84$) y PROSPECT ($\text{OR } 14{,}02$). Descarta A (Scheffler 2018: properdina), B (Ferlini: $0\%$ convulsiones), D (SuDDICU: $27{,}9\%$ vs $29{,}5\%$ NS) y E (**Ítem #12**: $\ge 72\text{ h}$ o $\ge 1.200\ \mu\text{g/d}$ fentanilo).
-4. **Respuesta correcta: A.** *Justificación:* Señala exactamente Chen 2026 SHAP, Ferlini 2023 y PRORETRO, manteniendo cautela frente al $n=51$ de Peng 2024 vs OPTPRESS.
-
-5. **Respuesta correcta: B.** *Justificación:* `PMID 37161485`. En el sedado profundo, el examen de tronco (tusígeno, fotomotor, oculocefalógiro) aporta información gratis (PRORETRO).
-6. **Respuesta correcta: B.** *Justificación:* `PMID 40388916`. En el séptico ventilado manda la profundidad de la sedación más que la molécula (MENDS2).
+1. **Respuesta correcta: E.** Es un **síndrome por infusión de propofol** probable. La medida central es suspenderlo por completo. **Evidencia:** el riesgo crece por encima de $5\text{ mg/kg/h}$ (`PMID 11197401`). Una revisión de 168 casos recomienda considerar temprano la hemofiltración (`PMID 30857601`). **Los errores:** A y B siguen exponiendo a la droga; C trata otra enfermedad, sin fiebre, rigidez ni anestésico inhalatorio; D contradice SESAR: la supervivencia a 90 días fue **menor** con sevoflurano ($47{,}1\%$ vs $55{,}7\%$; `PMID 40098564`). **Prevención:** no superar $4\text{ mg/kg/h}$ por tiempo prolongado, y controlar triglicéridos y CPK. Si el shock es refractario, la ECMO solo tiene respaldo en reportes de casos.
+2. **Respuesta correcta: B.** Se suman tres frenos. **Inflamación:** el aclaramiento bajó un $24\%$ al subir la IL-6 de $116$ a $300\text{ pg/mL}$ (`PMID 35397768`). **Fluconazol:** en diez pacientes críticos, la concentración de midazolam llegó hasta cuatro veces la inicial (`PMID 10341997`). **Riñón:** se acumula el glucurónido activo. **Los errores:** A es falso: el filtro casi no elimina midazolam, aunque sí parte del glucurónido (`PMID 37926072`); C invierte el efecto: el fluconazol inhibe; D no explica un coma; E niega los metabolitos. **Límites:** los estudios de IL-6 y del filtro son en COVID-19, y el segundo tiene cinco pacientes. **No atribuirlo todo a la droga:** descartá estatus no convulsivo, lesión estructural y causas metabólicas.
+3. **Respuesta correcta: C.** El vasopresor en ascenso y un abdomen sospechoso obligan a **frenar y estudiar**. **Evidencia:** en NUTRIREA-2, la vía enteral temprana con calorías completas tuvo más isquemia intestinal que la parenteral ($19$ vs $5$ casos; $\text{HR } 3{,}84$; `PMID 29128300`). En NUTRIREA-3, un aporte bajo redujo a la mitad ese riesgo frente al habitual (`PMID 36958363`). **Los errores:** A y D dan calorías completas en la fase aguda, sin beneficio en la mortalidad; B suma probióticos, que en PROSPECT no redujeron la neumonía y aparecieron como germen aislado con más frecuencia (`PMID 34546300`); E no elimina el riesgo. **Cuando mejore:** empezar con dosis bajas y progresar según la tolerancia.
+4. **Respuesta correcta: D.** Que aparezca después **no prueba que sea por eso**, pero la hipótesis es razonable: al retirar un $\alpha_2$-agonista puede aumentar el tono simpático. **Evidencia:** en Zhong 2026, la taquicardia supraventricular fue más frecuente con dexmedetomidina ($22{,}2\%$ vs $16{,}3\%$; `PMID 41845485`), y la mayoría de los episodios apareció ya sin la infusión. **Los errores:** A niega un posible efecto de rebote; B confunde secuencia con causa; C diagnostica sin datos; E no corresponde al ritmo. **Límite:** es un estudio observacional. **Para la guardia:** bajá la infusión de a poco si fue prolongada, y registrá cuándo se suspendió.
+5. **Respuesta correcta: A.** En Ferlini 2023 ($n = 92$), cerca del $25\%$ tuvo descargas periódicas y **ninguno tuvo crisis**. Las descargas se asociaron a encefalopatía ($\text{OR } 8{,}98$) y a peor evolución funcional ($\text{OR } 3{,}82$; `PMID 37161485`). **Los errores:** B diagnostica un estatus que el trazado no muestra; C descarta una señal útil; D es incompatible con un EEG reactivo; E va demasiado lejos: la reactividad se asoció a mejor evolución, pero no la asegura. **Buscar:** cefepime, uremia, hepatopatía, hipoglucemia y lesión estructural. **Límite:** fue un solo centro y se excluyó a pacientes con enfermedad neurológica previa. Si hay duda de estatus, el EEG se revisa con un especialista.
+6. **Respuesta correcta: D.** En A2B, ni la dexmedetomidina ni la clonidina fueron superiores al propofol para llegar antes a la extubación. Hubo **más agitación** ($\text{RR } 1{,}54$) y **más bradicardia grave** ($\text{RR } 1{,}62$), con igual mortalidad a 180 días (`PMID 40388916`). Este paciente ya está bradicárdico. **Los errores:** A, B y C invierten los resultados; E inventa un grupo: el midazolam no se comparó. **Sepsis en particular:** MENDS2 tampoco encontró diferencias en días sin delirio ni coma, ventilación o mortalidad (`PMID 33528922`). **Lo que cambia la evolución:** analgesia primero, sedación ligera y evaluar todos los días si se puede suspender.
 
 </details>
 

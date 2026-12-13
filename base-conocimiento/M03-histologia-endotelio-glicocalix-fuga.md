@@ -184,41 +184,43 @@ Evolucionaremos `glicocalix-endotelial.html` pasando de un interruptor binario (
 
 ### Preguntas de Opción Múltiple (Estilo Examen SATI R2–R3)
 
-**Pregunta 1:** Un paciente de 62 años cursa el día 2 de shock séptico abdominal. Se solicita un perfil de laboratorio: PCR 180 mg/L y albúmina sérica 2,0 g/dL (20 g/L). Un residente calcula el Índice de Fuga Capilar dividiendo directamente $180 / 20 = 9{,}0$ y concluye que el paciente está "muy por debajo del punto de corte de riesgo (85,55) publicado por Palacios Moguel". ¿Cuál es la interpretación correcta?
-- A) Tiene razón: el valor de 9,0 indica indemnidad endotelial y autoriza reposición agresiva con cristaloides.
-- B) El residente omitió multiplicar por 100 usando PCR en mg/dL: en la escala de Palacios/Cordemans este paciente equivale a **90**, superando tanto el umbral de Cordemans (>61) como el de Palacios (≥85,55), aunque debe interpretarse como marcador inflamatorio-oncótico indirecto y no como medición directa de permeabilidad.
-- C) La fórmula correcta utiliza albúmina al cuadrado en el denominador para compensar la presión oncótica de Gibbs-Donnan.
-- D) El Índice de Fuga Capilar solo puede calcularse si se dispone simultáneamente de Syndecan-1 plasmático >150 ng/mL.
-- E) Con albúmina 2,0 g/dL debe iniciarse albúmina 20% para sostener ≥3,0 g/dL, dado que el ensayo ARISS 2026 demostró reducción significativa de mortalidad a 90 días.
+**Pregunta 1.** Paciente en el día 2 de un shock séptico abdominal, con PCR $180\text{ mg/L}$ y albúmina $20\text{ g/L}$. Un residente divide $180/20 = 9$ y concluye que el índice de fuga capilar es muy bajo, porque el punto de corte que leyó es de $85{,}55$. Ese corte se calculó como PCR en **mg/dL** sobre albúmina en **g/L**, por $100$. ¿Cuál es la lectura correcta?
+- A) En esa escala el índice es 90: supera el corte, aunque no mide la permeabilidad en forma directa.
+- B) En esa escala el índice es 9: está por debajo del corte y permite seguir con cristaloides.
+- C) En esa escala el índice es 900: confirma una fuga capilar masiva y obliga a dar albúmina al 20 %.
+- D) En esa escala el índice es 0,9: hay que repetirlo cuando la albúmina supere los 30 g/L.
+- E) En esa escala el índice es 90: supera el corte y demuestra una lesión directa del glicocálix.
 
-> **Respuesta correcta: B.** *Fundamentación:* En `Palacios 2018` ($\text{PCR mg/dL} / \text{Alb g/L} \times 100 = 18 / 20 \times 100 = 90$) el umbral es ≥85,55; en `García Uribe 2021` el cociente directo ($180/20 = 9{,}0$) tiene corte D3 ≥7,41. Ambos expresan lo mismo con factor ×10. E es falsa porque ARISS 2026 fue neutro a 90d (43,3% vs 45,9%, RR 0,94).
+**Pregunta 2.** En un subestudio de CLOVERS ($n = 574$), la mortalidad a 90 días fue de $9{,}9\%$, $20{,}4\%$ y $44{,}2\%$ según el tercil de **heparán sulfato** basal. La estrategia de fluidos no cambió su nivel a las $24\text{ h}$ ni hubo distinto efecto según el valor inicial. ¿Qué conclusión es correcta?
+- A) Permite elegir la estrategia, porque los del tercil alto mejoran al restringir los fluidos.
+- B) Ayuda a estimar el pronóstico, pero no sirve para elegir entre más fluidos o vasopresores.
+- C) Demuestra que los cristaloides dañan el glicocálix durante las primeras 24 horas de shock.
+- D) Demuestra que bajar el heparán sulfato con un tratamiento reduciría la mortalidad a 90 días.
+- E) No tiene valor pronóstico, porque no cambió con ninguna de las dos estrategias evaluadas.
 
-**Pregunta 2:** En relación con el monitoreo del glicocálix endotelial en sepsis, ¿cuál de las siguientes afirmaciones refleja con mayor exactitud la evidencia publicada en 2025–2026 (Daniyarova 2025, CLOVERS 2025, Wang 2026, EDGE 2026)?
-- A) La reanimación restrictiva con vasopresores precoces en CLOVERS redujo un 50% la degradación de heparán sulfato a las 24 h frente a la estrategia liberal.
-- B) El Syndecan-1 plasmático predice de manera robusta la disfunción orgánica múltiple (MODS) y la falla respiratoria aguda, con homogeneidad metodológica ($I^2 < 20\%$).
-- C) La degradación del glicocálix precede temporalmente a toda respuesta inmune-inflamatoria del huésped, actuando como gatillo primario único del shock.
-- D) El heparán sulfato basal (LC-MS) se asocia fuertemente a mortalidad a 90 días (CLOVERS 2025), pero la estrategia hídrica no modificó el shedding a 24 h; además, Syndecan-1 se asocia a mortalidad (OR 2,04) pero no predijo MODS ni falla respiratoria en el metaanálisis 2025.
-- E) En el estudio EDGE 2026, la región límite perfundida (PBR) por videomicroscopía sublingual fue el predictor multivariable más sólido de progresión a sepsis ($p < 0,001$).
+**Pregunta 3.** Un paciente séptico con edema generalizado recibe albúmina al $20\%$ "para que el líquido vuelva del intersticio al capilar". Según el modelo de Starling revisado, ¿por qué el efecto suele ser menor que el esperado?
+- A) La albúmina no ejerce presión oncótica en el plasma cuando el paciente tiene una sepsis.
+- B) El líquido intersticial vuelve siempre por el extremo venoso, pero tarda más de 48 horas.
+- C) En la mayoría de los capilares no hay reabsorción sostenida: el líquido vuelve por linfáticos.
+- D) El espacio bajo el glicocálix tiene normalmente la misma concentración de albúmina que el plasma.
+- E) La presión hidrostática capilar deja de influir en la filtración cuando cae la albúmina.
 
-> **Respuesta correcta: D.** *Fundamentación:* Resume los cuatro hallazgos clave de auditoría: CLOVERS (`PMID 40315385`) mostró gradiente 9,9→20,4→44,2% pero sin efecto de fluidos a 24h; Daniyarova 2025 (`PMID 41195755`) mostró SYN-1 NS para MODS (OR 2,35) y falla resp (OR 1,05); Wang 2026 (`PMID 41593637`) mostró respuesta inmune ya activa con SYN-1 normal; EDGE (`PMID 41998704`) mostró PBR NS en multivariable ($p=0,1$).
+**Pregunta 4.** Paciente con **traumatismo craneoencefálico grave** que desarrolla shock séptico, con albúmina de $21\text{ g/L}$. Se discute qué fluido usar para reanimar. ¿Cuál es la opción con mejor respaldo?
+- A) Albúmina al 4 %, porque expande más y así reduce el edema cerebral y la mortalidad tardía.
+- B) Albúmina al 20 % hasta llegar a 30 g/L, porque corrige la causa principal de la hipotensión.
+- C) Hidroxietilalmidón al 6 %, porque permanece en el vaso y evita el edema cerebral tardío.
+- D) Solución glucosada al 5 %, porque aporta agua libre sin aumentar la presión intracraneal.
+- E) Cristaloide isotónico y vasopresor, sin albúmina: en el trauma grave se asoció a más muertes.
 
-**Pregunta 3:** Según el Modelo Revisado de Starling (Levick & Michel) en un capilar continuo sano versus uno en shock séptico con pérdida del glicocálix, ¿qué ocurre con la fuerza oncótica transvascular?
-- A) En el extremo venular sano predomina una reabsorción neta masiva de líquido intersticial hacia el capilar gracias a la presión oncótica del intersticio global.
-- B) La fuerza oncótica efectiva se establece entre el plasma luminal y el espacio subglicocálix ($\pi_p - \pi_{sg}$); en salud $\pi_{sg} \approx 0$ y la filtración baja drena por vía linfática sin reabsorción venular neta, mientras que en sepsis colapsan $\sigma$ y $\pi_p - \pi_{sg}$ quedando la fuga gobernada por $P_c$.
-- C) Infundir albúmina al 20% siempre revierte instantáneamente el edema intersticial aunque el coeficiente de reflexión $\sigma$ haya caído a cero.
-- D) El espacio subglicocálix posee una concentración de proteínas idéntica al plasma basal (7 g/dL) para amortiguar cambios de presión hidrostática.
-- E) La albúmina no interactúa con el glicocálix; solo ejerce presión oncótica libre en plasma y su tasa de escape transcapilar (TERA) en sepsis cae por debajo del 1%/hora.
+<details>
+<summary>Ver respuestas y justificación (Preguntas 1–4)</summary>
 
-> **Respuesta correcta: B.** *Fundamentación:* Regla central de no-reabsorción de Michel-Weinbaum/Levick-Michel: en sepsis $\sigma \to 0$, $\pi_{sg} \to \pi_p$ y la TERA sube de ~5%/h a >15%/h.
+1. **Respuesta correcta: A.** Son $18\text{ mg/dL}$ de PCR: $18/20 \times 100 = \mathbf{90}$, por encima de $85{,}55$. El cociente directo también es válido, pero tiene **otros cortes**, diez veces menores. **Los errores:** B, C y D mezclan escalas; E hace bien la cuenta y saca una conclusión que el índice no permite. **Límite:** PCR y albúmina cambian por inflamación, función hepática, nutrición y dilución. El índice es un marcador indirecto: no indica albúmina ni decide por sí solo los fluidos. Los trabajos que dieron origen a los cortes no se pudieron ubicar en PubMed: usalos con cautela.
+2. **Respuesta correcta: B.** Un marcador puede ser **pronóstico sin ser predictivo**: dice quién está peor, no qué tratamiento le conviene. Es lo que mostró CLOVERS (`PMID 40315385`). **Los errores:** A inventa una interacción que se buscó y no apareció; C contradice el resultado a las $24\text{ h}$; D pasa de asociación a causa; E confunde cambiar con el tratamiento con predecir. **Otros marcadores:** en un metaanálisis, el sindecano-1 se asoció a mortalidad, pero no en forma significativa a falla multiorgánica ni respiratoria (`PMID 41195755`). Ninguno tiene hoy un uso establecido para decidir al pie de la cama.
+3. **Respuesta correcta: C.** En el modelo actual, la diferencia oncótica que cuenta es entre el plasma y el **espacio bajo el glicocálix**. En estado estable la filtración disminuye, pero no se invierte en la mayoría de los lechos, y el líquido vuelve por los **linfáticos** (Levick y Michel 2010, `PMID 20200043`). En la sepsis, además, la barrera retiene peor la albúmina. **Los errores:** A es falso, aunque el efecto dure menos; B repite el modelo clásico; D describe la barrera dañada, no la sana; E es al revés: con la barrera dañada la presión hidrostática pesa más. **Para la guardia:** si la presión venosa está alta, bajarla puede ayudar más que sumar albúmina.
+4. **Respuesta correcta: E.** En el análisis *post hoc* de SAFE en traumatismo craneoencefálico, la mortalidad a 24 meses fue mayor con albúmina: $33{,}2\%$ vs $20{,}4\%$ en total ($\text{RR } 1{,}63$) y $41{,}8\%$ vs $22{,}2\%$ en los **graves** ($\text{RR } 1{,}88$; `PMID 17761591`). **Los errores:** A contradice ese resultado; B persigue un número de laboratorio; C usa un coloide contraindicado en la sepsis; D aporta agua libre, que empeora el edema cerebral. **Contraste:** sin trauma de cráneo la discusión es otra: un metaanálisis de 2026 en shock séptico encontró menos mortalidad con albúmina ($\text{RR } 0{,}90$; IC95% $0{,}83\text{–}0{,}99$), con certeza baja (`PMID 42410446`).
 
-**Pregunta 4:** Un paciente séptico con traumatismo craneoencefálico moderado asociado (contusión frontal) presenta albúmina sérica de 2,1 g/dL y shock distributivo. ¿Qué conducta respecto a albúmina es correcta según la evidencia?
-- A) Indicar albúmina al 4% o 20% precozmente para proteger la barrera hematoencefálica y mejorar la sobrevida a 24 meses.
-- B) Evitar soluciones de albúmina en presencia de trauma craneoencefálico (mayor mortalidad demostrada en SAFE-TBI, RR 1,88) y priorizar cristaloides balanceados y soporte vasopresor guiado por respuesta dinámica.
-- C) Administrar albúmina al 20% en carga de 60 g seguida de infusión para mantener ≥3,0 g/dL basado en el beneficio de sobrevida de ARISS 2026.
-- D) Combinar albúmina 5% con heparina de bajo peso molecular para restaurar la expresión de eNOS caveolar en 2 horas.
-- E) Reemplazar cristaloides por hidroxietilalmidón al 6% para preservar $\sigma$ endotelial sin edema cerebral.
-
-> **Respuesta correcta: B.** *Fundamentación:* SAFE-TBI (`N Engl J Med 2007`, RR 1,88, $p<0,001$) y SSC 2026 recomiendan evitar albúmina en TCE; almidones contraindicados en sepsis.
+</details>
 
 ### Casos "Detectá el error de guardia"
 1. **Caso 1 (Albúmina como "esponja" en shock con anasarca):** Residente indica 200 mL de albúmina 20% cada 8 h en paciente con balance +12 L, VExUS 3 y PVC 16 mmHg para "chupar líquido del intersticio" sin evaluar respuesta ni diuresis/UF. *Error:* Con $P_c$ alta, $\sigma \to 0$ y TERA >15%/h, la albúmina fuga al intersticio, empeora congestión/preload venoso y según Li 2025/ARISS no mejora sobrevida ni sustituye la fase de evacuación (ROSE).

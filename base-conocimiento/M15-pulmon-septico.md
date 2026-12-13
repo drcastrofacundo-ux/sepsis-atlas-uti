@@ -205,73 +205,73 @@ En el SDRA séptico, la eco del VD (relación VD/VI, septum paradojal) informa a
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Varón de 1,70 m y 110 kg, con SDRA por neumonía, ventilado con volumen corriente de 660 mL (6 mL/kg de peso real). ¿Qué es lo correcto?
-- A) Está bien ventilado: 6 mL/kg es el estándar de ARMA.
-- B) Hay que subir a 8 mL/kg de peso real por la obesidad.
-- C) El volumen corriente se calcula con el peso predicho por la talla (unos 66 kg en este paciente): 660 mL equivalen a 10 mL/kg de PCP, y hay que bajarlo a alrededor de 400 mL y medir la meseta y la presión de distensión.
-- D) Da igual el volumen corriente mientras la saturación sea mayor de 95%.
-- E) Hay que usar el peso ideal por índice de masa corporal de 25.
+**Pregunta 1.** Varón de $1{,}70\text{ m}$ y $110\text{ kg}$, con SDRA por neumonía, ventilado con un volumen corriente de **$660\text{ mL}$** "porque son $6\text{ mL/kg}$". ¿Qué corresponde?
+- A) Mantenerlo: 6 mL/kg de peso real es el valor que se probó en el ensayo ARMA.
+- B) Subirlo a 880 mL: la obesidad obliga a ventilar con 8 mL/kg del peso real actual.
+- C) Bajarlo a unos 400 mL: se calcula con el peso predicho por la talla, que es 66 kg.
+- D) Bajarlo a unos 500 mL: se calcula con el promedio entre el peso real y el predicho.
+- E) Mantenerlo: el volumen no importa mientras la presión meseta no supere 35 cmH₂O.
 
-**Pregunta 2.** Sobre la presión de distensión ($\Delta P$) en el SDRA, ¿cuál es la afirmación CORRECTA?
-- A) Se calcula como presión pico menos PEEP.
-- B) Un ECA demostró que guiar el ventilador por la $\Delta P$ reduce la mortalidad.
-- C) Solo importa si la presión meseta supera 30 cmH₂O.
-- D) Subir la PEEP siempre baja la $\Delta P$.
-- E) Es $P_{meseta} - PEEP$ (equivale a $V_T / C_{rs}$); en un análisis de 3.562 pacientes, cada 7 cmH₂O más se asoció a un RR de mortalidad de 1,41, incluso con meseta y volumen corriente protectores.
+**Pregunta 2.** Paciente con SDRA, pasivo, con volumen de $400\text{ mL}$, presión pico de $38$, meseta de $29$ y PEEP de $10\text{ cmH}_2\text{O}$. ¿Cuál es la **presión de distensión** y cómo se interpreta?
+- A) 28 cmH₂O: es alta, porque se calcula como la presión pico menos la PEEP total.
+- B) 19 cmH₂O: es alta y se asocia a más mortalidad, aunque la meseta sea menor de 30.
+- C) 19 cmH₂O: es segura, porque el único límite que importa es la meseta menor de 30.
+- D) 9 cmH₂O: es baja, porque se calcula como la diferencia entre presión pico y meseta.
+- E) 39 cmH₂O: es alta, porque se calcula como la suma de la presión meseta y la PEEP.
 
 **Pregunta 3.** Mujer de 45 años con SDRA por neumonía neumocócica, PaO₂/FiO₂ de 110 con FiO₂ de 0,7 y PEEP de 12, a las 18 h de la intubación, con volumen corriente de 6 mL/kg de PCP. ¿Qué medida tiene la mejor evidencia de reducción de mortalidad?
-- A) Maniobra de reclutamiento con PEEP titulada por la mejor distensibilidad.
-- B) Prono en sesiones de al menos 16 h: en PROSEVA bajó la mortalidad a 28 días de 32,8% a 16,0%.
-- C) Óxido nítrico inhalado.
-- D) Titular la PEEP con presión esofágica.
-- E) ECMO venovenosa inmediata, antes de cualquier otra medida.
+- A) Maniobras de reclutamiento, con PEEP alta según la distensibilidad.
+- B) Óxido nítrico inhalado, hasta que la PaO₂/FiO₂ supere los 150 mmHg.
+- C) PEEP guiada por la presión esofágica, con un balón en cada paciente.
+- D) ECMO venovenosa inmediata, antes de probar el decúbito prono.
+- E) Ventilación en prono, en sesiones de al menos 16 horas por día.
 
-**Pregunta 4.** Sobre el bloqueo neuromuscular en el SDRA, señalá lo CORRECTO:
-- A) ROSE confirmó el beneficio de ACURASYS con una mortalidad 10 puntos menor.
-- B) Debe usarse en todo SDRA leve para mejorar la sincronía.
-- C) Produce más debilidad adquirida en todos los ensayos.
-- D) En ROSE, frente a sedación liviana sin bloqueo de rutina, el cisatracurio continuo no cambió la mortalidad a 90 días (42,5% vs 42,8%); la ATS 2024 lo sugiere solo en el SDRA grave temprano.
-- E) ACURASYS mostró una mortalidad cruda significativamente menor con p < 0,001.
+**Pregunta 4.** Paciente con SDRA moderado, $\text{PaO}_2/\text{FiO}_2$ de $140$, **bien adaptado al ventilador con sedación liviana** y ventilación protectora. Se propone cisatracurio continuo durante $48\text{ h}$ de rutina. ¿Cuál es la mejor respuesta?
+- A) Sí, de rutina: ROSE confirmó el beneficio en mortalidad que se había visto antes.
+- B) No de rutina: en ROSE no cambió la mortalidad; reservarlo para casos seleccionados.
+- C) Sí, de rutina: evita la debilidad muscular, porque reduce el esfuerzo del diafragma.
+- D) No, en ningún caso: los dos ensayos grandes demostraron que aumenta la mortalidad.
+- E) Sí, sin sedación: el bloqueo permite suspender los sedantes y así evitar el delirio.
 
-**Pregunta 5.** Varón de 62 años con NAC grave en la UTI, con alto flujo, sin shock y sin gripe. Sobre los corticoides, ¿cuál es la lectura correcta?
-- A) Todos los ensayos fueron negativos y no hay que darlos.
-- B) La hidrocortisona 200 mg/día de CAPE COD bajó la mortalidad a 28 días (6,2% vs 11,9%) y redujo la intubación; ESCAPe y REMAP-CAP fueron negativos, así que el respaldo es para la población de CAPE COD.
-- C) REMAP-CAP demostró un beneficio claro de 7 días de hidrocortisona.
-- D) La dexametasona de DEXA-ARDS está indicada en toda NAC, haya o no SDRA.
-- E) La metilprednisolona de ESCAPe redujo la mortalidad a la mitad.
+**Pregunta 5.** Varón de $62$ años con **neumonía de la comunidad grave**, en la UTI con alto flujo hace $6\text{ h}$. No tiene shock, gripe ni inmunosupresión. ¿Qué corresponde con los corticoides?
+- A) Considerar hidrocortisona 200 mg por día: se parece a los pacientes de CAPE COD.
+- B) No indicarlos: todos los ensayos en neumonía grave tuvieron resultados negativos.
+- C) Indicar dexametasona 20 mg por día: es el esquema probado en toda neumonía grave.
+- D) Esperar a la intubación: solo mostraron beneficio en pacientes ya ventilados.
+- E) Indicar metilprednisolona 20 días: en ESCAPe redujo la mortalidad a los 60 días.
 
-**Pregunta 6.** Sobre la oxigenación en el paciente ventilado, ¿cuál es la afirmación CORRECTA?
-- A) Una meta de PaO₂ de 60 mmHg redujo la mortalidad frente a 90 mmHg en HOT-ICU.
-- B) Saturar 100% previene la hipoxia tisular y baja la mortalidad.
-- C) En UK-ROX, una meta conservadora de SpO₂ del 90% bajó la exposición al oxígeno un 29% sin cambiar la mortalidad a 90 días (35,4% vs 34,9%).
-- D) La hiperoxia está demostrada como causa de muerte en todos los ensayos.
-- E) UK-ROX incluyó solo pacientes con SDRA grave.
+**Pregunta 6.** Paciente ventilado por sepsis abdominal, estable, con $\text{FiO}_2\ 0{,}60$ y $\text{SpO}_2\ 100\%$. El equipo prefiere dejarlo así "por seguridad". ¿Qué mostró **UK-ROX** al usar una meta cercana al $90\%$?
+- A) Menos exposición al oxígeno, con una mortalidad claramente menor.
+- B) Menos exposición al oxígeno, con más muertes por isquemia intestinal.
+- C) Menos exposición al oxígeno, con una mortalidad similar a los 90 días.
+- D) La misma exposición al oxígeno, porque el equipo no cumplió la meta.
+- E) Más días de ventilación, porque la hipoxemia demoró la extubación.
 
-**Pregunta 7.** Paciente con shock séptico de foco pulmonar, ya sin vasopresores al día 3, con balance acumulado de +9 L y SDRA moderado. Según **FACTT**, ¿qué es lo esperable con una estrategia conservadora de fluidos?
-- A) Más días libres de ventilador (14,6 vs 12,1) y de UTI, sin más shock ni diálisis, aunque sin diferencia significativa en la mortalidad a 60 días.
-- B) Menor mortalidad a 60 días, con diferencia significativa.
-- C) Más insuficiencia renal con requerimiento de diálisis.
-- D) Peor oxigenación.
-- E) Que hay que restringir fluidos también en la primera hora del shock.
+**Pregunta 7.** Paciente con SDRA moderado, en el día $3$ de un shock séptico. Está **sin vasopresores hace $18\text{ h}$**, con buena perfusión y un balance acumulado de $+9\text{ L}$. ¿Qué cabe esperar de una estrategia conservadora de fluidos, según FACTT?
+- A) Menor mortalidad a los 60 días, con una diferencia claramente significativa.
+- B) Más diálisis, porque el balance negativo daña el riñón después del shock.
+- C) Más episodios de shock, porque el paciente todavía necesita volumen extra.
+- D) Ningún cambio, porque el balance no influye en la ventilación mecánica.
+- E) Más días sin ventilador, sin una reducción significativa de la mortalidad.
 
-**Pregunta 8.** En el SDRA moderado a grave por neumonía, con $\Delta P$ de 19 cmH₂O, PaO₂/FiO₂ de 120 y PaCO₂ de 52 mmHg, el paciente sigue hipotenso. ¿Qué conviene evaluar primero?
-- A) Dar 2 L de cristaloides porque la hipotensión es por hipovolemia.
-- B) Subir la PEEP a 20 cmH₂O para mejorar la oxigenación.
-- C) Pedir una radiografía para descartar neumotórax antes de cualquier otra cosa.
-- D) Iniciar ECMO venoarterial.
-- E) El VD con eco: el paciente reúne los cuatro predictores de cor pulmonale agudo (neumonía, $\Delta P \ge 18$, PaO₂/FiO₂ $< 150$ y PaCO₂ $\ge 48$); el VD dilatado no responde a volumen y el prono fue protector.
+**Pregunta 8.** Paciente con SDRA por neumonía, con presión de distensión de $19\text{ cmH}_2\text{O}$, $\text{PaO}_2/\text{FiO}_2$ de $120$ y $\text{PaCO}_2$ de $52\text{ mmHg}$. Está **hipotenso a pesar de la noradrenalina**. ¿Qué conviene hacer primero?
+- A) Una carga de 2.000 mL, porque seguramente tiene hipovolemia.
+- B) Una PEEP de 20 cmH₂O, para mejorar primero la oxigenación.
+- C) Una ECMO venoarterial, porque el cuadro ya es refractario.
+- D) Un ecocardiograma, para buscar una falla del ventrículo derecho.
+- E) Una infusión de furosemida, para descargar los dos ventrículos.
 
 <details>
 <summary>Ver respuestas y justificación (Preguntas 1–8)</summary>
 
-1. **Respuesta correcta: C.** *Justificación:* el PCP de un varón de 170 cm es $50 + 0{,}91 \times (170 - 152{,}4) \approx 66$ kg. ARMA usó 6 mL/kg de PCP (`PMID 10793162`). En LUNG SAFE, menos de dos tercios recibieron 8 mL/kg o menos (`PMID 26903337`).
-2. **Respuesta correcta: E.** *Justificación:* Amato 2015 (`PMID 25693014`): RR 1,41 por desvío estándar (~7 cmH₂O) y 1,36 en los "protegidos". Es un análisis de mediación, no un ECA. La $\Delta P$ usa la meseta, no la presión pico.
-3. **Respuesta correcta: B.** *Justificación:* PROSEVA (`PMID 23688302`): HR 0,39 a 28 días. ART aumentó la mortalidad con reclutamiento (`PMID 28973363`), EPVent-2 fue negativo (`PMID 30776290`) y la ECMO viene después de la ventilación protectora y el prono (`PMID 29791822`).
-4. **Respuesta correcta: D.** *Justificación:* ROSE (`PMID 31112383`) y ATS 2024 (`PMID 38032683`). En ACURASYS la mortalidad cruda a 90 días fue 31,6% vs 40,7% con p = 0,08; el beneficio fue en la ajustada (HR 0,68) y no hubo más paresia (`PMID 20843245`).
-5. **Respuesta correcta: B.** *Justificación:* CAPE COD (`PMID 36942789`), ESCAPe (`PMID 35723686`: 16% vs 18%) y REMAP-CAP (`PMID 40261382`: cortado por futilidad). DEXA-ARDS se hizo en SDRA moderado a grave establecido, no en toda NAC (`PMID 32043986`).
-6. **Respuesta correcta: C.** *Justificación:* UK-ROX (`PMID 40501321`), con 16.500 ventilados en general. HOT-ICU no mostró diferencia (42,9% vs 42,4%; `PMID 33471452`).
-7. **Respuesta correcta: A.** *Justificación:* FACTT (`PMID 16714767`): mortalidad 25,5% vs 28,4% (p = 0,30), días libres de ventilador 14,6 vs 12,1 y diálisis 10% vs 14%. Se aplicó después de la fase de shock; la reanimación inicial sigue otra lógica ([M05](#module-M05)).
-8. **Respuesta correcta: E.** *Justificación:* Mekontso Dessap 2016 (`PMID 26650055`): cor pulmonale agudo en el 22%, con mortalidad del 57% en el grave frente a 42%, y el prono como factor protector. Subir más la PEEP aumenta la poscarga del VD.
+1. **Respuesta correcta: C.** El tamaño del pulmón depende de la talla y del sexo, no del peso que marca la balanza. **Evidencia:** El PCP de un varón de 170 cm es $50 + 0{,}91 \times (170 - 152{,}4) \approx 66$ kg. ARMA usó 6 mL/kg de PCP (`PMID 10793162`). En LUNG SAFE, menos de dos tercios recibieron 8 mL/kg o menos (`PMID 26903337`). Los $660\text{ mL}$ equivalen a $10\text{ mL/kg}$ de peso predicho. **Los errores:** A cambia el peso que usó ARMA; B agrava el problema: el pulmón no crece con el peso; D inventa un punto medio; E ignora el volumen y tolera una meseta alta. **Después del cambio:** medí meseta y presión de distensión, subí la frecuencia si hace falta y controlá el pH. En la obesidad, parte de la meseta se debe a la pared torácica.
+2. **Respuesta correcta: B.** La presión de distensión es la meseta menos la PEEP total, y refleja el esfuerzo que soporta el pulmón disponible. **Evidencia:** Amato 2015 (`PMID 25693014`): RR 1,41 por desvío estándar (~7 cmH₂O) y 1,36 en los "protegidos". Es un análisis de mediación, no un ECA. La $\Delta P$ usa la meseta, no la presión pico. El cálculo es $29 - 10 = \mathbf{19\text{ cmH}_2\text{O}}$. **Los errores:** A y D usan la presión pico, que incluye la resistencia de la vía aérea; C calcula bien y concluye mal; E suma en lugar de restar. **Qué hacer:** revisar el volumen corriente, probar otra PEEP y mirar si la distensibilidad mejora, y evaluar prono. **Límite:** ningún ensayo demostró que guiar el ventilador por este número reduzca la mortalidad. Medila con el paciente sin esfuerzo.
+3. **Respuesta correcta: E.** En el SDRA moderado a grave con ventilación ya optimizada, el prono prolongado es la medida con mejor evidencia de supervivencia. **Evidencia:** PROSEVA (`PMID 23688302`): HR 0,39 a 28 días. ART aumentó la mortalidad con reclutamiento (`PMID 28973363`), EPVent-2 fue negativo (`PMID 30776290`) y la ECMO viene después de la ventilación protectora y el prono (`PMID 29791822`). En PROSEVA, la mortalidad a 28 días fue de $16{,}0\%$ en prono y de $32{,}8\%$ en supino. **Los errores:** A contradice ART; B mejora la oxigenación por un tiempo, no la supervivencia; C no fue superior en EPVent-2; D invierte el orden. **Antes de pronar:** asegurá tubo y accesos, frená la nutrición si hace falta y acordá roles. Vasopresores en dosis estables, obesidad o reemplazo renal no lo contraindican por sí solos.
+4. **Respuesta correcta: B.** Si el paciente está bien adaptado con sedación liviana, el bloqueo obliga a profundizarla sin un beneficio demostrado. **Evidencia:** ROSE (`PMID 31112383`) y ATS 2024 (`PMID 38032683`). En ACURASYS la mortalidad cruda a 90 días fue 31,6% vs 40,7% con p = 0,08; el beneficio fue en la ajustada (HR 0,68) y no hubo más paresia (`PMID 20843245`). En ROSE, la mortalidad a 90 días fue de $42{,}5\%$ vs $42{,}8\%$. **Los errores:** A invierte ROSE; C no tiene respaldo; D exagera: no hubo exceso de muertes; E es **peligroso**: un paciente bloqueado sin sedación profunda puede estar despierto y paralizado. **Cuándo considerarlo:** SDRA grave temprano, asincronía peligrosa que no cede, o para facilitar el prono. Siempre con sedación profunda asegurada, y revisando la indicación cada día.
+5. **Respuesta correcta: A.** La hidrocortisona temprana mostró menos muertes en neumonía grave sin shock, un cuadro parecido al de este paciente. **Evidencia:** CAPE COD (`PMID 36942789`), ESCAPe (`PMID 35723686`: 16% vs 18%) y REMAP-CAP (`PMID 40261382`: cortado por futilidad). DEXA-ARDS se hizo en SDRA moderado a grave establecido, no en toda NAC (`PMID 32043986`). En CAPE COD, la mortalidad a 28 días fue de $6{,}2\%$ vs $11{,}9\%$, y hubo menos intubaciones. **Los errores:** B omite CAPE COD; C traslada a toda neumonía un esquema de SDRA; D es al revés: en CAPE COD la mayoría no estaba intubada; E le atribuye a ESCAPe un beneficio que no tuvo. **Límite:** la evidencia no es uniforme. Antes de indicarlos, descartá gripe, tuberculosis y hongos, y después controlá la glucemia.
+6. **Respuesta correcta: C.** Bajar la meta de oxígeno es seguro y evita una exposición innecesaria, aunque no salvó más vidas. **Evidencia:** UK-ROX (`PMID 40501321`), con 16.500 ventilados en general. HOT-ICU no mostró diferencia (42,9% vs 42,4%; `PMID 33471452`). La mortalidad fue de $35{,}4\%$ con la meta conservadora y de $34{,}9\%$ con el cuidado habitual, con un $29\%$ menos de exposición. **Los errores:** A y B inventan un efecto en la mortalidad; D y E no corresponden a los resultados. **En la práctica:** no hace falta sostener $100\%$. Bajar la $\text{FiO}_2$ a una saturación de $92\text{–}96\%$ evita el exceso y deja margen para el error del oxímetro, que puede sobrestimar en piel oscura o con mala perfusión.
+7. **Respuesta correcta: E.** Superado el shock, sacar líquido ayuda a salir antes del ventilador. **Evidencia:** FACTT (`PMID 16714767`): mortalidad 25,5% vs 28,4% (p = 0,30), días libres de ventilador 14,6 vs 12,1 y diálisis 10% vs 14%. Se aplicó después de la fase de shock; la reanimación inicial sigue otra lógica ([M05](#module-M05)). **Los errores:** A le atribuye un efecto que no fue significativo; B y C son temores razonables que el ensayo no confirmó; D contradice los $2{,}5$ días más sin ventilador. **Cuándo no:** durante el shock, con mala perfusión o con vasopresores en ascenso. **Cómo:** furosemida según respuesta, con control de potasio, sodio y perfusión, y metas de balance que se revisan cada día.
+8. **Respuesta correcta: D.** La hipotensión en un SDRA con presiones altas obliga a mirar el ventrículo derecho antes de dar volumen o subir la PEEP. **Evidencia:** Mekontso Dessap 2016 (`PMID 26650055`): cor pulmonale agudo en el 22%, con mortalidad del 57% en el grave frente a 42%, y el prono como factor protector. Subir más la PEEP aumenta la poscarga del VD. Este paciente reúne los **cuatro** factores de riesgo: neumonía, presión de distensión de $18$ o más, $\text{PaO}_2/\text{FiO}_2$ menor de $150$ y $\text{PaCO}_2$ de $48$ o más. **Los errores:** A puede dilatar más el ventrículo derecho; B le aumenta la poscarga; C se adelanta: falta el diagnóstico; E trata sin saber si hay congestión. **Si se confirma:** bajar la presión de distensión y la $\text{PaCO}_2$, sostener la presión con noradrenalina y considerar prono. En la misma ecografía, descartá neumotórax y taponamiento.
 
 </details>
 

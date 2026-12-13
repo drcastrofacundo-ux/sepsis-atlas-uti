@@ -207,72 +207,72 @@ Un metaanálisis de 2026 juntó **155 estudios con 403 modelos**: el 85% de las 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
 **Pregunta 1.** Paciente de 68 años en shock séptico de foco urinario. En la guardia recibió la primera dosis de antibiótico a los 40 minutos, antes de tomar hemocultivos. ¿Cuál es la conducta correcta?
-- A) No tomar hemocultivos: después del antibiótico ya no sirven.
-- B) Tomar 2–3 sets de hemocultivos cuanto antes: la sensibilidad baja, pero dentro de las 2 h sigue detectando alrededor de la mitad de las bacteriemias, y sumar urocultivo aumenta la identificación del germen.
-- C) Suspender el antibiótico 24 h para tomar cultivos limpios.
-- D) Tomar un solo hemocultivo de 5 mL desde el catéter recién colocado.
-- E) Pedir procalcitonina y decidir según el valor si vale la pena cultivar.
+- A) Tomar dos o tres sets cuanto antes, sumar urocultivo y continuar el tratamiento.
+- B) No tomar hemocultivos: después de la primera dosis siempre resultan negativos.
+- C) Suspender el antibiótico durante 24 horas y tomar los cultivos antes de reiniciar.
+- D) Tomar un solo hemocultivo del catéter recién colocado, para evitar otra punción.
+- E) Pedir procalcitonina y tomar los hemocultivos solo si el resultado es elevado.
 
-**Pregunta 2.** Sobre la procalcitonina (PCT) en sepsis, señalá la opción CORRECTA:
-- A) PRONTO mostró que sumar PCT al NEWS2 redujo un tercio el inicio de antibióticos en la guardia.
-- B) En ADAPT-Sepsis, la PCR acortó más la duración antibiótica que la PCT.
-- C) La SSC 2021 recomienda usar la PCT para decidir cuándo **empezar** antibióticos en sepsis.
-- D) La PCT sirve para **suspender**: en ADAPT-Sepsis acortó 0,88 días con mortalidad no inferior, y un metaanálisis de 2026 estimó −2 días con RR de mortalidad 0,95; en cambio, no cambió el inicio de antibióticos en la guardia (PRONTO).
-- E) Una PCT alta confirma infección bacteriana aunque el paciente esté en el posoperatorio de una cirugía mayor.
+**Pregunta 2.** Paciente con neumonía y sepsis, en el día $5$ de antibióticos. Está estable, con el foco controlado, y la **procalcitonina bajó de $12$ a $1{,}1\text{ ng/mL}$**. ¿Cómo conviene usar ese resultado?
+- A) Para ampliar el espectro, porque todavía no alcanzó un valor considerado normal.
+- B) Para completar 14 días, porque solo un valor indetectable permite suspenderlo.
+- C) Para confirmar que la infección era bacteriana, porque el valor inicial era alto.
+- D) Para ignorarlo, porque la proteína C reactiva acorta más el tratamiento antibiótico.
+- E) Para apoyar la suspensión del antibiótico, junto con la buena evolución clínica.
 
-**Pregunta 3.** Sobre el momento del control de foco en sepsis, ¿cuál es la lectura correcta de la evidencia?
-- A) Un ECA demostró que operar antes de las 6 h reduce la mortalidad a la mitad en todos los focos.
-- B) La evidencia es observacional: Reitz 2022 asoció el control antes de 6 h a menor mortalidad ajustada (aOR 0,71), con más efecto en el foco abdominal y de partes blandas, mientras que otros estudios no encontraron un umbral horario claro.
-- C) El momento no importa: ningún estudio asoció la demora a más mortalidad.
-- D) El control de foco solo importa si los hemocultivos son positivos.
-- E) En el foco ortopédico o craneal, operar antes de 6 h tuvo el mayor beneficio.
+**Pregunta 3.** Paciente con peritonitis por perforación y shock séptico. A las $3\text{ h}$ está reanimado, con noradrenalina y antibióticos. El quirófano está disponible. Se propone esperar a mañana "para operarlo mejor compensado". ¿Cuál es la mejor respuesta?
+- A) Operar ahora: un ensayo aleatorizado demostró beneficio antes de las seis horas.
+- B) Esperar a mañana: el momento del control del foco no influye en la mortalidad.
+- C) Operar ahora: demorar el control del foco se asocia a más muertes en el abdomen.
+- D) Esperar los hemocultivos: solo conviene operar si confirman una bacteriemia.
+- E) Esperar a suspender la noradrenalina: operar con vasopresores está contraindicado.
 
-**Pregunta 4.** Varón de 55 años con necrosis pancreática infectada (gas en la colección en la TC), sin shock, en el día 12 de evolución. Según **POINTER**, ¿qué conducta es más razonable?
-- A) Drenaje percutáneo y necrosectomía en las próximas 24 h, porque el control de foco siempre es urgente.
-- B) Laparotomía con necrosectomía abierta inmediata.
-- C) Antibióticos y posponer el drenaje hasta el encapsulamiento (*walled-off necrosis*): drenar inmediatamente no redujo complicaciones ni mortalidad, sumó intervenciones, y el 39% del grupo diferido se curó solo con antibióticos.
-- D) Esperar sin antibióticos, porque la infección pancreática no necesita tratamiento.
-- E) Corticoides para frenar la inflamación y diferir cualquier decisión 4 semanas.
+**Pregunta 4.** Varón de $55$ años con **necrosis pancreática infectada** (gas en la colección en la TC), sin shock, en el día $12$ de evolución. ¿Qué conducta tiene mejor respaldo?
+- A) Drenaje percutáneo inmediato, porque la presencia de gas obliga a intervenir ese día.
+- B) Necrosectomía abierta inmediata, porque el drenaje por catéter fracasa casi siempre.
+- C) Observación sin antibióticos, porque la colección todavía no está bien encapsulada.
+- D) Corticoides y antibióticos, porque frenar la inflamación evita el drenaje posterior.
+- E) Antibióticos y postergar el drenaje hasta que se encapsule, con vigilancia estrecha.
 
-**Pregunta 5.** Mujer de 49 años, diabética, con dolor intenso en el muslo desproporcionado al eritema, taquicardia y PAS de 88 mmHg. Su LRINEC es 4. ¿Qué es lo correcto?
-- A) LRINEC menor de 6 descarta la infección necrotizante; tratar como celulitis.
-- B) Esperar la evolución de 24 h del LRINEC antes de llamar a cirugía.
-- C) Indicar inmunoglobulina IV, que en INSTINCT mejoró la función física a 6 meses.
-- D) Pedir radiografía simple: si no hay gas, se descarta.
-- E) El LRINEC tiene sensibilidad del 68% y no descarta: con esta clínica corresponde exploración quirúrgica urgente, porque operar antes de 6 h se asoció a casi la mitad de la mortalidad (19% vs 32%).
+**Pregunta 5.** Mujer de $49$ años, diabética, con dolor intenso en el muslo **desproporcionado** al eritema, taquicardia y PAS de $88\text{ mmHg}$. Su LRINEC es de $4$. ¿Qué es lo correcto?
+- A) Tratar como celulitis: un LRINEC menor de 6 descarta la infección necrotizante.
+- B) Pedir exploración quirúrgica urgente: un LRINEC bajo no descarta esta infección.
+- C) Repetir el LRINEC en 24 horas y llamar a cirugía solamente si supera los 6 puntos.
+- D) Hacer una radiografía simple: si no muestra gas, se descarta la forma necrotizante.
+- E) Dar inmunoglobulina y clindamicina, y operar solo si no mejora en las 24 horas.
 
-**Pregunta 6.** Sobre el diagnóstico molecular rápido en bacteriemia, señalá lo CORRECTO:
-- A) Su beneficio en mortalidad aparece cuando está integrado a un programa de stewardship que actúa con el resultado; sin stewardship no hubo beneficio significativo (Timbrook 2017).
-- B) El antibiograma rápido de FAST redujo la mortalidad a 30 días.
-- C) La metagenómica de DigiSep mejoró el desenlace primario DOOR/RADAR.
-- D) Los paneles moleculares tienen especificidad del 60% frente al cultivo convencional.
-- E) Con un panel rápido ya no hace falta el antibiograma convencional.
+**Pregunta 6.** Un hospital compra un **panel molecular rápido** para hemocultivos positivos. El resultado estará en $90$ minutos, pero nadie fue designado para recibirlo de noche. ¿Qué es lo más importante para que mejore la atención?
+- A) Que reemplace al antibiograma, porque detecta todas las resistencias.
+- B) Que se use en todos los hemocultivos, incluso cuando son negativos.
+- C) Que reemplace la identificación, porque el cultivo es menos específico.
+- D) Que un equipo reciba el resultado y ajuste el antibiótico en el momento.
+- E) Que se compre también metagenómica, porque mejoró los desenlaces.
 
-**Pregunta 7.** En **CandiSep**, guiar antifúngicos con beta-D-glucano ($\ge 80$ pg/mL) en sepsis con alto riesgo de candidiasis invasiva:
-- A) Redujo un 30% la mortalidad a 28 días.
-- B) Adelantó el antifúngico (1,1 vs 4,4 días) y multiplicó su uso, sin bajar la mortalidad a 28 días (33,7% vs 30,5%).
-- C) Mostró que los anticuerpos anti-*Candida* son el mejor marcador porque no se alteran por la colonización.
-- D) Demostró que combinar BDG y manano duplica la sensibilidad.
-- E) Mostró que el BDG con el corte del fabricante tiene sensibilidad del 95%.
+**Pregunta 7.** Paciente con sepsis y alto riesgo de candidiasis invasiva, con cultivos negativos. Se propone medir **beta-D-glucano a todos** e iniciar un antifúngico si es $\ge 80\text{ pg/mL}$. ¿Qué mostró CandiSep con esa estrategia?
+- A) Antifúngicos más temprano, con un 30 % menos de mortalidad a los 28 días.
+- B) Menos uso de antifúngicos, porque un resultado negativo evitó iniciarlos.
+- C) Antifúngicos más temprano y en más pacientes, sin reducir la mortalidad.
+- D) Ningún cambio en el uso de antifúngicos, porque el resultado llegaba tarde.
+- E) Más mortalidad, porque los antifúngicos causaron falla hepática frecuente.
 
-**Pregunta 8.** Peritonitis por perforación colónica operada con resección y control de foco adecuado. Al día 4, afebril y tolerando la dieta, con leucocitos todavía en 13.000. Según **STOP-IT**:
-- A) Completar 14 días de antibiótico por la leucocitosis.
-- B) Seguir hasta 2 días después de normalizar los leucocitos.
-- C) Un curso fijo de 4 ± 1 días fue igual de seguro que el curso guiado por la normalización de fiebre, leucocitos e íleo (21,8% vs 22,3%), así que es razonable suspender.
-- D) Cambiar a un carbapenem por 7 días más.
-- E) Pedir PCT y no suspender hasta que sea menor de 0,05 ng/mL.
+**Pregunta 8.** Peritonitis por perforación colónica, operada con **control de foco adecuado**. En el día $4$ está afebril y tolera la dieta, pero tiene $13.000$ leucocitos. ¿Qué corresponde con los antibióticos?
+- A) Suspenderlos: un curso fijo de cuatro días dio resultados similares a uno más largo.
+- B) Completar 14 días: la leucocitosis indica que la infección todavía sigue activa.
+- C) Mantenerlos hasta dos días después de que los leucocitos vuelvan a ser normales.
+- D) Cambiar a un carbapenémico durante 7 días: la leucocitosis sugiere resistencia.
+- E) Mantenerlos hasta que la procalcitonina sea indetectable en dos determinaciones.
 
 <details>
 <summary>Ver respuestas y justificación (Preguntas 1–8)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* Cheng 2019 (`PMID 31525774`): a una mediana de 70 minutos post-antibiótico, la positividad cayó de 31,4% a 19,4%, con sensibilidad del 52,9%; sumando otros cultivos, se identificó el germen en el 67,6%. Lee 2007 (`PMID 17881544`) justifica 2–3 sets. Nunca se suspende el antibiótico para cultivar.
-2. **Respuesta correcta: D.** *Justificación:* ADAPT-Sepsis (`PMID 39652885`), Rafiq 2026 (`PMID 41505903`) y PRONTO (`PMID 41881047`). La SSC 2021 recomienda no usar la PCT para decidir el inicio (`PMID 34599691`). La PCT sube en el posoperatorio sin infección (`PMID 41901546`).
-3. **Respuesta correcta: B.** *Justificación:* Reitz 2022 (`PMID 35830181`): aOR 0,71, abdominal 0,56, partes blandas 0,72, ortopédico o craneal 1,33. Martínez 2017 (`PMID 27611975`) y Kim 2019 (`PMID 31247517`) no hallaron un umbral horario. No hay ECA sobre el momento.
-4. **Respuesta correcta: C.** *Justificación:* POINTER (`PMID 34614330`): índice de complicaciones 57 vs 58, mortalidad 13% vs 10%, intervenciones 4,4 vs 2,6, y 39% del grupo diferido curado solo con antibióticos.
-5. **Respuesta correcta: E.** *Justificación:* Fernando 2019 (`PMID 29672405`): LRINEC $\ge 6$ con sensibilidad del 68,2% y radiografía con sensibilidad del 48,9%. Nawijn 2020 (`PMID 31921330`): mortalidad 19% vs 32% con cirugía antes o después de 6 h. INSTINCT fue negativo (`PMID 28421246`).
-6. **Respuesta correcta: A.** *Justificación:* Timbrook 2017 (`PMID 27678085`): OR 0,64 con stewardship y 0,72 (0,46–1,12) sin él. FAST (`PMID 41999287`) y DigiSep (`PMID 42377463`) fueron negativos en el primario. Los tests moleculares tienen especificidad del 99–100% (`PMID 39672467`), pero el antibiograma fenotípico sigue haciendo falta.
-7. **Respuesta correcta: B.** *Justificación:* CandiSep (`PMID 35708758`). En el análisis secundario (`PMID 42023876`), los anticuerpos se alteraron por la colonización, combinar marcadores no sumó y el BDG con 80% de especificidad tuvo sensibilidad del 46%.
-8. **Respuesta correcta: C.** *Justificación:* STOP-IT (`PMID 25992746`): 4 vs 8 días de mediana, con 21,8% vs 22,3% en el compuesto. La leucocitosis aislada con control de foco adecuado no justifica prolongar.
+1. **Respuesta correcta: A.** El antibiótico ya dado baja el rendimiento de los cultivos, pero no lo anula. Un resultado positivo todavía permite ajustar el tratamiento. **Evidencia:** Cheng 2019 (`PMID 31525774`): a una mediana de 70 minutos post-antibiótico, la positividad cayó de 31,4% a 19,4%, con sensibilidad del 52,9%; sumando otros cultivos, se identificó el germen en el 67,6%. Lee 2007 (`PMID 17881544`) justifica 2–3 sets. Nunca se suspende el antibiótico para cultivar. **Los errores:** B confunde menor rendimiento con utilidad nula; C deja sin tratamiento un shock séptico; D baja la sensibilidad y dificulta reconocer una contaminación; E usa un marcador que no reemplaza al cultivo. **Para la guardia:** si obtener los cultivos no demora el tratamiento, van primero. Si ya se dio la dosis, se toman igual, y se anota la hora del antibiótico.
+2. **Respuesta correcta: E.** La procalcitonina ayuda más a **suspender** que a empezar. Bajó más del $80\%$ y el paciente está bien. **Evidencia:** en ADAPT-Sepsis acortó el tratamiento $0{,}88$ días, con mortalidad no inferior (`PMID 39652885`). En cambio, no cambió el inicio de antibióticos en la guardia en PRONTO (`PMID 41881047`), y la SSC 2021 sugiere no usarla para decidir el comienzo (`PMID 34599691`). **Los errores:** A y B persiguen un número; C es falso: también sube en el posoperatorio sin infección (`PMID 41901546`); D es al revés: en ADAPT-Sepsis la proteína C reactiva no acortó el tratamiento. **Límite:** no aplica a endocarditis, abscesos sin drenar ni bacteriemia por *S. aureus*.
+3. **Respuesta correcta: C.** En el foco abdominal, cada demora cuesta. La reanimación sigue en el quirófano: no es un requisito para entrar. **Evidencia:** Reitz 2022 (`PMID 35830181`): aOR 0,71, abdominal 0,56, partes blandas 0,72, ortopédico o craneal 1,33. Martínez 2017 (`PMID 27611975`) y Kim 2019 (`PMID 31247517`) no hallaron un umbral horario. No hay ECA sobre el momento. **Los errores:** A acierta la conducta con un argumento falso, porque ese ensayo no existe; B ignora los datos del foco abdominal; D pospone por un resultado que no cambia la indicación; E espera una mejoría que depende justamente de controlar el foco. **Límite:** los datos son observacionales, y los pacientes operados antes pueden ser distintos. La meta de "cuanto antes" es más firme que cualquier hora exacta.
+4. **Respuesta correcta: E.** Sin shock ni complicaciones, esperar a que la colección se organice permite intervenir menos, y algunos pacientes se curan sin drenaje. **Evidencia:** POINTER (`PMID 34614330`): índice de complicaciones 57 vs 58, mortalidad 13% vs 10%, intervenciones 4,4 vs 2,6, y 39% del grupo diferido curado solo con antibióticos. **Los errores:** A fue la rama que necesitó más intervenciones, sin beneficio; B elige la opción más agresiva como primer paso; C deja sin tratar una infección; D no tiene respaldo. **La excepción importa:** shock, sangrado, perforación o síndrome compartimental cambian la conducta. Postergar no significa olvidar: hay que reevaluar todos los días con cirugía.
+5. **Respuesta correcta: B.** El dolor desproporcionado con hipotensión alcanza para sospechar una infección necrotizante. Ningún puntaje la descarta. **Evidencia:** Fernando 2019 (`PMID 29672405`): LRINEC $\ge 6$ con sensibilidad del 68,2% y radiografía con sensibilidad del 48,9%. Nawijn 2020 (`PMID 31921330`): mortalidad 19% vs 32% con cirugía antes o después de 6 h. INSTINCT fue negativo (`PMID 28421246`). **Los errores:** A y C le dan al score una función que no cumple; D se apoya en un signo ausente en la mitad de los casos; E demora lo que controla la enfermedad. **Para la guardia:** dolor desproporcionado, shock, ampollas, crepitación o progresión rápida alcanzan para llamar a cirugía. El diagnóstico se confirma en el quirófano. El antibiótico empieza ya, y la TC solo se hace si no demora la exploración.
+6. **Respuesta correcta: D.** La prueba acorta el tiempo hasta el resultado, pero lo que ayuda al paciente es que alguien cambie el tratamiento a tiempo. **Evidencia:** Timbrook 2017 (`PMID 27678085`): OR 0,64 con stewardship y 0,72 (0,46–1,12) sin él. FAST (`PMID 41999287`) y DigiSep (`PMID 42377463`) fueron negativos en el primario. Los tests moleculares tienen especificidad del 99–100% (`PMID 39672467`), pero el antibiograma fenotípico sigue haciendo falta. **Los errores:** A olvida que el panel solo busca algunos genes; B usa la prueba fuera de su indicación; C compara mal: el cultivo sigue siendo necesario para el antibiograma; E contradice DigiSep. **Límite:** Timbrook es un metaanálisis mayormente observacional, y la ausencia de significación sin equipo no prueba que el efecto sea nulo. **La idea:** un resultado rápido que nadie lee no cambia nada.
+7. **Respuesta correcta: C.** Tratar según un marcador aislado adelantó el antifúngico, pero no salvó más vidas. **Evidencia:** CandiSep (`PMID 35708758`). En el análisis secundario (`PMID 42023876`), los anticuerpos se alteraron por la colonización, combinar marcadores no sumó y el BDG con 80% de especificidad tuvo sensibilidad del 46%. En números: el antifúngico se inició a los $1{,}1$ días en lugar de $4{,}4$, con una mortalidad de $33{,}7\%$ vs $30{,}5\%$. **Los errores:** A, B, D y E no corresponden a lo observado. **Qué hacer con el resultado:** hay falsos positivos por hemodiálisis, inmunoglobulinas, albúmina, gasas y algunas bacteriemias. Un valor alto aislado no confirma candidiasis. Un valor bajo, con baja probabilidad previa, ayuda a suspender el tratamiento empírico.
+8. **Respuesta correcta: A.** Con el foco controlado y buena evolución clínica, el tratamiento ya cumplió su función. **Evidencia:** STOP-IT (`PMID 25992746`): 4 vs 8 días de mediana, con 21,8% vs 22,3% en el compuesto. La leucocitosis aislada con control de foco adecuado no justifica prolongar. **Los errores:** B y C tratan un número; C es justamente la estrategia que no resultó mejor; D supone resistencia en un paciente que mejora; E fija una meta que nadie validó. **Límite:** vale con foco controlado. Si aparecen fiebre, dolor o íleo, o la leucocitosis sube, hay que buscar una colección con TC, no agregar días a ciegas.
 
 </details>
 

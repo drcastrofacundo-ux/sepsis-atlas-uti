@@ -155,59 +155,57 @@ En condiciones fisiológicas, la cadena de transporte de electrones (complejos I
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** En relación con la patobiología del inflamasoma y la mitocondria en la sepsis según Hu et al. (2024) y Neumann et al. (2026), señale el enunciado CORRECTO:
-- A) La gasdermina D clivada (GSDMD-N) perfora únicamente la membrana plasmática al final de la piroptosis, dejando intactas a las mitocondrias.
-- B) La normalización de enzimas de la cadena respiratoria por la actividad de citrato sintasa es el estándar libre de sesgos en la sepsis muscular aguda.
-- C) GSDMD-N daña las membranas mitocondriales antes de la lisis plasmática liberando ox-mtDNA hacia la vía cGAS–STING, mientras las motas extracelulares de ASC amplifican la inflamación y el bloqueo total de NLRP3 conlleva riesgo por efecto "Goldilocks".
-- D) El lipopolisacárido citosólico solo puede activar el inflamasoma a través de TLR4 de superficie sin participación de caspasas-4/5.
-- E) Existen ensayos clínicos fase III concluyentes que validan el uso rutinario de inhibidores directos de NLRP3 en todo shock séptico.
+**Pregunta 1.** En el ateneo se propone estudiar un bloqueante de **NLRP3** para frenar la piroptosis en el shock séptico. ¿Cuál es el mejor argumento para no usarlo de rutina sin ensayos clínicos?
+- A) La gasdermina D actúa recién después de la lisis celular, cuando ya no hay daño por frenar.
+- B) El lipopolisacárido solo se reconoce en la superficie celular y no activa inflamasomas.
+- C) El inflamasoma también participa en la defensa, y bloquearlo puede favorecer la infección.
+- D) La IL-1β no interviene en la sepsis, y por eso no tiene sentido reducir su producción.
+- E) La piroptosis ocurre solo en el endotelio, y no en los monocitos ni en los macrófagos.
 
-**Pregunta 2.** Ingresa a UCI un varón de $61\text{ años}$ con shock séptico abdominal, AST $3.400\text{ U/L}$, lactato $7{,}8\text{ mmol/L}$, plaquetas $52.000/\text{mm}^3$ y ferritina de $4.800\text{ ng/mL}$. Un residente propone indicar anakinra inmediato aduciendo que el HScore es compatible con MALS (síndrome de activación macrofágica). A la luz de **ImmunoSep (2026)**, **Ouranos (2026)** y **Haar**, ¿cuál es la valoración crítica correcta?
-- A) Ferritina $> 2.000\text{ ng/mL}$ confirma MALS puro con indicación clase I de anakinra porque en ImmunoSep redujo la mortalidad a 90 d en un $18\%$ absoluto.
-- B) HScore/HLH-2004 discriminan con $98\%$ de especificidad la hiperinflamación macrofágica de la hipoperfusión hepática séptica.
-- C) En shock séptico refractario, ferritina elevada y lactato $> 6\text{ mmol/L}$ ($\text{OR } 16{,}1$) suelen reflejar hipoperfusión e injuria hepática; además Ouranos 2026 mostró que la ferritina es una rampa continua y anakinra no seleccionado tuvo $\text{HR } 1{,}83$ de mortalidad a 14 d, mientras ImmunoSep tuvo mortalidad 90 d neutra y mayor shock *de novo* ($22{,}1\%$ vs $11{,}7\%$).
-- D) En INSPIRE 2026, la mediana de ferritina de los pacientes sépticos fue de $8.500\text{ ng/mL}$, confirmando que $4.800$ es un valor bajo.
-- E) Debe combinarse inmediatamente anakinra con interferón-$\gamma$ para cubrir simultáneamente hiperinflamación e inmunoparálisis.
+**Pregunta 2.** Varón de $61\text{ años}$ con shock séptico abdominal, foco todavía sin drenar, $\text{AST } 3.400\text{ U/L}$, lactato $7{,}8\text{ mmol/L}$, plaquetas $52.000/\text{mm}^3$ y ferritina $4.800\text{ ng/mL}$. Un residente propone iniciar anakinra por "síndrome de activación macrofágica confirmado". ¿Cuál es la mejor respuesta?
+- A) Está confirmado por superar 4.420 ng/mL: iniciar anakinra y dejar el drenaje para después.
+- B) Es una posibilidad, pero no está confirmado: drenar el foco, reanimar y repetir la ferritina.
+- C) Queda descartado, porque el hígado de shock explica siempre una ferritina de este nivel.
+- D) Se confirma con las plaquetas bajas: combinar anakinra con interferón gamma desde hoy.
+- E) No importa para el pronóstico: no hace falta repetir la ferritina ni buscar otras causas.
 
-**Pregunta 3.** ¿Cuál de las siguientes descripciones refleja mejor el concepto de **hibernación metabólica** de Singer (2004/2014) en comparación con los hallazgos de Brealey (2002) y Fink?
-- A) La falla orgánica séptica se explica íntegramente por necrosis tisular masiva visible en histología renal y miocárdica.
-- B) Pese a la disfunción bioenergética del Complejo I y caída del ATP por peroxinitrito/PARP-1 (*hipoxia citopática*), los órganos muestran escasa necrosis histológica y reducen su demanda energética en $30\text{–}40\%$ (*oxygen conformance*) para preservar la viabilidad celular de manera potencialmente reversible.
-- C) El fenómeno ocurre exclusivamente en pacientes sin vasopresores y desaparece aumentando la $\text{FiO}_2$ al $100\%$.
-- D) La hibernación impide definitivamente la recuperación orgánica una vez superadas las primeras $24\text{ h}$.
-- E) La hiperventilación sostenida revierte directamente la inhibición por peroxinitrito del Complejo I.
+**Pregunta 3.** Un paciente muere por shock séptico con falla renal y cardíaca. La autopsia muestra muy poca necrosis en ambos órganos. Otros pacientes igual de graves recuperan la función por completo. ¿Qué hipótesis explica mejor las dos observaciones?
+- A) Una necrosis extensa que la autopsia no detecta por el uso previo de vasopresores altos.
+- B) Un déficit de oxígeno que se corrige por completo al llevar la FiO₂ al 100 % desde el inicio.
+- C) Una pérdida definitiva de mitocondrias que impide recuperar el órgano después de 24 horas.
+- D) Una reducción del metabolismo celular, en parte adaptativa y potencialmente reversible.
+- E) Una trombosis de las arterias principales que se resuelve sola al controlar la infección.
 
-**Pregunta 4.** Al leer críticamente un estudio de *machine learning* sobre biomarcadores transcriptómicos para predecir endotipos sépticos (ej. firmas de 4 genes o reportes tipo `PMID 42691061`), ¿cuál es una trampa estadística frecuente que todo residente R3 debe detectar?
-- A) Un modelo con $\text{AUROC}$ aparentemente moderado-alto ($>0{,}75\text{–}0{,}80$) puede ocultar una **balanced accuracy de $0{,}50$** (clasificación azarosa) en cohortes desbalanceadas si no se reportan calibración y validación externa.
-- B) Si el tamaño muestral tiene menos de $100$ pacientes, el AUROC siempre subestima el rendimiento real en el mundo real.
-- C) Las firmas génicas reemplazan al examen físico y a los hemocultivos desde el ingreso a guardia.
-- D) Un coeficiente de determinación $R^2$ bajo siempre garantiza mejor generalización externa.
-- E) La validación cruzada interna en el mismo hospital elimina por completo la necesidad de cohortes externas.
+**Pregunta 4.** Un clasificador de sepsis basado en genes informa un AUROC muy alto. En una cohorte externa, con el umbral fijado en el desarrollo, la *balanced accuracy* es de $0{,}50$. ¿Qué significa?
+- A) Ordena bien a los pacientes, pero con ese umbral clasifica como el azar en esta cohorte.
+- B) Acierta en la mitad de los pacientes enfermos y, además, en todos los que están sanos.
+- C) El AUROC está mal calculado, porque nunca puede ser alto si la otra medida da 0,50.
+- D) Está listo para usarse, porque el AUROC es la medida que mejor resume la utilidad clínica.
+- E) Necesita más genes, porque una medida de 0,50 demuestra que el panel era muy pequeño.
 
-<!-- practica-2026-11-26 -->
-**Pregunta 5.** Sobre la ferritina de **4.420 ng/mL** como criterio de MALS en sepsis, señale lo CORRECTO:
-- A) Es el tamaño muestral del estudio de Ouranos 2026.
-- B) Marca un quiebre biológico: por debajo no hay riesgo aumentado.
-- C) Es un corte administrativo: el riesgo crece en rampa continua (HR 2,44 con $\ge 2.000$ hasta 3,05 con $\ge 10.000$), y el ensayo positivo de anakinra (INSPIRE) incluyó pacientes con ferritina ~350 ng/mL antes de la falla orgánica.
-- D) Selecciona con precisión a quién beneficia anakinra, como demostró ImmunoSep en mortalidad a 90 días.
-- E) Su cinética no aporta información pronóstica.
+**Pregunta 5.** En una base de más de $200.000$ pacientes con sepsis, el $\text{HR}$ de muerte a 28 días fue de $2{,}44$ con ferritina desde $2.000\text{ ng/mL}$, $2{,}57$ desde $3.000$, $2{,}94$ desde $6.000$ y $3{,}05$ desde $10.000$. ¿Qué se desprende sobre el corte de $4.420$?
+- A) Por debajo del corte no hay más riesgo, y por eso no hace falta vigilar a esos pacientes.
+- B) El corte identifica a quienes mejoran con anakinra, porque ahí el riesgo se duplica.
+- C) El riesgo aumenta en forma gradual, y el corte no separa dos estados distintos.
+- D) La ferritina causa la muerte, porque el riesgo crece a medida que aumenta su valor.
+- E) El corte debería subirse a 10.000, porque solo ahí la asociación resulta importante.
 
-**Pregunta 6.** ¿Cuál de estos conceptos describe una reducción del consumo de O₂ del 30–40% **sin caída de ATP** ante hipoxia verdadera?
-- A) Hipoxia citopática de Fink.
-- B) Hibernación miocárdica de Rahimtoola.
-- C) *Oxygen conformance*.
-- D) Hibernación mitocondrial de Singer en disoxia.
-- E) Efecto Haldane.
+**Pregunta 6.** En células musculares en cultivo, al bajar el oxígeno disponible el consumo cae un $30\text{–}40\%$ **sin que disminuya el ATP**. ¿Cómo se interpreta?
+- A) Es hipoxia citopática: la célula tiene oxígeno de sobra y no puede usarlo para el ATP.
+- B) Es una falla energética: la célula agotó sus reservas y el ATP cae en pocos minutos.
+- C) Es un efecto Haldane: la hemoglobina libera más oxígeno y por eso el consumo baja.
+- D) Es un *shunt* microvascular: el oxígeno pasa de largo y la célula queda sin energía.
+- E) Es una adaptación: la célula baja su demanda y mantiene su energía con menos oxígeno.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–4)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–6)</summary>
 
-1. **Respuesta correcta: C.** *Justificación:* (1) Hu 2024 describió la lesión mitocondrial temprana por GSDMD-N con fuga de ox-mtDNA y activación cGAS–STING; Neumann 2026 resaltó el rol propagador de las motas de ASC y el límite terapéutico del efecto Goldilocks. (2) Descarte: B invierte la advertencia de Fredriksson sobre citrato sintasa; D ignora las caspasas-4/5 no canónicas.
-2. **Respuesta correcta: C.** *Justificación:* (1) AST $3.400$ + lactato $7{,}8$ ($>6$, Haar $\text{OR } 16{,}1$) grita hígado hipóxico/shock persistente antes que MALS primario. (2) Evidencia 2026: ImmunoSep tuvo SOFA D9 positivo ($35{,}1\%$ vs $17{,}9\%$) pero **90 d neutro ($68{,}7\%$ vs $67{,}6\%$)** y más shock *de novo* ($22{,}1\%$ vs $11{,}7\%$); Ouranos 2026 (`n = 4.420`) halló ferritina como rampa continua y $\text{HR } 1{,}83$ con anakinra en vida real. (3) INSPIRE mediana fue $305\text{–}398\text{ ng/mL}$.
-3. **Respuesta correcta: B.** *Justificación:* (1) Integra hipoxia citopática (Fink: peroxinitrito + PARP-1), caída de Complejo I/ATP (Brealey 2002) e hibernación adaptativa reversible ($-30\text{–}40\%$ gasto metabólico, preservando arquitectura histológica, Singer 2004/2014).
-4. **Respuesta correcta: A.** *Justificación:* `PMID 42691061` y la auditoría de firmas pequeñas (Su 2025) muestran que en datos desbalanceados un AUROC atractivo puede convivir con *balanced accuracy* de $0{,}50$ (inútil en clínica).
-
-5. **Respuesta correcta: C.** *Justificación:* Ouranos 2026 (`PMID 42317790`, 224.507 pacientes) mostró la rampa continua; INSPIRE (`PMID 41552367`) seleccionó por presepsina y SOFA = 1. ImmunoSep fue neutro a 90 días. Una caída $< 15\%$ de la ferritina al día 3 tuvo sensibilidad $> 90\%$ para mala evolución (Kyriazopoulou 2017).
-6. **Respuesta correcta: C.** *Justificación:* La *oxygen conformance* es la única de las cuatro que vive del lado de la hipoxia real (descripta en células C2C12). La hibernación de Singer y la hipoxia citopática describen la disoxia séptica desde ángulos opuestos (regulación vs defecto).
+1. **Respuesta correcta: C.** El inflamasoma puede dañar cuando está hiperactivado, pero también ayuda a contener el germen. El equilibrio depende del momento y del control del foco, y todavía no hay ensayos de fase III que respalden el bloqueo de rutina. **Los errores:** A: la gasdermina D forma los poros que llevan a la lisis, no llega después; B: el lipopolisacárido citosólico activa la vía no canónica por las caspasas 4 y 5; D: la IL-1β es un mediador central; E: la piroptosis se describió sobre todo en células mieloides. **Alcance:** es fisiopatología, en buena parte experimental. No alcanza para indicar ni contraindicar un fármaco en un paciente.
+2. **Respuesta correcta: B.** La ferritina alta marca gravedad, pero no distingue sola entre activación macrofágica, daño hepático y shock con foco activo. Lo urgente es el **control del foco** y la perfusión. **Evidencia:** en ImmunoSep, el tratamiento dirigido mejoró el SOFA al día 9 ($35{,}1\%$ vs $17{,}9\%$) sin diferencia significativa en la mortalidad a 28 días (`PMID 41359996`). Un análisis *post hoc* encontró beneficio de la anakinra en pacientes con disfunción hepatobiliar y CID (supervivencia $65{,}4\%$ vs $35{,}3\%$; `PMID 26584195`), y por eso la hipótesis no se descarta. **Los errores:** A y D convierten un corte en diagnóstico, y A además posterga el foco; C va demasiado lejos; E ignora que una caída menor del $15\%$ al día 3 se asoció a mala evolución (`PMID 28918754`).
+3. **Respuesta correcta: D.** Singer propuso que la falla multiorgánica es sobre todo **funcional**: la célula baja su gasto energético y puede sobrevivir (`PMID 15302200`, `PMID 24185508`). Esto es compatible con los hallazgos de Brealey, que encontró menos ATP muscular en los pacientes que murieron (`PMID 12133657`). **Los errores:** A supone un daño que no se observó; B ignora que la célula puede no usar el oxígeno disponible; C no explica la recuperación; E no corresponde al patrón habitual. **Límite:** sigue siendo una hipótesis. Que el apagado sea protector o dañino puede depender del momento, y no respalda ningún tratamiento mitocondrial.
+4. **Respuesta correcta: A.** El AUROC mide si el modelo **ordena** bien; la *balanced accuracy* mide si el **umbral elegido** clasifica bien. Al cambiar de laboratorio o de población los valores pueden desplazarse, y el umbral deja de servir. **Evidencia:** eso ocurrió en el análisis de Zheng 2026, en el que la forma de normalizar los datos explicó el problema más que la calibración posterior (`PMID 42691061`). **Los errores:** B describe otra cosa: $0{,}50$ es el promedio de sensibilidad y especificidad; C es falso, las dos medidas pueden convivir; D omite la decisión clínica; E no se deduce del dato. **Regla:** pedí siempre validación externa con el umbral fijado de antemano.
+5. **Respuesta correcta: C.** El riesgo ya está aumentado desde $2.000$ y crece de a poco, sin un salto en $4.420$ (Ouranos 2026, `PMID 42317790`). El corte sirve para **definir una población**, no como frontera entre tener o no tener el cuadro. **Los errores:** A contradice los datos; B confunde pronóstico con respuesta al tratamiento: en esa base la anakinra no se asoció a mejor supervivencia; D confunde asociación con causa; E desconoce el riesgo de los valores menores. **Límite:** es un estudio retrospectivo de registros, y la ferritina se pide más en los pacientes más graves.
+6. **Respuesta correcta: E.** Es la ***oxygen conformance***: la demanda se ajusta a la oferta y la energía se conserva (Arthur 2000, células C2C12; `PMID 10806342`). Con hipoxia extrema, en cambio, bajó la fosfocreatina: ahí sí hubo estrés energético. **Los errores:** A describe el problema opuesto, oxígeno presente que no se aprovecha; B contradice el ATP conservado; C y D son fenómenos de la sangre y de los vasos, que no existen en un cultivo. **Límite:** es un experimento en células de ratón. No prueba que un paciente séptico tolere la hipoxia.
 
 </details>
 

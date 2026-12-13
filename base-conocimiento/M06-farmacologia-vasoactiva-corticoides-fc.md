@@ -68,7 +68,7 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 - **Momento de inicio de Vasopresina (VASST, VANISH, VASSPR 2026):**
   - **VASSPR 2026 (Peltan et al., *JAMA* 2026):** comparó inicio temprano ($0{,}1\ \mu\text{g/kg/min}$ de noradrenalina) frente a inicio tardío ($0{,}4\ \mu\text{g/kg/min}$); resultó neutro en el desenlace primario (**$31{,}8\%$ vs $33{,}0\%$**).
   - **2.º Consenso Suizo de Vasopresina (2025):** acuñó la regla pragmática ***"earlier in, slower out"***: considerar vasopresina sin esperar dosis extremas de NA (umbral orientativo **$\ge 0{,}20\ \mu\text{g/kg/min}$** de dosis estandarizada, especialmente si hay taquicardia/FA, disfunción renal incipiente o requerimiento creciente), y realizar un **destete lento escalonado (*step-down taper*)**.
-  - **Orden de destete (DOVSS — Jeon 2018; Musallam 2018; 2nd Swiss Consensus 2025):** suspender vasopresina antes que noradrenalina duplica la incidencia de hipotensión de rebote frente a descender primero la noradrenalina hasta dosis bajas y luego retirar vasopresina lentamente. *(Corrección de auditoría Ítem #8d: este dato proviene de DOVSS/Musallam/Swiss Consensus 2025, no de guías ESICM 2025).*
+  - **Orden de destete (DOVSS — Jeon 2018; Musallam 2018; 2nd Swiss Consensus 2025):** la evidencia es **contradictoria**. En **DOVSS** (ECA, $n = 78$, detenido antes de tiempo; `PMID 29784057`) hubo **más** hipotensión al bajar primero la noradrenalina ($68{,}4\%$ vs $22{,}5\%$ al bajar primero la vasopresina). En cambio, un metaanálisis en su mayoría observacional encontró **menos** hipotensión al bajar primero la noradrenalina ($\text{OR } 0{,}22$), sin diferencia de mortalidad (`PMID 30893494`). Bajar uno por vez, de a poco y con control estrecho.
 - **TRICYCLE (Kalamar et al., *Crit Care* 2026;30:508, `PMID 42827265`, fase II, $n = 79$):** angiotensina II + vasopresina + noradrenalina **desde el inicio** frente al esquema escalonado clásico, en shock séptico con noradrenalina base $\ge 0{,}15\ \mu\text{g/kg/min}$ e índice cardíaco $> 2{,}3$.
   - **Primario (un biomarcador):** la renina plasmática bajó más rápido, **$-2{,}61\%$/h vs $-1{,}67\%$/h** ($p = 0{,}015$). También lactato ($-1{,}53$ vs $-1{,}01\%$/h), ΔSOFA a 72 h ($-3$ vs $0$) y taquiarritmias (**$15{,}6\%$ vs $68{,}6\%$**).
   - **Mortalidad sin diferencia significativa:** en UTI $26{,}3\%$ vs $41{,}5\%$ (RR $0{,}635$; IC95% $0{,}33\text{–}1{,}21$) y a 28 d $36{,}8\%$ vs $46{,}3\%$ (RR $0{,}795$; IC95% $0{,}47\text{–}1{,}35$). La noradrenalina equivalente bajó más rápido en las primeras 24 h ($-6{,}87$ vs $-3{,}03\%$/h, análisis no prespecificado), pero **a las 72 h fue igual** ($p = 0{,}47$).
@@ -91,7 +91,7 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 ### 2.4 Control de Frecuencia Cardíaca y Fenómenos de Rebote (2024–2026)
 - **$\beta$-bloqueantes en taquicardia sinusal séptica (De Backer et al. 2024):** auditoría crítica demostró que el histórico estudio positivo de **Morelli (2013)** tenía una mortalidad anormalmente elevada en el brazo control (**$80{,}5\%$**), mientras los dos ECAs contemporáneos multicéntricos fueron desfavorables o neutros: **STRESS-L** (landiolol en Reino Unido) debió detenerse por señal de **daño/mortalidad** y **LANDI-SEP** resultó **neutro** en mortalidad clínica pese a controlar la frecuencia cardíaca.
 - **Consenso Delphi NOAF (Guarracino et al. 2026):** propone landiolol para fibrilación auricular de nueva aparición (*NOAF*), pero su lectura crítica detecta **conflictos de interés con industria en $7$ de $8$ panelistas** y ausencia de disponibilidad comercial de landiolol en Argentina/región (priorizar amiodarona/control electrolítico/eco de precarga y descartar hipovolemia/dolor).
-- **Trampa farmacológica del destete (Zhong et al. 2026):** en pacientes tratados con **dexmedetomidina**, el **$88{,}1\%$ de los episodios de taquicardia supraventricular (SVT) aparecieron como rebote *después* de suspender la infusión**, debiendo diferenciarse de nuevo foco séptico o fibrilación auricular séptica primaria.
+- **Trampa farmacológica del destete (Zhong et al. 2026):** en pacientes tratados con **dexmedetomidina**, la taquicardia supraventricular (SVT) fue más frecuente que en los controles ($22{,}2\%$ vs $16{,}3\%$), y el **$88{,}1\%$ de esos episodios apareció ya sin la infusión en curso** (`PMID 41845485`, observacional: no es la frecuencia del rebote). Debe diferenciarse de nuevo foco séptico o fibrilación auricular séptica primaria.
 
 ### 2.5 Corticoides, Fludrocortisona y Proscripción de Vitamina C IV (2023–2026)
 - **Calidad de los metaanálisis sobre corticoides (Weibel et al. 2026, `PMID 43058869`, Ítem #13):** al auditar **42 revisiones sistemáticas** de corticoides en sepsis, el **$90\%$ obtuvo calificación AMSTAR-2 críticamente baja** y más de la mitad omitió ensayos primarios comparables (además de anomalías estadísticas reportadas como $J=0$ vs $0{,}92$). Desconfiar de titulares que proclaman certeza absoluta solo por contar metaanálisis repetidos. Lo central del estudio (texto completo, *Crit Care* 2026;30:602): las 42 revisiones incluyeron **121 ECAs distintos** y **más de la mitad de los pares de revisiones no compartía ni un solo ensayo**. De 38 con metaanálisis de mortalidad a corto plazo, **39% concluyó beneficio y 61% ningún efecto**, y la discordancia ocurrió **solo en las que evaluaban "corticoides" en general**: para **HC + fludrocortisona** las conclusiones fueron consistentes (beneficio) y para **HAT** también (sin efecto). Antes de citar un metaanálisis, mirar si los ECAs que incluye representan la pregunta clínica.
@@ -119,9 +119,9 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 1. **Mito: "0,30 µg/kg/min de noradrenalina en Buenos Aires significa lo mismo que 0,30 µg/kg/min en un ensayo estadounidense."**
    - **Realidad (Ítem #11):** si la ampolla se prepara en **bitartrato monohidrato**, $0{,}30\ \mu\text{g/kg/min}$ equivalen a **$0{,}15\ \mu\text{g/kg/min}$ de NE base** ($2{,}00:1$); y en un paciente obeso de $140\text{ kg}$ indexar por peso real introduce hasta **$-26\%$ de sesgo** (**Severino/Wendel-Garcia 2026**).
 2. **Mito: "El inicio muy temprano de vasopresina a 0,1 µg/kg/min reduce la mortalidad global frente a esperar a 0,4 µg/kg/min."**
-   - **Realidad (VASSPR 2026):** $31{,}8\%$ vs $33{,}0\%$ neutro; usar criterio fisiológico ("earlier in" $\sim 0{,}20\ \mu\text{g/kg/min}$ base según **2nd Swiss Consensus 2025** / **TRICYCLE $<0{,}25$**) y al destetar retirar **NA antes o en step-down** para evitar rebote (**DOVSS / Musallam 2018**).
+   - **Realidad (VASSPR 2026):** $31{,}8\%$ vs $33{,}0\%$ neutro; usar criterio fisiológico ("earlier in" $\sim 0{,}20\ \mu\text{g/kg/min}$ base según **2nd Swiss Consensus 2025** / **TRICYCLE $<0{,}25$**) y al destetar bajar **un vasopresor por vez**, porque el orden óptimo no está definido (**DOVSS** y el metaanálisis posterior dieron resultados opuestos).
 3. **Mito: "El paciente tiene taquicardia sinusal a 125 lpm en shock séptico: hay que darle landiolol o esmolol por el estudio de Morelli."**
-   - **Realidad (De Backer 2024):** Morelli tenía mortalidad control irreal ($80{,}5\%$); **STRESS-L** mostró daño y **LANDI-SEP** fue neutro. Descartar primero hipovolemia, fiebre, dolor o **rebote post-dexmedetomidina ($88{,}1\%$, Zhong 2026)** antes de frenar taquicardia compensadora.
+   - **Realidad (De Backer 2024):** Morelli tenía mortalidad control irreal ($80{,}5\%$); **STRESS-L** mostró daño y **LANDI-SEP** fue neutro. Descartar primero hipovolemia, fiebre, dolor o **suspensión reciente de dexmedetomidina (Zhong 2026)** antes de frenar taquicardia compensadora.
 4. **Mito: "Dobutamina 10 µg/kg/min siempre sube el gasto cardíaco en el shock séptico."**
    - **Realidad (Dubin 2024):** $> 5\ \mu\text{g/kg/min}$ casi no mejora gasto pero genera taquifilaxia ($66\%$ a 72 h), hipotensión ($43\%$), disfunción diastólica ($48\%$) o **LVOTO ($22\%$)**.
 5. **Mito: "Mega-dosis de Vitamina C IV en sepsis o gran quemado ayudan a estabilizar el endotelio."**
@@ -142,41 +142,41 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** En una UCI argentina cuya ampolla de noradrenalina rotula **4 mg de bitartrato monohidrato** por ampolla, un paciente de $80\text{ kg}$ recibe **$0{,}40\ \mu\text{g/kg/min}$** nominales de bitartrato. Para cargar su puntaje cardiovascular en **SOFA-2** (calibrado en **noradrenalina base**) y evaluar el punto de corte del estudio **TRICYCLE (2026)**, ¿a cuánto equivale su dosis real de **NE base**?
-- A) $0{,}80\ \mu\text{g/kg/min}$
-- B) $0{,}40\ \mu\text{g/kg/min}$
-- C) $0{,}33\ \mu\text{g/kg/min}$
-- D) **$0{,}20\ \mu\text{g/kg/min}$**
-- E) $0{,}10\ \mu\text{g/kg/min}$
+**Pregunta 1.** Un paciente llega derivado con noradrenalina a $0{,}20\ \mu\text{g/kg/min}$ expresada en **base**. En tu UTI la bomba se programa en **bitartrato monohidrato**. ¿Qué valor hay que programar para mantener la misma dosis de droga activa?
+- A) 0,10 µg/kg/min de bitartrato.
+- B) 0,20 µg/kg/min de bitartrato.
+- C) 0,40 µg/kg/min de bitartrato.
+- D) 0,24 µg/kg/min de bitartrato.
+- E) 0,80 µg/kg/min de bitartrato.
 
-**Pregunta 2.** Con respecto al uso de vasopresina y el destete combinado con noradrenalina según **VASSPR (2026)**, **2nd Swiss Vasopressin Consensus (2025)** y **DOVSS**, señale la opción CORRECTA:
-- A) VASSPR 2026 demostró reducción de mortalidad del $14\%$ al iniciar vasopresina a $0{,}1\ \mu\text{g/kg/min}$ frente a $0{,}4\ \mu\text{g/kg/min}$.
-- B) Al estabilizarse el shock con ambos vasopresores, retirar primero la vasopresina antes que reducir la noradrenalina provoca menos episodios de hipotensión de rebote.
-- C) VASSPR 2026 fue neutro ($31{,}8\%$ vs $33{,}0\%$), mientras el consenso suizo sugiere estrategia *"earlier in, slower out"* y evidencia tipo DOVSS/Musallam muestra menor hipotensión de rebote al descender/retirar primero noradrenalina y luego hacer destete escalonado lento de vasopresina.
-- D) La vasopresina depende de receptores $\beta_1$ miocárdicos, perdiendo toda eficacia en acidosis metabólica grave.
-- E) Retirar primero la vasopresina es una recomendación grado IA de las guías ESICM 2025.
+**Pregunta 2.** Paciente en recuperación de un shock séptico, estable con noradrenalina $0{,}08\ \mu\text{g/kg/min}$ y vasopresina $0{,}03\text{ U/min}$. ¿Cuál retirar primero? Un ensayo aleatorizado encontró **más** hipotensión al bajar primero la noradrenalina; un metaanálisis, en su mayoría observacional, encontró **menos**. ¿Qué conducta es la más razonable?
+- A) Bajar uno por vez, con control estrecho: el orden óptimo no está definido.
+- B) Retirar siempre primero la noradrenalina: el metaanálisis cerró la discusión.
+- C) Retirar siempre primero la vasopresina: el ensayo también redujo la mortalidad.
+- D) Suspender los dos a la vez: con dosis tan bajas no se produce hipotensión.
+- E) Mantener los dos 48 horas más: retirarlos antes aumenta la mortalidad.
 
-**Pregunta 3.** Paciente séptica con $\text{IC } 1{,}9\text{ L/min/m}^2$ y FEVI estimada $35\%$ a quien se inicia dobutamina escalándola rápidamente a **$10\ \mu\text{g/kg/min}$**; a los $30\text{ min}$ la $\text{PAM}$ cae a $52\text{ mmHg}$ y la taquicardia sube a $142\text{ lpm}$. Según **Dubin et al. (2024)**, ¿qué fenómeno farmacodinámico explica este cuadro?
-- A) La dobutamina es un agonista $\alpha_1$ puro a dosis $>5\ \mu\text{g/kg/min}$.
-- B) El enantiómero $(+)$-dobutamina antagoniza receptores $\alpha_1$ y estimula $\beta_2$; a dosis $>5\ \mu\text{g/kg/min}$ raramente añade gasto útil pero provoca vasodilatación/hipotensión ($43\%$), taquifilaxia ($66\%$ a $72\text{ h}$), disfunción diastólica ($48\%$) o LVOTO ($22\%$).
-- C) Se trata siempre de anafilaxia a la solución glucosada del diluyente.
-- D) La dosis ideal de inicio para evitar hipotensión es asociar inmediatamente levosimendán en bolo sin carga.
-- E) La caída de PAM demuestra fracaso definitivo de todos los vasopresores y obliga a vitamina C IV en megadosis.
+**Pregunta 3.** Paciente séptica con FEVI de $35\%$ y mala perfusión. La dobutamina se sube rápido a $10\ \mu\text{g/kg/min}$. A los $30\text{ min}$ la $\text{PAM}$ cae de $68$ a $52\text{ mmHg}$ y la frecuencia sube a $142\text{ lpm}$. ¿Cuál es el mejor paso inmediato?
+- A) Subir la dobutamina a 15 µg/kg/min, porque la caída de la presión es por bajo gasto.
+- B) Bajar o suspender la dobutamina, sostener la presión y repetir el ecocardiograma.
+- C) Mantener la dosis y dar esmolol, porque la taquicardia es la causa de la hipotensión.
+- D) Agregar una carga de levosimendán, porque potencia el efecto sin bajar la presión.
+- E) Mantener la dosis y dar 2.000 mL de cristaloides, porque seguro hay hipovolemia.
 
-**Pregunta 4.** Sobre $\beta$-bloqueantes, dexmedetomidina, corticoides y vitamina C en sepsis (2024–2026), marque la afirmación CORRECTA:
-- A) Los metaanálisis sobre corticoides en sepsis tienen en $>90\%$ alta calidad AMSTAR-2 según Weibel et al. (2026).
-- B) FluDReSS (2024) demostró absorción enteral óptima del $97\%$ para fludrocortisona en shock séptico.
-- C) VICTORY (2026) confirmó que la vitamina C en dosis altas en grandes quemados mejora la supervivencia a 28 días.
-- D) De Backer (2024) destacó que STRESS-L mostró daño y LANDI-SEP fue neutro (frente al control anómalo $80{,}5\%$ de Morelli); además **Zhong (2026)** alertó que el $88{,}1\%$ de SVT asociadas a dexmedetomidina ocurren como rebote *post-suspensión*.
-- E) El ensayo intraoperatorio de inotrópicos de *JAMA* 2026 valida el uso sistemático de dobutamina en toda sepsis de UCI.
+**Pregunta 4.** Paciente con shock séptico en la hora $30$. Recibe noradrenalina $0{,}35\ \mu\text{g/kg/min}$ y está en ritmo sinusal a $118\text{ lpm}$. Se propone un betabloqueante "para proteger el corazón". ¿Cuál es la conducta más prudente?
+- A) Iniciar landiolol, porque redujo la mortalidad en los ensayos multicéntricos recientes.
+- B) Iniciar metoprolol oral, porque la vía enteral evita la hipotensión en el shock séptico.
+- C) Iniciar amiodarona, porque toda taquicardia en la sepsis debe tratarse como arritmia.
+- D) No indicarlo de rutina, y buscar dolor, fiebre, hipovolemia o abstinencia como causa.
+- E) Iniciar esmolol, porque la evidencia que lo respalda ya es uniforme y de certeza alta.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–4)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–4)</summary>
 
-1. **Respuesta correcta: D.** *Justificación:* Relación verificada (`Ítem #11`): $1\text{ mg base} = 2{,}00\text{ mg bitartrato monohidrato}$. Por lo tanto $0{,}40 / 2{,}00 = 0{,}20\ \mu\text{g/kg/min}$ de NE base. (C correspondería al clorhidrato $\div 1{,}22$).
-2. **Respuesta correcta: C.** *Justificación:* Resume exactamente VASSPR 2026 ($31{,}8\%$ vs $33{,}0\%$), 2nd Swiss Vasopressin Consensus 2025 y la corrección del Ítem #8d sobre DOVSS/Musallam.
-3. **Respuesta correcta: B.** *Justificación:* Resume la farmacología estereoquímica de Dubin 2024 y las complicaciones de dosis $>5\ \mu\text{g/kg/min}$.
-4. **Respuesta correcta: D.** *Justificación:* Refuta los mitos en A/B/C/E usando exactamente Weibel 2026 ($90\%$ críticamente baja), FluDReSS 2024 ($97\%$ errática), VICTORY 2026 ($\text{HR } 1{,}96$ daño), De Backer 2024 y Zhong 2026 ($88{,}1\%$ post-stop).
+1. **Respuesta correcta: C.** $1\text{ mg}$ de base equivale a $2\text{ mg}$ de bitartrato monohidrato: $0{,}20 \times 2 = \mathbf{0{,}40}$. **Los errores:** A convierte al revés y deja un cuarto de la dosis; B copia el número y la reduce a la mitad, con riesgo de hipotensión al conectar la bomba; D usa el factor del clorhidrato ($1{,}22$); E la duplica. **Para la guardia:** en todo traslado preguntá tres cosas: qué sal, qué concentración y qué peso se usó. Si no hay respuesta clara, titulá por la presión y no por el número.
+2. **Respuesta correcta: A.** La evidencia es **contradictoria**. En DOVSS, hubo hipotensión en el $68{,}4\%$ al bajar primero la noradrenalina y en el $22{,}5\%$ al bajar primero la vasopresina ($n = 78$, detenido antes; `PMID 29784057`). El metaanálisis de Hammond mostró lo contrario ($\text{OR } 0{,}22$ a favor de bajar primero la noradrenalina), sin diferencia en mortalidad y con mucha heterogeneidad (`PMID 30893494`). **Los errores:** B y C eligen la mitad de los datos, y DOVSS no demostró menos muertes; D quita todo el soporte junto; E prolonga la exposición sin motivo. **En la práctica:** elegí un orden, bajá de a poco y, si cae la presión, retomá el último paso y pensá en hipovolemia o foco activo.
+3. **Respuesta correcta: B.** La dobutamina también **vasodilata** y acelera; a dosis altas eso puede pesar más que el aumento de contractilidad. La revisión de Dubin 2024 resume esos efectos (`PMID 38792934`). Hay que repetir el eco para buscar obstrucción del tracto de salida, llenado insuficiente o falta de respuesta. **Los errores:** A suma más de la droga que coincidió con la caída; C agrega un betabloqueante en plena hipotensión; D suma otro vasodilatador; E supone la causa sin mirar. **Regla:** empezar con $2{,}5\ \mu\text{g/kg/min}$, subir de a poco y medir el VTI. Si no mejora el flujo, retirarla.
+4. **Respuesta correcta: D.** Una taquicardia sinusal suele ser **compensadora**. **Evidencia:** en STRESS-L, la mortalidad a 28 días con landiolol fue de $37{,}1\%$ vs $25{,}4\%$ (diferencia no significativa; `PMID 37877587`). Un metaanálisis en red encontró menos mortalidad con esmolol ($\text{RR } 0{,}69$, certeza moderada), pero no con landiolol (`PMID 41363997`). Los datos no van en la misma dirección. **Los errores:** A contradice STRESS-L; B usa una vía de absorción incierta y difícil de revertir; C trata un ritmo sinusal como arritmia; E exagera la certeza. **Otra causa para buscar:** la suspensión reciente de dexmedetomidina o de opioides.
 
 </details>
 
@@ -204,7 +204,7 @@ $$1{,}00\text{ mg NE base} = 2{,}00\text{ mg bitartrato monohidrato} = 1{,}89\te
 4. **Cohen et al.** Methylene blue vs hydroxocobalamin in refractory vasoplegia. 2026. `PMID 42565679`.
 5. **Dubin A et al.** Stereoisomeric pharmacology and adverse hemodynamic effects of dobutamine in sepsis. 2024.
 6. **Gordon AC et al. (LeoPARDS, *NEJM* 2016); Rodríguez et al. (Levosimendan meta-analysis + TSA $31\text{–}40\%$, 2025).**
-7. **De Backer D et al.** Beta-blockers in septic shock (Morelli vs STRESS-L vs LANDI-SEP). 2024; **Guarracino et al.** NOAF Delphi. 2026; **Zhong et al.** Dexmedetomidine post-cessation SVT ($88.1\%$). 2026.
+7. **De Backer D et al.** Beta-blockers in septic shock (Morelli vs STRESS-L vs LANDI-SEP). 2024; **Guarracino et al.** NOAF Delphi. 2026; **Zhong et al.** Dexmedetomidine on supraventricular tachycardia in critical illness. *Crit Care*. 2026. `PMID 41845485`.
 8. **Weibel S et al.** AMSTAR-2 appraisal of 42 systematic reviews of corticosteroids in sepsis. 2026. `PMID 43058869`.
 9. **Venkatesh B (ADRENAL, *NEJM* 2018); Annane D (APROCCHSS, *NEJM* 2018; 2025); Pirracchio R et al. (*NEJM Evid* 2023); Teja B (2024); FluDReSS Investigators (2024).**
 9b. **Donaldson 2025** (HC y TRR), *JAMA Netw Open*, `PMID 40423970`; **Khan 2026** (continua vs intermitente), `PMID 41678431`; **Meersseman 2025** (cirróticos), `PMID 40757786`; **Lai 2024** (red bayesiana), *Crit Care Med*, `PMID 38156911`; **Sun 2026** (HC+FC vs HC), `PMID 41756379`; **Lock 2023**, `PMID 37026172`; **Deng 2024** (HAT), `PMID 38870923`; **Marik 2017**, *Chest*, `PMID 27940189`; **CEMVIS** (vitamina C), *Crit Care* 2026, `PMID 43053147`. Fuente: búsqueda propia *Corticoides en sepsis — HC, HC+FC y HAT (2026-11)*, cifras solo de abstracts.

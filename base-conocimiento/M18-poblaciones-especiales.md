@@ -143,73 +143,73 @@ En el cirrótico con sepsis y varias fallas orgánicas, el pronóstico depende d
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Puérpera de 28 años, día 4 poscesárea, con fiebre, frecuencia respiratoria de 36 y presión sistólica de 84 mmHg, lúcida. ¿Cuál es la lectura correcta?
-- A) El qSOFA es 2, pero en el puerperio no aplica y no hay que preocuparse.
-- B) Cumple el qSOFA-P (frecuencia respiratoria de 35 o más y sistólica de 85 o menos), que predijo morbilidad materna grave mejor que el qSOFA estándar: hay que tratarla como sepsis materna.
-- C) La taquipnea y la hipotensión son fisiológicas en el puerperio.
-- D) Hay que esperar los hemocultivos para empezar el antibiótico.
-- E) El foco más probable es respiratorio según GLOSS.
+**Pregunta 1.** Puérpera de $28$ años, en el día $4$ poscesárea. Tiene fiebre, dolor uterino, frecuencia respiratoria de $36$ y **presión sistólica de $84\text{ mmHg}$**. Está lúcida. ¿Cuál es la conducta correcta?
+- A) Controlarla cada seis horas: en el puerperio esos valores suelen ser fisiológicos.
+- B) Tratarla como sepsis materna: cultivos, antibióticos, fluidos y control del foco.
+- C) Esperar los hemocultivos: sin un germen no conviene indicar antibióticos.
+- D) Descartar la sepsis: el estado de conciencia normal hace improbable el cuadro.
+- E) Tratarla como una embolia de pulmón: la taquipnea descarta un foco uterino.
 
-**Pregunta 2.** Sobre **APT-Sepsis**, señalá lo CORRECTO:
-- A) Probó un antibiótico nuevo frente a ceftriaxona en sepsis materna.
-- B) Se hizo en hospitales de alta complejidad de Europa.
-- C) Un programa de prevención, detección precoz y el paquete FAST-M redujo el compuesto de muerte, casi-muerte o infección grave materna (1,9% → 1,4%; RR 0,68).
-- D) No mostró diferencias entre los grupos.
-- E) Midió solo la mortalidad neonatal.
+**Pregunta 2.** Una maternidad quiere **reducir las infecciones maternas graves**. ¿Qué estrategia tiene el respaldo del ensayo APT-Sepsis, en Malaui y Uganda?
+- A) Un programa con prevención, detección temprana y un paquete de tratamiento.
+- B) Un antibiótico nuevo de amplio espectro, usado en todos los partos vaginales.
+- C) Un algoritmo automático de alerta, conectado a la historia clínica digital.
+- D) Una profilaxis prolongada durante siete días, después de todas las cesáreas.
+- E) Una internación preventiva en terapia intensiva, ante cualquier fiebre materna.
 
-**Pregunta 3.** Paciente con leucemia en quimioterapia, neutrófilos 200/µL, fiebre de 38,6 °C, estable, sin colonización conocida por resistentes, en un centro con baja resistencia. Según ECIL-4, ¿cómo empezar?
-- A) Esperar 24 h para ver si la fiebre persiste.
-- B) Meropenem más amikacina más vancomicina de entrada.
-- C) Solo antifúngico empírico.
-- D) Betalactámico antipseudomonas sin carbapenémico ni combinación ("escalada"), de inmediato.
-- E) Antibiótico oral ambulatorio.
+**Pregunta 3.** Paciente con leucemia, $200$ neutrófilos/µL y $38{,}6\,^\circ\text{C}$. Está **estable**, sin foco claro ni antecedente de gérmenes resistentes, en un centro con baja resistencia. ¿Con qué conviene empezar?
+- A) Un carbapenémico con amikacina y vancomicina, para cubrir todos los resistentes.
+- B) Un antifúngico solo, porque la neutropenia profunda orienta a una micosis invasiva.
+- C) Ningún antibiótico durante 24 horas, hasta confirmar que la fiebre persiste.
+- D) Una quinolona por vía oral en el domicilio, porque está estable y sin foco.
+- E) Un betalactámico antipseudomonas solo, como piperacilina-tazobactam o cefepime.
 
-**Pregunta 4.** El mismo paciente está afebril hace 72 h, estable y sin foco, pero sigue con 300 neutrófilos/µL. Según **How Long**:
-- A) Suspender la terapia empírica: fue seguro y sumó días libres de antibiótico (16,1 vs 13,6), aunque no se haya recuperado la neutropenia.
-- B) Seguir hasta superar 500 neutrófilos/µL, porque suspender antes duplicó la mortalidad.
-- C) Rotar a un carbapenémico por 14 días más.
-- D) Agregar G-CSF y seguir el antibiótico.
-- E) Suspender solo si la procalcitonina es menor de 0,1.
+**Pregunta 4.** El mismo paciente está **afebril hace $72\text{ h}$**, estable y con cultivos negativos, pero sigue con $300$ neutrófilos/µL. ¿Qué conviene hacer con el antibiótico?
+- A) Suspenderlo y vigilar: fue seguro aunque la neutropenia no se haya recuperado.
+- B) Mantenerlo hasta 500 neutrófilos: suspenderlo antes duplicó la mortalidad.
+- C) Cambiarlo por un carbapenémico: la neutropenia persistente indica resistencia.
+- D) Mantenerlo 14 días: es la duración mínima para toda fiebre con neutropenia.
+- E) Suspenderlo solo si la procalcitonina es indetectable en dos controles.
 
-**Pregunta 5.** Varón de 81 años, CFS 5, en shock séptico de foco urinario, con PAM de 62 mmHg con noradrenalina 0,15 µg/kg/min, lactato en descenso y diuresis conservada. ¿Qué dice el **65 trial**?
-- A) Hay que subir la noradrenalina hasta una PAM de 80, porque los ancianos necesitan más presión.
-- B) La hipotensión permisiva aumentó la insuficiencia renal y la mortalidad.
-- C) Hay que sumar vasopresina para llegar a una PAM de 75.
-- D) No aplica a pacientes con CFS de 5 o más.
-- E) Una meta de PAM de 60–65 bajó la exposición a vasopresores sin aumentar la mortalidad (41,0% vs 43,8%).
+**Pregunta 5.** Varón de $81$ años, hipertenso, con shock séptico urinario. Tiene **$\text{PAM}$ de $62\text{ mmHg}$** con noradrenalina $0{,}15\ \mu\text{g/kg/min}$, llenado capilar normal, lactato en descenso y buena diuresis. ¿Qué corresponde?
+- A) Subir la PAM a 80 mmHg: el anciano hipertenso necesita más presión.
+- B) Aceptar esa presión: una meta de 60–65 mmHg no aumentó la mortalidad.
+- C) Sumar vasopresina: permite llegar a 75 mmHg con menos noradrenalina.
+- D) Dar 1.000 mL de cristaloides: la PAM menor de 65 indica falta de volumen.
+- E) Suspender la noradrenalina: una PAM de 62 mmHg muestra que no hace efecto.
 
-**Pregunta 6.** Sobre la fragilidad en la sepsis, ¿cuál es la afirmación CORRECTA?
-- A) Es un criterio validado para no ingresar a la UTI.
-- B) Se asocia a peor evolución (en los muy frágiles, mortalidad al año del 75,9%), pero los ECA no mostraron que los tratamientos funcionen distinto según la fragilidad; sirve para la decisión compartida.
-- C) En el metaanálisis de 2025, la fragilidad tuvo una asociación significativa y homogénea con la mortalidad.
-- D) La sarcopenia no se asoció a la mortalidad.
-- E) Después del shock, la fragilidad grave es rara (menos del 5%).
+**Pregunta 6.** Mujer de $83$ años, con fragilidad grave (CFS de $7$), que ingresa con sepsis. Un colega propone **no ofrecerle terapia intensiva solo por ese puntaje**. ¿Cuál es la mejor respuesta?
+- A) El puntaje alcanza para decidir, porque está validado para negar el ingreso.
+- B) El puntaje no sirve, porque la fragilidad no se relaciona con la evolución.
+- C) El puntaje orienta el pronóstico, pero la decisión depende de ella y de sus metas.
+- D) El puntaje indica menos antibióticos, porque los frágiles responden peor.
+- E) El puntaje no importa, porque toda persona con sepsis debe ser intubada.
 
-**Pregunta 7.** Cirrótico con ascitis, fiebre y dolor abdominal. Paracentesis con 900 polimorfonucleares/mm³. Creatinina de 1,4. Según **Sort 1999**, además del antibiótico:
-- A) Restricción de fluidos y diuréticos en dosis altas.
-- B) Albúmina solo si la albúmina sérica es menor de 2 g/dL.
-- C) Albúmina IV 1,5 g/kg al diagnóstico y 1 g/kg el día 3: bajó la insuficiencia renal (33% → 10%) y la mortalidad hospitalaria (29% → 10%).
-- D) Paracentesis evacuadora de 8 L sin albúmina.
-- E) Hidroxietil almidón para expandir.
+**Pregunta 7.** Paciente con cirrosis, ascitis y fiebre. La paracentesis muestra **$900$ polimorfonucleares/mm³** y la creatinina es de $1{,}4\text{ mg/dL}$. Se inicia ceftriaxona. ¿Qué corresponde agregar?
+- A) Albúmina: solo si la concentración sérica es menor de 2 g/dL.
+- B) Furosemida y espironolactona: en dosis altas desde el primer día.
+- C) Paracentesis evacuadora: 8 litros ese mismo día, sin reposición.
+- D) Cristaloides: 30 mL/kg, porque equivalen a la albúmina en este caso.
+- E) Albúmina: 1,5 g/kg el primer día y 1 g/kg el tercer día.
 
-**Pregunta 8.** Cirrótico alcohólico en UTI con neumonía, ACLF grado 3 y ventilación mecánica. ¿Qué dato pronóstico es CORRECTO?
-- A) La ACLF tiene una mortalidad similar a la descompensación sin ACLF.
-- B) La sepsis como gatillo de la ACLF se asocia a menor mortalidad que el sangrado.
-- C) El SDRA en el cirrótico tiene una mortalidad menor al 20% y mejoró en la última década.
-- D) La sepsis fue el gatillo más frecuente de ACLF (62,8%), con mortalidad hospitalaria del 60,2% frente a 20,0% sin sepsis; conviene discutir temprano con Hepatología si es candidato a trasplante.
-- E) La albúmina en la neumonía del cirrótico tiene un beneficio de mortalidad demostrado.
+**Pregunta 8.** Paciente de $52$ años con cirrosis alcohólica, neumonía y **tres fallas de órganos** (ACLF grado 3), en ventilación mecánica. ¿Qué conviene hacer en las primeras horas?
+- A) Limitar el tratamiento de entrada, porque la ACLF grado 3 siempre es irreversible.
+- B) Esperar una semana para hablar del pronóstico, porque antes no es confiable.
+- C) Dar albúmina en dosis altas, porque redujo la mortalidad en la neumonía.
+- D) Tratar la infección, consultar a hepatología por trasplante y acordar metas.
+- E) Descartar el trasplante, porque la infección es una contraindicación definitiva.
 
 <details>
 <summary>Ver respuestas y justificación (Preguntas 1–8)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* Cagino 2022 (`PMID 34583411`): qSOFA con AUC 0,54 y qSOFA-P con AUC 0,77. En GLOSS los focos más frecuentes fueron el genital y el urinario (`PMID 38402175`). El antibiótico no espera a los cultivos.
-2. **Respuesta correcta: C.** *Justificación:* APT-Sepsis (`PMID 41259754`): 59 centros de Malaui y Uganda, 431.394 partos, RR 0,68.
-3. **Respuesta correcta: D.** *Justificación:* ECIL-4 (`PMID 24323983`) e IDSA 2010 (`PMID 21258094`): antibiótico inmediato; amplio con desescalada solo con colonización o infección previa por resistentes, shock o alta resistencia local.
-4. **Respuesta correcta: A.** *Justificación:* How Long (`PMID 29153975`): 16,1 vs 13,6 días libres de antibiótico, sin señal de daño (1 vs 3 muertes). ECIL-4 propone lo mismo.
-5. **Respuesta correcta: E.** *Justificación:* 65 trial (`PMID 32049269`): 17,7 vs 26,4 mg de noradrenalina equivalente; mortalidad 41,0% vs 43,8%, OR ajustado 0,82.
-6. **Respuesta correcta: B.** *Justificación:* Dong 2023 (`PMID 36931009`), Ni 2025 (`PMID 41158649`; fragilidad OR 1,68 no significativo, sarcopenia OR 1,54), Perrella 2024 (`PMID 38661459`) y el post hoc japonés (36% de fragilidad grave, `PMID 42584186`).
-7. **Respuesta correcta: C.** *Justificación:* Sort 1999 (`PMID 10432325`). El almidón está contraindicado en la sepsis ([M05](#module-M05)).
-8. **Respuesta correcta: D.** *Justificación:* von Maldeghem 2025 (`PMID 41096105`). CANONIC: 33,9% vs 1,9% a 28 días (`PMID 23474284`). SDRA en cirróticos: 75,2% (`PMID 42396246`). Albúmina fuera de la PBE: incierta (`PMID 42517322`).
+1. **Respuesta correcta: B.** Fiebre y dolor uterino con taquipnea e hipotensión son una sepsis puerperal hasta demostrar lo contrario. **Evidencia:** Cagino 2022 (`PMID 34583411`): qSOFA con AUC 0,54 y qSOFA-P con AUC 0,77. En GLOSS los focos más frecuentes fueron el genital y el urinario (`PMID 38402175`). El antibiótico no espera a los cultivos. La paciente cumple el qSOFA-P: $35$ o más respiraciones y sistólica de $85$ o menos. **Los errores:** A normaliza signos de alarma; C demora el tratamiento; D olvida que una mujer joven compensa hasta muy tarde; E cierra antes de tiempo, aunque la embolia entra en el diferencial. **Para la guardia:** útero, herida, mamas, orina y pulmón. Llamá temprano a obstetricia: los restos retenidos y las infecciones necrotizantes necesitan cirugía.
+2. **Respuesta correcta: A.** Aplicar bien medidas conocidas, de manera organizada, redujo las infecciones graves. **Evidencia:** APT-Sepsis (`PMID 41259754`): 59 centros de Malaui y Uganda, 431.394 partos, RR 0,68. El compuesto de muerte, casi-muerte o infección grave bajó de $1{,}9\%$ a $1{,}4\%$. **Los errores:** B, C, D y E no se estudiaron en ese ensayo; D, además, aumenta la resistencia sin beneficio. **La enseñanza:** funcionó hacer bien cosas simples, en muchos lugares y al mismo tiempo. **Límite:** no se puede saber qué parte del programa tuvo más peso, y el punto de partida de cada hospital cambia el beneficio esperable.
+3. **Respuesta correcta: E.** En el paciente estable y sin riesgo de resistencia, un solo antibiótico activo frente a *Pseudomonas* es suficiente para empezar. **Evidencia:** ECIL-4 (`PMID 24323983`) e IDSA 2010 (`PMID 21258094`): antibiótico inmediato; amplio con desescalada solo con colonización o infección previa por resistentes, shock o alta resistencia local. **Los errores:** A es para el paciente en shock, colonizado o con alta resistencia local; B llega antes de tiempo: se considera si la fiebre persiste varios días; C es peligroso: la neutropenia febril es una urgencia; D solo se discute en pacientes de bajo riesgo, y la leucemia en quimioterapia no lo es. **Cuándo sumar vancomicina:** infección de catéter o de piel, neumonía, inestabilidad o colonización por SAMR.
+4. **Respuesta correcta: A.** Con el paciente estable y sin fiebre, el antibiótico no tiene que esperar a la médula. **Evidencia:** How Long (`PMID 29153975`): 16,1 vs 13,6 días libres de antibiótico, sin señal de daño (1 vs 3 muertes). ECIL-4 propone lo mismo. **Los errores:** B le atribuye un daño que How Long no encontró; C y D agregan antibiótico sin una infección; E inventa un requisito. **Límite:** el ensayo no tuvo tamaño para excluir diferencias pequeñas en la mortalidad, y no incluye a quienes tienen una infección documentada. **Condición:** vigilancia estrecha, y reinicio inmediato si vuelve la fiebre.
+5. **Respuesta correcta: B.** El objetivo es la perfusión, y en este paciente está bien. Más vasopresor agregaría riesgo sin un beneficio claro. **Evidencia:** 65 trial (`PMID 32049269`): 17,7 vs 26,4 mg de noradrenalina equivalente; mortalidad 41,0% vs 43,8%, OR ajustado 0,82. **Los errores:** A y C persiguen un número en un paciente que perfunde bien; D da volumen sin motivo; E retira el soporte. **Refuerzo:** en OPTPRESS, una meta de $80\text{–}85$ en mayores de $65$ aumentó la mortalidad (`PMID 40358717`). **Límite:** la diferencia de mortalidad en el 65 trial no fue significativa. Si cae la diuresis, empeora el llenado capilar o hay confusión nueva, se puede probar una presión mayor y ver si mejora.
+6. **Respuesta correcta: C.** La fragilidad ayuda a estimar el pronóstico, pero no reemplaza la conversación sobre lo que la paciente quiere. **Evidencia:** Dong 2023 (`PMID 36931009`), Ni 2025 (`PMID 41158649`; fragilidad OR 1,68 no significativo, sarcopenia OR 1,54), Perrella 2024 (`PMID 38661459`) y el post hoc japonés (36% de fragilidad grave, `PMID 42584186`). Entre los muy frágiles, la mortalidad al año llegó al $75{,}9\%$. **Los errores:** A convierte un riesgo en un veto; B ignora los datos; D no tiene respaldo: los ensayos no mostraron que los tratamientos funcionen distinto según la fragilidad; E borra la voluntad de la paciente. **En la práctica:** preguntá cómo vivía dos semanas antes, qué le importa y qué no aceptaría. Si hay dudas, un período de tratamiento con metas y fecha de revisión es una buena salida.
+7. **Respuesta correcta: E.** La peritonitis bacteriana espontánea puede desencadenar una falla renal, y la albúmina la previene. **Evidencia:** Sort 1999 (`PMID 10432325`). El almidón está contraindicado en la sepsis ([M05](#module-M05)). En números: insuficiencia renal $33\%$ vs $10\%$, y mortalidad hospitalaria $29\%$ vs $10\%$. **Los errores:** A la trata como reposición de laboratorio; B y C reducen el volumen circulante y favorecen el síndrome hepatorrenal; D no ofrece la misma protección renal. **Límite:** es un ensayo de 126 pacientes, sin enmascaramiento. En otras infecciones del paciente con cirrosis el beneficio no está demostrado, y hay riesgo de edema pulmonar. **Suspender** betabloqueantes si hay hipotensión.
+8. **Respuesta correcta: D.** El pronóstico es grave, pero no está cerrado. Por eso el tratamiento, la evaluación del trasplante y las metas van en paralelo. **Evidencia:** Von Maldeghem 2025 (`PMID 41096105`). CANONIC: 33,9% vs 1,9% a 28 días (`PMID 23474284`). SDRA en cirróticos: 75,2% (`PMID 42396246`). Albúmina fuera de la PBE: incierta (`PMID 42517322`). **Los errores:** A cierra una posibilidad real: una parte mejora y algunos llegan al trasplante; B posterga una charla necesaria; C aplica a la neumonía un beneficio de la peritonitis; E confunde una contraindicación temporal con una definitiva. **En la práctica:** repetí el grado de ACLF entre los días 3 y 7, porque la evolución pronostica mejor que el valor inicial (Gustot 2015, `PMID 25877702`). Las metas se conversan desde el principio, no cuando ya no hay opciones.
 
 </details>
 

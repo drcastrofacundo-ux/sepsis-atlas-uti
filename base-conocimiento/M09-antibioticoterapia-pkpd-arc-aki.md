@@ -141,7 +141,7 @@ La dosis de carga depende **exclusivamente del $V_d$** y **NO del aclaramiento r
 
 - **FAST** (*JAMA* 2026, ECA, $n = 850$, bacteriemia por gramnegativos): el antibiograma rápido **no fue superior** en el DOOR a 30 días; ajustó (escaló o desescaló) el antibiótico 14 h antes. En carbapenemresistentes, el tiempo a tratamiento efectivo bajó de 28 a 9,5 h (IC amplio). `PMID 41999287`
 - ***S. aureus* sensible a meticilina: cefazolina** (*N Engl J Med* 2026, plataforma SNAP, $n = 1.287$): **no inferior** a flucloxacilina/cloxacilina en mortalidad a 90 días (15,0% vs 17,0%) y con **menos LRA** (13,9% vs 19,6%). `PMID 42308484`
-- ***S. aureus* sensible a penicilina: bencilpenicilina** (*Lancet* 2026, SNAP, $n = 273$): no inferior (probabilidad 96%) y con menos LRA (11% vs 22%); el brazo de flucloxacilina/cloxacilina se cerró antes por exceso de LRA. `PMID 42309115`
+- ***S. aureus* sensible a penicilina: bencilpenicilina** (*Lancet* 2026, SNAP, $n = 273$): la probabilidad de no inferioridad fue de 96%, pero **no alcanzó el criterio fijado de antemano**; hubo menos LRA (11% vs 22%); el brazo de flucloxacilina/cloxacilina se cerró antes por exceso de LRA. `PMID 42309115`
 - **Temocilina vs carbapenémicos — ASTARTÉ** (*Lancet* 2026, España, $n = 328$, bacteriemia por enterobacterias resistentes a cefalosporinas de 3ª generación): **no inferior** en éxito clínico (74% vs 73%). Una alternativa ahorradora de carbapenémicos. `PMID 42425122`
 - **Cefiderocol empírico — GAME CHANGER** (*Lancet Infect Dis* 2026, $n = 504$, bacteriemia gramnegativa intrahospitalaria): mortalidad a 14 días 8% vs 7%; sin ventaja tampoco en carbapenemresistentes. `PMID 41067237`
 - **BALANCE, tres análisis secundarios (7 vs 14 días en bacteriemia):** (1) ajustando por la falta de adherencia, el resultado se mantuvo (*Lancet Infect Dis* 2026, `PMID 41237792`); (2) una **procalcitonina alta al día 7** marcó más mortalidad (21,6% vs 6,2%) pero **prolongar a 14 días no la mejoró** (*JAMA Netw Open* 2026, `PMID 42371622`); (3) en ***Pseudomonas*** la mortalidad fue 29,7% vs 20,5% con 7 vs 14 días (IC95% de la diferencia −4,8 a 23,2): sin diferencia significativa pero con un IC que no permite descartar daño (*Clin Infect Dis* 2026, `PMID 41774760`).
@@ -233,67 +233,65 @@ Para garantizar cálculos reproducibles y pedagógicamente fieles en Fase 2A (mo
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Ingresa a UCI un hombre de $34\text{ años}$ politraumatizado en su día 4 que desarrolla neumonía asociada a ventilación mecánica por *Pseudomonas aeruginosa* ($\text{MIC}$ para piperacilina $8\text{ mg/L}$), $\text{PAM } 78\text{ mmHg}$ sin vasopresores, diuresis de $140\text{ mL/h}$ y creatinina sérica de $0{,}65\text{ mg/dL}$ ($\text{uCLcr}_{8\text{h}}\ 182\text{ mL/min}$). Según Beijer et al. (2025) y Ulldemolins et al. (2026), ¿qué estrategia farmacocinética garantiza alcanzar la meta crítica ($100\%\ fT > 4\times\text{MIC}$)?
-- A) Piperacilina-tazobactam $4{,}5\text{ g}$ c/$6\text{ h}$ en infusión corta de $30\text{ min}$ es suficiente porque la $\text{MIC}$ de $8$ es sensible.
-- B) Como el paciente está normotenso y tiene creatinina baja, reducir la dosis a $4{,}5\text{ g}$ c/$8\text{ h}$ en $3\text{ h}$ evita toxicidad tubular.
-- C) Existe alto riesgo de fracaso PK/PD por ARC ($\text{OR } 7{,}7\text{–}10{,}9$); requiere dosis de carga completa seguida de dosis diaria alta en **infusión continua** (con eventual TDM) y revaluación de terapia/sensibilidad si la meta $4\times\text{MIC}$ no es alcanzable farmacológicamente.
-- D) Medir el aclaramiento de sinistrina es suficiente y superior al $\text{uCLcr}_{8\text{h}}$ para ajustar los $\beta$-lactámicos en ARC.
-- E) La ausencia de vasopresores protege automáticamente contra la subdosificación en comparación con pacientes en shock.
+**Pregunta 1.** Varón de $34\text{ años}$, politraumatizado, con neumonía asociada al ventilador por *Pseudomonas aeruginosa* ($\text{CIM}$ de piperacilina $8\text{ mg/L}$). No recibe vasopresores, tiene creatinina de $0{,}65\text{ mg/dL}$ y un **aclaramiento medido de $182\text{ mL/min}$**. ¿Qué esquema de piperacilina-tazobactam conviene?
+- A) Carga, infusión extendida o continua en dosis altas y niveles, si están disponibles.
+- B) Dosis habitual en 30 minutos, porque la bacteria fue informada como sensible.
+- C) Dosis reducida, porque sin vasopresores el volumen de distribución es normal.
+- D) Dosis habitual sin carga, porque el aclaramiento alto hace innecesaria la carga.
+- E) Dosis habitual cada 12 horas, porque la creatinina baja indica poca eliminación.
 
-**Pregunta 2.** Una mujer de $68\text{ años}$ ingresa por pielonefritis enfisematosa en shock séptico con noradrenalina $0{,}35\ \mu\text{g/kg/min}$, lactato $4{,}8\text{ mmol/L}$ y creatinina basal de $0{,}9\text{ mg/dL}$ que asciende hoy al ingreso a $2{,}4\text{ mg/dL}$ (oligoanuria inicial mientras se resucita). Se inicia cobertura empírica con cefepime. ¿Cuál es el manejo correcto de la dosis durante las primeras $24\text{–}48\text{ h}$ según Hughes (2022), Aldardeer (2024) y Kuwana (2026)?
-- A) Ajustar desde la hora 0 a $1\text{ g}$ c/$24\text{ h}$ calculado por fórmula Cockcroft-Gault actual para prevenir neurotoxicidad precoz.
-- B) Omitir dosis de carga porque la creatinina de $2{,}4\text{ mg/dL}$ ya mantiene concentraciones elevadas en la primera hora.
-- C) Administrar dosis de carga completa y sostener esquema pleno inicial sin reducción renal en las primeras $24\text{–}48\text{ h}$ (ej. $\ge 12\text{ g}$ acumulados en 48 h en Kuwana 2026), reevaluando función renal y reduciendo dosis si la LRA persiste al llegar a las 48–72 h para evitar neurotoxicidad ($\text{valle} > 20\text{ mg/L}$).
-- D) Cambiar obligatoriamente a piperacilina-tazobactam + vancomicina dado que cefepime produce más LRA aguda en ensayos aleatorizados (ACORN).
-- E) Indicar de inicio hemodiálisis intermitente precoz solo para poder dar dosis plenas de antibiótico.
+**Pregunta 2.** Mujer de $68\text{ años}$ con pielonefritis y shock séptico. Su creatinina basal es de $0{,}9\text{ mg/dL}$ y hoy es de $2{,}4\text{ mg/dL}$. Se inicia cefepime en la primera hora. ¿Cómo conviene dosificarlo?
+- A) Dosis inicial reducida, porque el aclaramiento calculado hoy es menor de 30 mL/min.
+- B) Dosis inicial completa y mantenerla siete días, porque la lesión renal es transitoria.
+- C) Dosis inicial demorada hasta tener el aclaramiento urinario de creatinina de 8 horas.
+- D) Dosis inicial completa, sin reducir de entrada, y reevaluar el riñón en 24–48 horas.
+- E) Dosis inicial completa y después una dosis cada 48 horas hasta normalizar la creatinina.
 
-**Pregunta 3.** Respecto a las infecciones por bacilos gramnegativos multirresistentes (consenso **ANLIS Malbrán 2025**, Pasteran & Corso) y la elección racional de antibióticos en **SSC 2026**, marque la opción CORRECTA:
-- A) Si tratamos una enterobacteria productora de metalo-$\beta$-lactamasa (MBL) con ceftazidima-avibactam + aztreonam, podemos validar directamente la sensibilidad con el punto de corte publicado para Emblaveo®.
-- B) Frente a *Acinetobacter baumannii* resistente a carbapenémicos (CRAB), el esquema de sulbactam a $9\text{ g/día}$ extiende la categoría sensible dosis-dependiente (SDD) hasta CIM $16\text{–}32\text{ mg/L}$, corrigiendo el alto error por disco que ocurre a $4\text{ g/día}$.
-- C) Las guías SSC 2026 recomiendan agregar cobertura antianaeróbica empírica en toda sepsis de origen pulmonar o urinario con el fin de reducir translocación intestinal.
-- D) La infusión continua de meropenem puede prepararse en una única bolsa cada $24\text{ h}$ a $28^\circ\text{C}$ sin pérdida significativa de potencia.
-- E) En bacteriemia por *Pseudomonas aeruginosa*, la infusión continua hace irrelevante la demora en el drenaje de un absceso o retiro de catéter infectado.
+**Pregunta 3.** Bacteriemia por *Pseudomonas aeruginosa* asociada a un catéter central. El antibiótico es activo y está bien dosificado, pero a las $48\text{ h}$ la fiebre persiste y **el catéter sigue colocado**. ¿Cuál es el paso más importante?
+- A) Agregar un aminoglucósido y conservar el catéter hasta completar 14 días.
+- B) Retirar el catéter, repetir los hemocultivos y buscar otros focos que drenar.
+- C) Pasar a infusión continua, que evita retirar el catéter en estos pacientes.
+- D) Agregar cobertura para anaerobios, porque la fiebre persiste a las 48 horas.
+- E) Esperar hasta el quinto día, porque la fiebre es habitual con un buen tratamiento.
 
-**Pregunta 4.** Paciente de $72\text{ años}$ con shock séptico en terapia de reemplazo renal continuo ($\text{CKRT}$, efluente $30\text{ mL/kg/h}$) desarrolla candidemia por *Candida albicans* sensible a fluconazol y simultáneamente requiere vancomicina por bacteriemia por *S. aureus* meticilino-resistente ($\text{MIC } 1\text{ mg/L}$). ¿Cuál de las siguientes conductas farmacocinéticas es correcta?
-- A) Administrar fluconazol $200\text{ mg}$ al día sin carga porque el paciente está anúrico y el fluconazol se elimina 80% por vía renal.
-- B) Administrar fluconazol $800\text{ mg}$ de dosis de carga seguidos de **$800\text{ mg/día}$** en CKRT (ausencia de reabsorción tubular en el filtro), y para vancomicina guiar mantenimiento hacia $\text{AUC}_{24}/\text{MIC}$ de $400\text{–}600$ tras carga basada en peso real ($20\text{–}35\text{ mg/kg}$, máx $3.000\text{ mg}$).
-- C) Utilizar el nivel valle objetivo de vancomicina $> 22\text{ mg/L}$ para garantizar eficacia en CKRT sin medir AUC.
-- D) Como la vancomicina es lipofílica, no es depurada en absoluto por CKRT ni requiere dosis de carga.
-- E) Infundir vancomicina por el mismo lumen Y que piperacilina-tazobactam para aprovechar su sinergia fisicoquímica.
+**Pregunta 4.** Paciente anúrico en **reemplazo renal continuo** (efluente de $30\text{ mL/kg/h}$) con candidemia por *Candida albicans* sensible a fluconazol. Tiene función hepática normal. ¿Qué mantenimiento de fluconazol conviene después de la carga?
+- A) 800 mg por día, porque el filtro lo elimina más que un riñón que funciona normalmente.
+- B) 200 mg por día, porque está anúrico y el fluconazol se elimina sobre todo por el riñón.
+- C) 400 mg cada 48 horas, porque el filtro lo elimina solamente durante la primera sesión.
+- D) 100 mg por día, porque la unión a proteínas impide que el filtro elimine el fármaco.
+- E) 400 mg por semana, porque la vida media se prolonga mucho en los pacientes anúricos.
 
-**Pregunta 5.** ¿Qué demostraron **BALANCE (2025)** y **ADAPT-Sepsis (2025)** respecto a la duración y desescalamiento antimicrobiano en pacientes críticos?
-- A) Las bacteriemias en pacientes de UCI requieren obligatoriamente $14\text{ días}$ de antibiótico para no aumentar la mortalidad a 90 d.
-- B) Un protocolo diario basado en PCR (CRP) redujo más de $2\text{ días}$ la duración de antibióticos en sepsis, superando ampliamente a la procalcitonina.
-- C) **BALANCE** demostró que $7\text{ días}$ de tratamiento son no inferiores a $14\text{ días}$ en bacteriemias elegibles (mortalidad 90 d $14{,}5\%$ vs $16{,}1\%$), y **ADAPT-Sepsis** mostró que el monitoreo diario con procalcitonina acortó de forma segura la terapia ($-0{,}88\text{ días}$) mientras que la PCR fracasó.
-- D) El ensayo **BLING III** confirmó que el meropenem continuo reduce la mortalidad a 90 d en un $15\%$ absoluto ($p < 0{,}001$) frente a cualquier otro antibiótico, anulando la necesidad de biomarcadores.
-- E) En ADAPT-Sepsis, usar procalcitonina duplicó las recaídas de bacteriemia resistente a los 28 días.
+**Pregunta 5.** Mujer de $60\text{ años}$ con bacteriemia por *Escherichia coli* de origen urinario. En el día $7$ está afebril, sin vasopresores y con el foco resuelto. No tiene inmunosupresión grave, endocarditis ni material protésico. ¿Qué duración conviene?
+- A) Completar 14 días, porque toda bacteriemia en terapia intensiva lo requiere.
+- B) Completar 14 días, salvo que la proteína C reactiva sea menor de 10 mg/L.
+- C) Suspender al completar 7 días, solo si los hemocultivos fueron negativos dos veces.
+- D) Completar 21 días por vía oral, porque la bacteriemia suele recaer tras el alta.
+- E) Suspender al completar 7 días, porque fue no inferior a 14 en estos pacientes.
 
-<!-- practica-2026-11-26 -->
-**Pregunta 6.** En la bacteriemia por *S. aureus* **sensible a meticilina**, el ensayo SNAP (*NEJM* 2026) mostró que la cefazolina:
-- A) Fue inferior a la flucloxacilina en mortalidad.
-- B) Fue no inferior en mortalidad a 90 días (15,0% vs 17,0%) y causó menos LRA (13,9% vs 19,6%).
-- C) Solo puede usarse en bacteriemia no complicada.
-- D) Aumentó las recaídas por efecto inóculo.
-- E) Requiere asociarse con gentamicina.
+**Pregunta 6.** Paciente con bacteriemia por *Staphylococcus aureus* **sensible a meticilina** y creatinina en ascenso, sin infección del sistema nervioso ni alergia a betalactámicos. ¿Qué tratamiento definitivo conviene?
+- A) Vancomicina, porque cubre también las cepas resistentes y protege el riñón.
+- B) Cloxacilina, porque la cefazolina aumentó la mortalidad a los 90 días.
+- C) Cloxacilina más gentamicina, porque la combinación reduce la mortalidad.
+- D) Cefazolina, porque fue no inferior en mortalidad y causó menos lesión renal.
+- E) Ceftriaxona, porque una dosis diaria equivale a la cefazolina en este germen.
 
-**Pregunta 7.** En un análisis de BALANCE, una **procalcitonina alta al día 7** de una bacteriemia:
-- A) Indicó que hay que extender a 14 días.
-- B) Se asoció a más mortalidad, pero prolongar a 14 días no la mejoró.
-- C) No tuvo asociación con mortalidad.
-- D) Predijo recaída microbiológica.
-- E) Indicó cambiar de antibiótico.
+**Pregunta 7.** En un análisis secundario de BALANCE ($n = 125$), una **procalcitonina alta en el día 7** se asoció a más mortalidad ($21{,}6\%$ vs $6{,}2\%$). En ese grupo, tratar 14 días en lugar de 7 no mejoró la supervivencia. Un paciente está bien en el día $7$, pero su procalcitonina sigue alta. ¿Qué corresponde?
+- A) Prolongar a 14 días, porque la procalcitonina alta se asoció a más mortalidad.
+- B) Cambiar por un antibiótico de mayor espectro, porque el germen es resistente.
+- C) Buscar un foco no resuelto u otra causa, sin prolongar solo por ese resultado.
+- D) Ignorar el resultado, porque la procalcitonina no se relaciona con el pronóstico.
+- E) Repetirla cada 12 horas y mantener el antibiótico hasta que sea indetectable.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–5)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–7)</summary>
 
-1. **Respuesta correcta: C.** *Justificación:* (1) $\text{uCLcr}_{8\text{h}}\ 182\text{ mL/min}$ con trauma confirma ARC; en Ulldemolins 2026, $>75\%$ con ARC fallaron $4\times\text{MIC}$ y Beijer 2025 mostró que incluso infusiones de 3 h fallan en $\text{eGFR}>90$. (2) Con $\text{MIC } 8\text{ mg/L}$, la meta $4\times\text{MIC}$ ($32\text{ mg/L}$ libre constante) exige carga + dosis máxima continua + TDM (o cambio a agente de MIC menor si la exposición es inalcanzable). (3) Descarte: D invierte el hallazgo de sinistrina (no mide secreción tubular); E invierte la observación de vasopresores ($16{,}7\%$ vs $61\%$).
-2. **Respuesta correcta: C.** *Justificación:* (1) Carga depende de $V_d$ expandido, nunca de creatinina. (2) Aldardeer (2024, $\text{HR } 0{,}588$) y Kuwana (2026, $94\%$ vs $61\%$ IPTW) muestran ventaja clara de no reducir dosis en las primeras $24\text{–}48\text{ h}$ de LRA transitoria; luego a las 48–72 h sí ajustar si persiste LRA para evitar neurotoxicidad por cefepime ($10\text{–}15\%$ en UCI cuando valle $>20\text{ mg/L}$). (3) Descarte: D invierte **ACORN 2023** (pip-tazo NO dio más LRA, cefepime dio más neurotoxicidad).
-3. **Respuesta correcta: B.** *Justificación:* (1) Consenso Malbrán 2025 (Pasteran & Corso): sulbactam $9\text{ g/día}$ extiende SDD a CIM $16\text{–}32\text{ mg/L}$ frente a $33\%$ de error con $4\text{ g/día}$. (2) Descarte: A viola la advertencia Malbrán sobre Emblaveo®; C contradice **SSC 2026** (antianaeróbicos dirigidos, evitar rutinariamente en pulmón/ITU de bajo riesgo); D ignora inestabilidad térmica de meropenem ($>10\%$ pérdida $>6\text{–}8\text{ h}$); E desconoce el $\text{HR } 0{,}15$ del control de foco en *Pseudomonas* (`PMID 42787356`).
-4. **Respuesta correcta: B.** *Justificación:* (1) El filtro de CKRT filtra fluconazol sin reabsorción tubular, requiriendo **$800\text{ mg} \to 800\text{ mg/d}$**; para vancomicina **Rybak 2020** fija carga $20\text{–}35\text{ mg/kg}$ peso real (máx $3.000\text{ mg}$) y mantenimiento por $\text{AUC}_{24}/\text{MIC}\ 400\text{–}600$. (2) Descarte: C induce nefrotoxicidad ($\text{valle}>20$); D es falsa (vanco es hidrofílica y se depura en filtros de alto flujo); E provoca precipitación e inactivación.
-5. **Respuesta correcta: C.** *Justificación:* (1) **BALANCE 2025** (`n = 3.608`): $7$ vs $14\text{ d}$ no inferior ($14{,}5\%$ vs $16{,}1\%$); **ADAPT-Sepsis 2025** (`n = 2.760`): PCT redujo $-0{,}88\text{ d}$ ($10{,}7 \to 9{,}8\text{ d}$) de modo seguro mientras PCR fracasó. (2) Descarte: D exagera BLING III ($24{,}9\%$ vs $26{,}8\%$, adj OR $0{,}89$).
-
-6. **Respuesta correcta: B.** *Justificación:* `PMID 42308484`. En *S. aureus* sensible a penicilina, la bencilpenicilina también fue no inferior y con menos LRA (`PMID 42309115`).
-7. **Respuesta correcta: B.** *Justificación:* `PMID 42371622`: 21,6% vs 6,2% de mortalidad a 90 días; 7 días parecen suficientes para la mayoría, independientemente de la procalcitonina del día 7.
+1. **Respuesta correcta: A.** Tiene **aclaramiento renal aumentado**: elimina el antibiótico más rápido de lo previsto. **Evidencia:** en Ulldemolins 2026, un aclaramiento urinario mayor de $130\text{ mL/min}$ fue el principal factor de riesgo de exposición insuficiente a piperacilina ($\text{OR } 10{,}9$; `PMID 42983577`). **Los errores:** B olvida que "sensible" supone una exposición adecuada; C y E reducen cuando hay que aumentar; D omite la carga, que depende del volumen de distribución. **Límite:** aun con infusión continua puede no alcanzarse la meta con una $\text{CIM}$ de $8$. Si la evolución es mala, revisá el foco y la elección del antibiótico. BLING III no confirmó menos mortalidad con la infusión continua (`PMID 38864155`).
+2. **Respuesta correcta: D.** La **primera dosis depende del volumen de distribución, no del riñón**. Además, la lesión renal de la sepsis muchas veces mejora en 48 horas. **Evidencia:** en una cohorte de 224 pacientes, ajustar después de las 24 horas se asoció a menos mortalidad que ajustar antes ($\text{HR } 0{,}59$; `PMID 38434610`). Es observacional: los que mejoran rápido también reciben más dosis plenas. **Los errores:** A y E arriesgan una exposición insuficiente; C demora el antibiótico; B se olvida de reevaluar. **Atención:** si la falla renal persiste, hay que ajustar. Confusión, mioclonías o deterioro del sensorio obligan a pensar en **neurotoxicidad por cefepime** y a pedir un EEG.
+3. **Respuesta correcta: B.** Ningún esquema reemplaza el **control del foco**. **Evidencia:** en $639$ bacteriemias por *Pseudomonas*, el control adecuado y temprano se asoció a una mortalidad del $6{,}5\%$, frente al $23{,}6\%$ cuando no se logró. La asociación se mantuvo tras emparejar ($\text{HR } 0{,}15$; `PMID 42787356`). **Los errores:** A y C intentan resolver con drogas un problema mecánico; D agrega un espectro que esta infección no necesita; E pierde tiempo. **Límite:** es retrospectivo, y el beneficio puede estar exagerado porque a los más graves no siempre se les puede hacer el procedimiento.
+4. **Respuesta correcta: A.** El riñón filtra el fluconazol, pero **reabsorbe la mayor parte**. El filtro lo elimina y no lo reabsorbe. **Evidencia:** dos estudios farmacocinéticos proponen $800\text{ mg/día}$ durante el reemplazo continuo (`PMID 32816723`, `PMID 41085604`). **Los errores:** B, C y E dosifican por anuria y olvidan la máquina; D es falso: se une poco a las proteínas. **Límite:** las recomendaciones salen de modelos, no de desenlaces clínicos. **Al suspender la máquina hay que bajar la dosis ese mismo día.** Además, el fluconazol aumenta las concentraciones de midazolam y de fentanilo. En un paciente crítico con candidemia, el tratamiento inicial suele ser una equinocandina.
+5. **Respuesta correcta: E.** BALANCE ($n = 3.608$) mostró una mortalidad a 90 días de $14{,}5\%$ con 7 días y de $16{,}1\%$ con 14: **no inferioridad** (`PMID 39565030`). **Los errores:** A sostiene una costumbre; B usa un marcador que en ADAPT-Sepsis no acortó el tratamiento, a diferencia de la procalcitonina (`PMID 39652885`); C agrega un requisito que no es de rutina en bacteriemia por enterobacterias con buena evolución; D no tiene respaldo. **No se aplica a** *S. aureus*, endocarditis, foco no controlado, inmunosupresión grave ni infecciones que necesitan tratamientos largos: fueron excluidos.
+6. **Respuesta correcta: D.** En SNAP, la mortalidad a 90 días fue de $15{,}0\%$ con cefazolina y de $17{,}0\%$ con flucloxacilina o cloxacilina, y hubo menos lesión renal ($13{,}9\%$ vs $19{,}6\%$; `PMID 42308484`). **Los errores:** A es menos eficaz que un betalactámico si el germen es sensible; B contradice el ensayo; C agrega toxicidad renal; E no es equivalente para este germen. **Límite:** si hay compromiso del sistema nervioso, la cefazolina no es la opción habitual. **No olvidar:** hemocultivos de control, ecocardiograma y búsqueda de focos. El tratamiento de 7 días no se aplica a este germen.
+7. **Respuesta correcta: C.** El marcador fue **pronóstico**, pero no identificó a quién le servía más antibiótico (`PMID 42371622`). **Los errores:** A confunde riesgo con beneficio del tratamiento; B supone una resistencia sin pruebas; D ignora una señal real; E persigue un número que también sube por falla renal, cirugía o trauma. **Límite:** son 125 pacientes y el intervalo fue amplio: no descarta un beneficio en algunos. **Para la guardia:** la procalcitonina ayuda a suspender antes cuando baja. Si no baja, obliga a revisar al paciente, no a sumar días en forma automática.
 
 </details>
 

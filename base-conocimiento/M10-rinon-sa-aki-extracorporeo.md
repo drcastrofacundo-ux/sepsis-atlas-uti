@@ -36,7 +36,7 @@ palabras_clave:
 ### 1.1 Fisiología microvascular renal y paradoja de la Lesión Renal Aguda Séptica (SA-AKI)
 El riñón recibe cerca del $20\text{–}25\%$ del gasto cardíaco, casi todo dirigido a la corteza para sostener la filtración glomerular; en contraste, la **médula renal** opera fisiológicamente al borde de la hipoxia ($\text{PO}_2$ medular normal $\sim 30\text{ mmHg}$) para preservar el gradiente osmótico contracorriente mientras consume enorme cantidad de ATP en la rama ascendente gruesa (reabsorción de $\text{Na}^+$).
 
-**Hallazgo anatómico fundacional — Takasu et al. 2013:** al analizar riñones de pacientes fallecidos por shock séptico, alrededor del **$90\%$ de los túbulos se encontraban histológicamente intactos** y únicamente el **$10{,}3\%$ mostró necrosis tubular focal**. La SA-AKI no es primariamente una "isquemia tubular necrótica masiva" sino una combinación de:
+**Hallazgo anatómico fundacional — Takasu et al. 2013:** al analizar riñones de pacientes fallecidos por shock séptico, hubo **lesión tubular focal en el $78\%$ de los riñones**, pero afectaba solo al **$10{,}3\%$ de los túbulos de la unión corticomedular** ($32\%$ al buscarla con Kim-1; `PMID 23348975`). La SA-AKI no es primariamente una "isquemia tubular necrótica masiva" sino una combinación de:
 1. **Redistribución microvascular intrarrenal y *shunt*:** caída selectiva del tono de la arteriola eferente + apertura de *shunts* peritubulares → cae la presión de filtración glomerular aun con flujo sanguíneo renal global normal o aumentado!
 2. **Hipoxia selectiva de la médula renal (Lankadeva; Okazaki):** en modelos ovinos con shock séptico, el uso intensivo de noradrenalina restaura la PAM cortical pero precipita una **caída severa de la oxigenación medular ($\text{PO}_2\ 32 \to 16 \to 8\text{ mmHg}$)**, mientras que **vasopresina** preserva mejor el tono eferente y la $\text{PO}_2$ medular.
 3. **Congestión venosa intrarrenal:** por ser un órgano encapsulado dentro de la cápsula de Gerota, elevaciones de PVC o $\text{PIA}$ comprimen directamente las vénulas peritubulares derrumbando la $\text{MPP} = \text{PAM} - \text{PVC}$ ([M05](#module-M05)).
@@ -108,7 +108,7 @@ El riñón recibe cerca del $20\text{–}25\%$ del gasto cardíaco, casi todo di
 ## 3. Mitos vs. Evidencia — Cómo NO sobreinterpretarlo
 
 1. **Mito: "Si el paciente está oligúrico 6 horas con creatinina estable, ya tiene necrosis tubular irreversible y debemos hacer cargas agresivas de solución salina + furosemida."**
-   - **Realidad (Takasu 2013; White 2023; SMART):** el $90\%$ de los túbulos no tienen necrosis y el **$65\%$ de las oligurias aisladas tienen mucho menor riesgo ($\text{OR } 0{,}34$)**; además la solución salina al $0{,}9\%$ empeora MAKE30 vs balanceados. Evaluar precarga/congestión real antes de inundar al riñón encapsulado!
+   - **Realidad (Takasu 2013; White 2023; SMART):** la lesión tubular es focal y no explica la gravedad y el **$65\%$ de las oligurias aisladas tienen mucho menor riesgo ($\text{OR } 0{,}34$)**; además la solución salina al $0{,}9\%$ empeora MAKE30 vs balanceados. Evaluar precarga/congestión real antes de inundar al riñón encapsulado!
 2. **Mito: "En hipertensos crónicos sépticos con oliguria hay que mantener PAM 80–85 mmHg por rutina para evitar diálisis."**
    - **Realidad (OPTPRESS 2025, Ítem #2):** aumentó mortalidad ($39{,}3\%$ vs $28{,}6\%$) sin beneficio renal ni en hipertensos crónicos.
 3. **Mito: "Empezar diálisis continua apenas cumple KDIGO 2 sin complicaciones evita que necesite diálisis después."**
@@ -125,7 +125,7 @@ El riñón recibe cerca del $20\text{–}25\%$ del gasto cardíaco, casi todo di
 - **Nombre UI:** *Simulador Renal Séptico ($\text{PO}_2$ Medular + MPP + Decisor KRT/BICARICU-2 + Adsorción)*
 - **Controles:** `PAM` ($50\text{–}95\text{ mmHg}$), `PVC` ($2\text{–}24\text{ mmHg}$), `PIA` ($4\text{–}24\text{ mmHg}$), `Vasopresor` (`NA alta` / `NA + AVP` / `NA + AT-II`), `pH arterial` ($6{,}95\text{–}7{,}45$), `K⁺` ($3{,}2\text{–}7{,}2\text{ mEq/L}$), `Urea` ($40\text{–}200\text{ mg/dL}$), `Horas de anuria/oliguria` ($0\text{–}96\text{ h}$), `Sobrecarga pulmonar refractaria` (toggle), `Falla hepática severa` (toggle), `Cartucho extracorpóreo` (`Ninguno` / `CKRT 25 mL/kg/h` / `PMX-B` / `Seraph` / `CytoSorb`).
 - **Salidas:** $\text{MPP} = \text{PAM} - \text{PVC}$ (alerta congestión renal si $< 55\text{ mmHg}$), riesgo de hipoxia medular (**Lankadeva**), bandera **White 2023** (oliguria aislada vs lesión mixta), recomendador **BICARICU-2** (puente $\text{HCO}_3^-$ si $\text{pH} \le 7{,}20$), semáforo **STARRT-AKI / AKIKI-2** para momento óptimo de KRT, alerta de toxicidad de **citrato (RCA)** en falla hepática y alerta roja de **adsorción antibiótica** (linezolid $55\%$, aminoglucósidos $59\text{–}62\%$).
-- **SVG:** nefrona interactiva (arteriola aferente/eferente, cápsula de Bowman, túbulo hibernado de Takasu 90% intacto, zona medular hipóxica de Lankadeva y cápsula de Gerota comprimida por PVC/PIA).
+- **SVG:** nefrona interactiva (arteriola aferente/eferente, cápsula de Bowman, túbulo hibernado con lesión solo focal (Takasu), zona medular hipóxica de Lankadeva y cápsula de Gerota comprimida por PVC/PIA).
 
 ---
 
@@ -133,59 +133,57 @@ El riñón recibe cerca del $20\text{–}25\%$ del gasto cardíaco, casi todo di
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Paciente de $70\text{ años}$ en shock séptico abdominal bajo noradrenalina $0{,}30\ \mu\text{g/kg/min}$ (base), $\text{PAM } 66\text{ mmHg}$, $\text{PVC } 15\text{ mmHg}$, creatinina en ascenso a $2{,}8\text{ mg/dL}$, diuresis $0{,}35\text{ mL/kg/h}$ durante $28\text{ h}$, **$\text{pH } 7{,}14$**, $\text{HCO}_3^-\ 12\text{ mEq/L}$, $\text{K}^+\ 5{,}3\text{ mEq/L}$, urea $95\text{ mg/dL}$ y sin edema pulmonar refractario. Según **BICARICU-2 (2025)**, **STARRT-AKI** y **OPTPRESS (2025)**, ¿cuál es la estrategia MÁS apropiada?
-- A) Iniciar inmediatamente CKRT de emergencia aunque no haya hiperkalemia grave ni sobrecarga refractaria, pues el inicio temprano evita la dependencia dialítica a 90 d.
-- B) Subir la meta de $\text{PAM}$ a $85\text{ mmHg}$ con más noradrenalina porque OPTPRESS demostró recuperación renal en $>65\text{ años}$ con LRA incipiente.
-- C) Administrar bicarbonato de sodio endovenoso titulado (estrategia **BICARICU-2**: reduce necesidad de KRT del $50{,}2\%$ al $34{,}7\%$ sin empeorar mortalidad), corregir congestión venosa ($\text{PVC } 15$, $\text{MPP } 51$) y evitar iniciar KRT prematura tipo STARRT-AKI mientras no aparezca urgencia absoluta o umbral AKIKI-2 ($\text{urea}>140$/anuria extrema).
-- D) Pasar $2.000\text{ mL}$ de solución fisiológica al $0{,}9\%$ para forzar diuresis por dilución de creatinina.
-- E) Indicar CPFA (filtración-adsorción acoplada al plasma) por protocolo COMPACT-2.
+**Pregunta 1.** Paciente con shock séptico y lesión renal **estadio 3**. Tiene $\text{pH } 7{,}14$, $\text{HCO}_3^-\ 12\text{ mEq/L}$, $\text{PaCO}_2\ 36\text{ mmHg}$, $\text{K}^+\ 5{,}3\text{ mEq/L}$ y urea de $95\text{ mg/dL}$. Está ventilado, sin edema pulmonar. ¿Qué conducta es la más razonable?
+- A) Diálisis inmediata, porque iniciarla antes reduce la mortalidad y la dependencia a 90 días.
+- B) Bicarbonato en bolos rápidos hasta un pH de 7,40, porque redujo la mortalidad a 90 días.
+- C) Bicarbonato con control de calcio, sodio y PaCO₂, y vigilar si aparece indicación de diálisis.
+- D) Dos litros de salino al 0,9 %, porque expanden el volumen y corrigen este tipo de acidosis.
+- E) Subir la PAM a 85 mmHg y esperar, porque el bicarbonato no cambia ningún desenlace.
 
-**Pregunta 2.** En relación con la fisiopatología de la SA-AKI y la evaluación crítica de **TIGRIS (Neyra et al. 2026)**, señale la afirmación CORRECTA:
-- A) En necropsias de shock séptico (**Takasu 2013**), alrededor del $90\%$ de los túbulos están necrosados e irreparables, explicando por qué nunca recuperan función.
-- B) En el ensayo **TIGRIS**, la hemoperfusión con polimixina B ($2:1$ abierto sin *sham*, $n=151$ evaluables, análisis bayesiano con *prior* informativo de EUPHRATES) en pacientes con $\text{MODS}>9$ y $\text{EAA } 0{,}60\text{–}0{,}89$ mostró reducción de mortalidad a 90 d ($43{,}4\%$ vs $60{,}8\%$), pero exige lectura metodológica cautelosa por diseño abierto y *prior* informativo.
-- C) Los cartuchos de hemoperfusión PMX y Seraph 100 no adsorben antimicrobianos como linezolid o aminoglucósidos.
-- D) El paquete preventivo de **BigpAK-2** demostró reducción de mortalidad del $40\%$ específicamente en shock séptico médico comunitario.
-- E) La noradrenalina aumenta selectivamente la $\text{PO}_2$ de la médula renal mucho más que la vasopresina en modelos experimentales.
+**Pregunta 2.** TIGRIS evaluó la hemoperfusión con polimixina B en shock séptico con endotoxina alta. Fue **abierto**, con $157$ pacientes. La mortalidad a 28 días fue de $39\%$ vs $45\%$, con un $\text{OR}$ de $0{,}67$ (intervalo creíble $0{,}39\text{–}1{,}08$) y una probabilidad de beneficio del $95{,}3\%$. El análisis incorporó datos de un ensayo previo. ¿Qué conclusión es la más adecuada?
+- A) Demuestra el beneficio, y corresponde usarla en todos los pacientes con shock séptico.
+- B) Es una señal favorable, que depende en parte del dato previo y necesita confirmación.
+- C) Demuestra que no sirve, porque el intervalo creíble del resultado principal incluye el 1.
+- D) Demuestra el beneficio solo si no se mide la endotoxina, porque el ensayo no la usó.
+- E) No aporta información, porque un análisis que usa datos previos no tiene validez.
 
-**Pregunta 3.** Al prescribir terapia de reemplazo renal continua ($\text{CKRT}$) en un paciente con shock séptico y falla hepática severa ($\text{lactato } 7{,}5\text{ mmol/L}$, $\text{INR } 2{,}9$), ¿qué afirmación es CORRECTA respecto a dosis efluente y anticoagulación del circuito?
-- A) Una dosis de efluente prescrita de $45\text{ mL/kg/h}$ reduce drásticamente la mortalidad frente a $25\text{ mL/kg/h}$ según RENAL y ATN.
-- B) La dosis objetivo entregada recomendada es **$20\text{–}25\text{ mL/kg/h}$**; la anticoagulación regional con citrato (**Zhou 2023**: $+12\text{ h}$ de vida del filtro) es de primera línea en UCI general, pero en shock láctico profundo y falla hepática grave exige vigilancia estrecha del cociente **$\text{Ca}_{\text{total}} / \text{Ca}_{\text{ionizado}} > 2{,}5$** por riesgo de toxicidad por citrato no metabolizado.
-- C) Cuando existe oliguria aislada sin elevación de creatinina (White 2023), la mortalidad se triplica respecto a pacientes con LRA por creatinina alta.
-- D) En el estudio AKIKI-2, retardar la diálisis hasta urea $> 140\text{ mg/dL}$ o anuria prolongada redujo la mortalidad a la mitad ($\text{HR } 0{,}50$).
-- E) El cartucho Seraph 100 elimina preferentemente noradrenalina pero respeta totalmente la gentamicina y tobramicina.
+**Pregunta 3.** Paciente en reemplazo renal continuo con **citrato regional** y falla hepática. El calcio ionizado sistémico es bajo a pesar de aumentar la reposición, la acidosis empeora y la relación **calcio total/ionizado es de $2{,}8$**. ¿Qué está ocurriendo?
+- A) Déficit de calcio: aumentar la reposición y subir el citrato para proteger mejor el filtro.
+- B) Coagulación del filtro: aumentar el citrato, porque la relación alta indica poco efecto.
+- C) Dosis insuficiente: subir el efluente a 45 mL/kg/h para reducir además la mortalidad.
+- D) Acumulación de citrato: reducir o suspender su aporte y reponer calcio según el ionizado.
+- E) Hipoalbuminemia: la relación alta se explica por ella y no requiere ningún cambio.
 
-**Pregunta 4.** ¿Cuál de los siguientes hallazgos corresponde correctamente al trabajo de **White et al. (2023)** y al ensayo **SMART** en SA-AKI?
-- A) En White 2023, el $65\%$ de los pacientes con criterio únicamente de oliguria tuvieron **menor mortalidad ($\text{OR } 0{,}34$)**, y en SMART los balanceados redujeron MAKE30 en sepsis ($33{,}8\%$ vs $39{,}5\%$, $\text{OR } 0{,}80$).
-- B) El biomarcador urinario TIMP-2·IGFBP7 en el estudio MARKISIO predijo necesidad de KRT con $\text{AUC } 0{,}98$.
-- C) La ilofotase alfa en REVIVAL redujo la KRT crónica en un $50\%$.
-- D) En STARRT-AKI, la dependencia crónica de diálisis a 90 d fue idéntica ($6{,}0\%$ vs $6{,}0\%$) en ambos brazos.
-- E) Una $\text{PVC}$ de $18\text{ mmHg}$ protege la cápsula renal aumentando la presión de perfusión media ($\text{MPP}$).
+**Pregunta 4.** Paciente séptico en el día $1$, con diuresis de $0{,}4\text{ mL/kg/h}$ durante $8\text{ h}$, **creatinina estable**, llenado capilar de $2\text{ s}$, lactato normal y VCI de $2{,}4\text{ cm}$ con porta pulsátil. El residente indica $1.000\text{ mL}$ de cristaloides "por la oliguria". ¿Qué corresponde?
+- A) No dar la carga: perfunde bien y tiene signos de congestión; controlar y buscar causas.
+- B) Dar la carga: toda oliguria en la sepsis es prerrenal hasta que se demuestre lo contrario.
+- C) Dar la carga con furosemida: la combinación evita el avance de la lesión renal aguda.
+- D) Iniciar diálisis: la oliguria de más de seis horas es una indicación en el paciente séptico.
+- E) No hacer nada: con creatinina estable no puede haber una lesión renal en este momento.
 
-<!-- practica-2026-11-26 -->
-**Pregunta 5.** Sobre la oliguria en la LRA asociada a sepsis (White 2023):
-- A) Siempre refleja necrosis tubular.
-- B) Dos tercios de las SA-AKI se diagnostican solo por diuresis, y ese grupo tiene un tercio del riesgo de muerte (OR 0,34) que el diagnosticado por creatinina.
-- C) Obliga a bolos de volumen aunque la perfusión esté bien.
-- D) Predice la necesidad de TRR mejor que cualquier biomarcador.
-- E) Es infrecuente (< 10% de las SA-AKI).
+**Pregunta 5.** En autopsias inmediatas de pacientes sépticos con falla renal, la lesión tubular fue **focal**: en la unión corticomedular afectaba a cerca del $10\%$ de los túbulos, y la mayoría de las células parecía normal. ¿Qué implica?
+- A) La falla se debe a necrosis extensa, que la microscopía óptica no permite reconocer.
+- B) La falla no existe: la creatinina alta se explica solo por la pérdida de masa muscular.
+- C) La falla es siempre reversible, y por eso no hace falta seguir al paciente tras el alta.
+- D) La falla se debe a hipovolemia, y mejora si se dan fluidos hasta recuperar la diuresis.
+- E) La falla de función puede superar al daño visible, y en parte podría ser reversible.
 
-**Pregunta 6.** En **BICARICU-2** (pH $\le 7{,}20$ y LRA moderada-severa), el bicarbonato de sodio:
-- A) Redujo la mortalidad a 90 días.
-- B) No cambió la mortalidad (62,1% vs 61,7%) pero redujo la terapia de reemplazo renal (35% vs 50%).
-- C) Aumentó la hipernatremia grave como efecto principal.
-- D) Solo se probó en cetoacidosis diabética.
-- E) Duplicó las infecciones adquiridas en UTI.
+**Pregunta 6.** Paciente con sepsis y lesión renal en la que se discuten medidas de protección. ¿Cuál tiene un respaldo **directo en pacientes con sepsis y lesión renal ya establecida**, aunque solo como conducta general y no como tratamiento específico?
+- A) Evitar nefrotóxicos, asegurar la perfusión y esperar una indicación para dializar.
+- B) Ilofotasa alfa, porque redujo la mortalidad a 28 días en el ensayo de fase III.
+- C) Paquete guiado por biomarcadores de BigpAK-2, porque se probó en shock séptico.
+- D) Furosemida en infusión, porque mantener la diuresis reduce la necesidad de diálisis.
+- E) Biomarcadores de MARKISIO, porque predicen bien quién va a necesitar diálisis.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–4)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–6)</summary>
 
-1. **Respuesta correcta: C.** *Justificación:* BICARICU-2 (2025) redujo KRT ($34{,}7\%$ vs $50{,}2\%$) con pH $\le 7{,}20$; STARRT-AKI desaconseja inicio prematuro por mayor dependencia crónica ($10{,}4\%$ vs $6{,}0\%$); OPTPRESS 2025 prohíbe escalar PAM a $85$ de rutina; COMPACT-2 mostró daño en CPFA.
-2. **Respuesta correcta: B.** *Justificación:* Síntesis exacta de TIGRIS (**Ítem #3**) más refutación de A (Takasu $90\%$ intactos), C (adsorción $55\text{–}62\%$), D (BigpAK-2 = cirugía mayor) y E (Lankadeva: NA bajó $\text{PO}_2$ medular $32 \to 8\text{ mmHg}$, AVP la preservó).
-3. **Respuesta correcta: B.** *Justificación:* RENAL/ATN fijan $20\text{–}25\text{ mL/kg/h}$; Zhou 2023 $+12\text{ h}$ vida útil con RCA pero exige control $\text{Ca}_{\text{tot}}/\text{Ca}_{\text{ion}} > 2{,}5$ en falla hepática; AKIKI-2 dio $\text{HR } 1{,}25$ de daño al retrasar hasta $>140$.
-4. **Respuesta correcta: A.** *Justificación:* White 2023 ($65\%$ oliguria aislada $\text{OR } 0{,}34$) y SMART sepsis (MAKE30 $33{,}8\%$ vs $39{,}5\%$); MARKISIO fue negativo para predecir KRT y REVIVAL fútil.
-
-5. **Respuesta correcta: B.** *Justificación:* `PMID 37432520`. Gran parte de la oliguria es respuesta neurohormonal; mirar perfusión y congestión antes de dar volumen.
-6. **Respuesta correcta: B.** *Justificación:* `PMID 41159812`. El metaanálisis de ECAs 2026 confirma menos TRR con mortalidad no concluyente (`PMID 42171427`).
+1. **Respuesta correcta: C.** Con acidosis grave y lesión renal moderada o grave, el bicarbonato es razonable: en BICARICU-2 **no cambió la mortalidad** ($62{,}1\%$ vs $61{,}7\%$), pero menos pacientes recibieron reemplazo renal ($35\%$ vs $50\%$; `PMID 41159812`). **Los errores:** A contradice STARRT-AKI: iniciar antes dejó a más sobrevivientes en diálisis ($10{,}4\%$ vs $6{,}0\%$; `PMID 32668114`); B le atribuye un beneficio que no tuvo, con una meta excesiva; D suma cloro y empeora la acidosis; E ignora el resultado. **Límite:** el ensayo fue abierto, y la acidosis era uno de los motivos para dializar. Hiperkalemia grave o edema refractario cambian la conducta.
+2. **Respuesta correcta: B.** El resultado apunta a un beneficio, pero con **pocos pacientes, sin enmascaramiento** y con un *prior* tomado de un subgrupo de EUPHRATES (`PMID 41887242`). **Los errores:** A extiende el resultado a una población que no se estudió; C trata la incertidumbre como prueba de ineficacia; D es falso: la endotoxina fue criterio de ingreso; E descarta un método válido, que exige preguntar cuánto pesa el dato previo. **En la práctica:** los cartuchos pueden adsorber antibióticos. Si se usa, hay que revisar los horarios y las dosis.
+3. **Respuesta correcta: D.** El hígado metaboliza poco el citrato, que **retiene calcio**: el total sube y el ionizado baja. Una relación de $2{,}5$ o más, con acidosis, orienta a acumulación. **Evidencia:** en 911 pacientes ocurrió en el $17\%$, y el lactato fue un buen predictor (`PMID 41184940`). **Los errores:** A y B agregan el problema; C mezcla temas: RENAL no encontró menos mortalidad con una dosis mayor ($44{,}7\%$ en los dos grupos; `PMID 19846848`); E es al revés, porque la albúmina baja reduce el calcio total. **Contexto:** la falla hepática no lo prohíbe siempre, pero obliga a un control más frecuente. Bajar el flujo de sangre permite reducir el citrato.
+4. **Respuesta correcta: A.** La oliguria es una señal, no una **orden de dar volumen**. Este paciente perfunde bien y tiene datos de congestión. **Evidencia:** en White 2023, el diagnóstico de lesión renal solo por diuresis se asoció a menos mortalidad que el realizado por creatinina ($\text{OR } 0{,}34$) y menos necesidad de reemplazo renal ($2{,}8\%$; `PMID 37432520`). **Los errores:** B ignora el examen; C trata la diuresis y no al riñón; D no es una indicación por sí sola; E es falso: la diuresis sola alcanza para el diagnóstico, y la creatinina tarda en subir. **Revisar:** sonda, nefrotóxicos, presión abdominal y tendencia de la creatinina.
+5. **Respuesta correcta: E.** Takasu 2013 encontró lesión focal en el $78\%$ de los riñones, pero **insuficiente para explicar la gravedad** (`PMID 23348975`). Eso apoya mecanismos funcionales: redistribución del flujo, menor filtración y ajuste metabólico. **Los errores:** A contradice el hallazgo; B niega un problema real; C exagera: muchos quedan con daño crónico y necesitan control; D elige un mecanismo que el estudio no mostró. **Límites:** con inmunotinción la proporción subía al $32\%$, solo se estudió a pacientes que murieron, y la biopsia no muestra el funcionamiento.
+6. **Respuesta correcta: A.** No hay una droga que trate la lesión renal de la sepsis. Lo que queda es **cuidar y no apurar la diálisis**. **Los errores:** B: en REVIVAL la mortalidad fue idéntica ($27{,}9\%$ en ambos grupos) y el ensayo se detuvo por futilidad (`PMID 38172296`); C: BigpAK-2 redujo la lesión renal, pero **después de cirugía mayor**, no en shock séptico ($14{,}4\%$ vs $22{,}3\%$; `PMID 41242333`); D: la furosemida maneja la sobrecarga, no protege el riñón; E: en MARKISIO ningún biomarcador predijo bien la indicación (`PMID 40394608`). **Para la guardia:** ajustá dosis, evitá contraste innecesario y programá un control de la función renal después del alta.
 
 </details>
 
@@ -196,7 +194,7 @@ El riñón recibe cerca del $20\text{–}25\%$ del gasto cardíaco, casi todo di
    - *Error oculto:* viola **OPTPRESS 2025** (daño con $80\text{–}85\text{ mmHg}$), ignora la congestión venosa renal ($\text{PVC } 16$ derrumba $\text{MPP}$) y desconoce **White 2023** ($65\%$ de oligurias aisladas tienen mejor pronóstico sin ser necrosis estructural).
 
 ### 5.3 Flashcards de repaso rápido (6 tarjetas)
-1. **¿Qué porcentaje de túbulos renales estaban histológicamente intactos en Takasu 2013?** → **$90\%$ intactos** ($10{,}3\%$ daño focal), fundamentando el concepto de hibernación tubular séptica.
+1. **¿Qué lesión tubular encontró Takasu 2013 en la sepsis?** → **Focal**: en el $78\%$ de los riñones, pero en solo el $10{,}3\%$ de los túbulos de la unión corticomedular, fundamentando el concepto de hibernación tubular séptica.
 2. **¿Cómo afectan noradrenalina vs vasopresina a la $\text{PO}_2$ medular renal (Lankadeva)?** → Noradrenalina la deprime ($32 \to 16 \to 8\text{ mmHg}$); vasopresina preserva tono eferente y oxigenación medular.
 3. **¿Qué halló BICARICU-2 (*JAMA* 2025) en LRA + acidemia $\text{pH} \le 7{,}20$?** → Mortalidad 90 d neutra ($62{,}1\%$ vs $61{,}7\%$), pero **redujo inicio de KRT de $50{,}2\%$ a $34{,}7\%$**.
 4. **¿Cuáles son los límites entre STARRT-AKI y AKIKI-2 para iniciar diálisis?** → Inicio prematuro sin urgencia deja más dependencia crónica (**$10{,}4\%$ vs $6{,}0\%$, STARRT-AKI**); retraso extremo (urea $>140$ / oliguria $>72\text{ h}$) sube mortalidad (**$\text{HR } 1{,}25$, AKIKI-2**).

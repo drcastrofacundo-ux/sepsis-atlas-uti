@@ -139,59 +139,57 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Paciente séptico en día 2 con plaquetas $85.000/\text{mm}^3$, INR $1{,}45$, fibrinógeno $240\text{ mg/dL}$, dímero-D $3{,}8\ \mu\text{g/mL}$ y puntaje SOFA de 4 órganos de $7$ puntos, sin eventos tromboembólicos ni sangrado activo. Su residente consulta si debe iniciar infusión de heparina a dosis terapéutica plena o trombomodulina para frenar la coagulopatía inducida por sepsis (SIC). A la luz de **Kiya (2025)** y **Wang et al. (2026)**, ¿qué responde usted?
-- A) Sí, porque cumplir $\text{SIC} \ge 4$ en día 2 predice mortalidad $>95\%$ con especificidad del $98\%$ y la anticoagulación terapéutica reduce la mortalidad un $30\%$ en ECAs.
-- B) No debe indicarse anticoagulación terapéutica empírica por SIC/CID aislada: en **Kiya 2025** la SIC mostró especificidad de apenas $0{,}49$ (importa la trayectoria días 1–3) y en el metaanálisis **Wang 2026** ($18$ ECAs, `n=8.053`) la reducción de mortalidad global fue pequeña ($\text{RR } 0{,}92$), no concluyente en CID ($\text{RR } 0{,}87$; IC95% $0{,}62\text{–}1{,}22$) y con más **sangrado ($\text{RR } 1{,}32$)**.
-- C) Se debe iniciar trombomodulina recombinante porque SCARLET demostró reducción de mortalidad del $20\%$ en todos los casos.
-- D) El score SIC evalúa únicamente las plaquetas y el INR, sin ningún componente de disfunción orgánica en su versión clásica.
-- E) Está indicada profilaxis doble con aspirina + heparina plena mientras el fibrinógeno supere $200\text{ mg/dL}$.
+**Pregunta 1.** Paciente séptico en el día $2$, con plaquetas de $85.000/\text{mm}^3$, INR de $1{,}45$ y fibrinógeno de $240\text{ mg/dL}$. No tiene trombosis ni sangrado. Su score SIC es de $5$. El residente propone **heparina en dosis terapéutica**. ¿Qué respondés?
+- A) Sí: un score SIC de 4 o más es indicación de anticoagular en dosis terapéutica.
+- B) No: suspender también la profilaxis hasta que las plaquetas superen 100.000.
+- C) Sí, pero con trombomodulina, porque redujo la mortalidad en el ensayo SCARLET.
+- D) No: transfundir plasma hasta normalizar el INR y después decidir la anticoagulación.
+- E) No: mantener profilaxis, tratar la causa y repetir el coagulograma y las plaquetas.
 
-**Pregunta 2.** En el manejo práctico de la trombocitopenia y la coagulación en sepsis, señale cuál de las siguientes afirmaciones es CORRECTA:
-- A) Si las plaquetas descienden a $42.000/\text{mm}^3$ sin sangrado ni procedimiento invasivo inminente, suspender sistemáticamente toda profilaxis farmacológica mejora la supervivencia frente a mantenerla.
-- B) En **Chen et al. (2026, `n=938`)**, mantener tromboprofilaxis farmacológica en pacientes sépticos con plaquetas entre **$30.000\text{ y }50.000/\text{mm}^3$** se asoció a menor mortalidad ajustada ($\text{aHR } 0{,}51$).
-- C) La **antitrombina $< 50\%$** aumenta la sensibilidad de la heparina no fraccionada, produciendo sangrados espontáneos con dosis mínimas profilácticas.
-- D) El diagnóstico de **SIC-2 (Iba 2026)** exige calcular obligatoriamente los 6 órganos del SOFA-2 antes de poder puntuar plaquetas e INR.
-- E) Existen al menos tres ensayos clínicos fase III aleatorizados que confirman reducción de mortalidad con inhibidores selectivos de NETosis en humanos.
+**Pregunta 2.** Se quiere rastrear la coagulopatía de la sepsis con **SIC-2**, una versión que usa solo plaquetas e INR. En $18.086$ pacientes, su AUC para predecir CID manifiesta fue de $0{,}850$, frente a $0{,}854$ del SIC original. ¿Qué se puede concluir?
+- A) Con el SOFA predice mucho mejor la CID, y por eso no conviene simplificar el score.
+- B) Sin el SOFA predice mejor la muerte, y puede reemplazar a los scores de gravedad.
+- C) Sin el SOFA predice la CID casi igual, pero eso no demuestra que guíe un tratamiento.
+- D) Como el AUC es alto, un SIC-2 positivo alcanza para iniciar heparina terapéutica.
+- E) Como no usa el SOFA, sirve para diferenciar la sepsis de otras causas de CID.
 
-**Pregunta 3.** Un paciente en día 4 de shock séptico de foco biliar con *shock liver* ($\text{AST } 4.200\text{ U/L}$, bilirrubina $4{,}5\text{ mg/dL}$, INR $2{,}8$, fibrinógeno $95\text{ mg/dL}$, plaquetas $24.000/\text{mm}^3$) desarrolla cianosis marmórea bilateral progresiva y necrosis isquémica simétrica en los diez dedos de ambos pies (**Gangrena Periférica Simétrica, SPG**) estando bajo noradrenalina $0{,}35\ \mu\text{g/kg/min}$ (base) para mantener $\text{PAM } 66\text{ mmHg}$. ¿Cuál es la explicación fisiopatológica y actitud más correcta?
-- A) La SPG es causada únicamente por vasoconstricción adrenérgica excesiva; hay que suspender de inmediato la noradrenalina aunque la PAM baje a $42\text{ mmHg}$.
-- B) La SPG resulta de la tríada **CID microtrombótica + depleción profunda de proteína C y antitrombina secundaria a *shock liver* + hipoperfusión/vasopresor**; debe tratarse agresivamente el shock/coagulopatía subyacente sin abandonar la perfusión sistémica mínima ni atribuirla solo al vasopresor.
-- C) Administrar nitroglicerina IV a dosis altas para revertir la CID hepática.
-- D) Se debe exclusivamente a deficiencia genética congénita de factor V Leiden en el $95\%$ de los casos.
-- E) Iniciar inhibidor de complemento empírico reduce la mortalidad de esta asociación de $66\%$ a $0\%$ según ensayos fase III confirmados.
+**Pregunta 3.** Paciente en el día $4$ de un shock séptico, con $\text{AST } 4.200\text{ U/L}$, INR de $2{,}8$, fibrinógeno de $95\text{ mg/dL}$ y plaquetas de $24.000/\text{mm}^3$. Presenta **necrosis simétrica de los dedos de ambos pies, con pulsos presentes**. Recibe noradrenalina para una $\text{PAM}$ de $66\text{ mmHg}$. ¿Cuál es la interpretación más adecuada?
+- A) Vasoconstricción por noradrenalina: hay que suspenderla aunque la presión caiga.
+- B) Embolia arterial bilateral: corresponde una embolectomía urgente de ambas piernas.
+- C) Vasculitis primaria: corresponde iniciar pulsos de metilprednisolona cuanto antes.
+- D) Microtrombosis por CID y déficit de anticoagulantes naturales por el daño hepático.
+- E) Trombocitopenia inmune: corresponde dar inmunoglobulina y transfundir plaquetas.
 
-**Pregunta 4.** Paciente en día 7 de UCI séptica tratado inicialmente con heparina no fraccionada presenta caída brusca de plaquetas desde $210.000$ a $55.000/\text{mm}^3$ ($>70\%$ de caída), sin prolongación marcada de INR ni caída de fibrinógeno, junto con trombosis venosa femoral nueva asociada al catéter. ¿Cuál es el primer paso diagnóstico-terapéutico obligatorio?
-- A) Transfundir 2 unidades de plasma fresco congelado y continuar con heparina no fraccionada porque es claramente SIC clásica.
-- B) Aplicar el **score 4Ts** ante sospecha de **Trombocitopenia Inducida por Heparina (HIT)** (además de descartar TMA/esquistocitos), suspender inmediatamente toda exposición a heparina e iniciar anticoagulante alternativo no heparínico mientras se solicitan anticuerpos anti-PF4.
-- C) Aumentar la dosis de heparina por posible resistencia por antitrombina alta.
-- D) Diagnosticar pseudotrombocitopenia por citrato sódico sin revisar el catéter ni el frotis.
-- E) Iniciar ácido tranexámico para frenar el consumo plaquetario.
+**Pregunta 4.** Paciente en el día $7$ de internación, con heparina no fraccionada desde el ingreso. Las plaquetas caen de $210.000$ a $55.000/\text{mm}^3$ en dos días, con INR y fibrinógeno estables. Además, aparece una **trombosis femoral nueva**. ¿Cuál es el primer paso?
+- A) Aumentar la heparina a dosis terapéutica, porque apareció una trombosis venosa nueva.
+- B) Transfundir plaquetas y mantener la heparina hasta recibir los anticuerpos anti-PF4.
+- C) Suspender la heparina e iniciar warfarina sola para tratar la trombosis venosa.
+- D) Cambiar a enoxaparina en dosis terapéutica, porque evita la reacción a la heparina.
+- E) Suspender toda la heparina, iniciar otro anticoagulante y pedir anticuerpos anti-PF4.
 
-<!-- practica-2026-11-26 -->
-**Pregunta 5.** Según el metaanálisis de anticoagulación en sepsis de Wang 2026 (18 ECAs, 8.053 pacientes):
-- A) La mortalidad global no cambió y el sangrado bajó.
-- B) Hubo una reducción pequeña de mortalidad global (RR 0,92; 0,86–0,98), el subgrupo con CID tuvo solo 356 randomizados (RR 0,87; 0,62–1,22) y el sangrado aumentó (RR 1,32).
-- C) El subgrupo con CID mostró un beneficio robusto en mortalidad.
-- D) La heparina fue el único fármaco con señal de mortalidad.
-- E) La reversión del score de CID se tradujo en supervivencia.
+**Pregunta 5.** Un metaanálisis de $18$ ensayos de anticoagulación en sepsis informó para mortalidad un $\text{RR}$ de $0{,}92$ (IC95% $0{,}86\text{–}0{,}98$), para **mortalidad en pacientes con CID** de $0{,}87$ ($0{,}62\text{–}1{,}22$) y para sangrado de $1{,}32$ ($1{,}16\text{–}1{,}49$). ¿Cuál es la mejor lectura?
+- A) Hay beneficio demostrado en la CID, porque su riesgo relativo es el más bajo.
+- B) Hay una señal pequeña en el total, resultado incierto en la CID y más sangrado.
+- C) No hay ningún efecto en la CID, porque su intervalo de confianza incluye el 1.
+- D) El beneficio supera al sangrado, y por eso corresponde anticoagular a todos.
+- E) El sangrado no es relevante, porque el intervalo de ese resultado no incluye el 1.
 
-**Pregunta 6.** ¿Cómo mejora la capacidad pronóstica del score SIC?
-- A) Usando solo el valor del día 1.
-- B) Reemplazándolo por el ISTH overt.
-- C) Sumando el SIC de los días 1 a 3 (AUC 0,62 → 0,79 para pre-CID).
-- D) Agregando dímero-D a la fórmula.
-- E) Midiendo NETs en sangre.
+**Pregunta 6.** Dos pacientes tienen hoy un score SIC de $3$. En la paciente A era de $1$ hace dos días; en el paciente B era de $5$. ¿Qué conviene hacer con esa información?
+- A) Mirar la evolución: A empeora y necesita control más cercano que el valor de hoy sugiere.
+- B) Considerarlos iguales: solo cuenta el valor de hoy para estimar el riesgo de ambos.
+- C) Usar solo el valor del primer día: después el tratamiento altera el score y ya no tiene utilidad.
+- D) Anticoagular a A: un ascenso de dos puntos confirma una CID que requiere heparina.
+- E) Reemplazarlo por el dímero D: es más específico de CID que las plaquetas y el INR.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–4)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–6)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* Integra **Kiya 2025** ($S\ 0{,}71 / E\ 0{,}49$, mejora con trayectoria días 1–3 hasta $\text{AUC } 0{,}79$) y **Wang 2026** (`n=8.053`, reducción global pequeña: $\text{RR } 0{,}92$, IC95% $0{,}86\text{–}0{,}98$; CID no concluyente: $\text{RR } 0{,}87$; sangrado $\text{RR } 1{,}32$). Descarta SCARLET (negativo) y corrige la composición del SIC (4 órganos SOFA).
-2. **Respuesta correcta: B.** *Justificación:* Chen 2026 (`n=938`) mostró $\text{aHR } 0{,}51$ manteniendo profilaxis en $30\text{k–}50\text{k}$ plaquetas sin sangrado. **SIC-2 (Iba 2026)** precisamente *elimina* SOFA ($\text{AUC } 0{,}850$ vs $0{,}854$). Hay $0$ ECAs humanos positivos anti-NET (Retter 2025).
-3. **Respuesta correcta: B.** *Justificación:* Describe fielmente la fisiopatología de la SPG (CID + fallo hepático isquémico con colapso de proteína C/AT + vasoconstricción/bajo flujo) y previene el error fatal de dejar la PAM en $42\text{ mmHg}$.
-4. **Respuesta correcta: B.** *Justificación:* Día 5–10 de heparina + caída $>50\%$ + nueva trombosis sin consumo típico de CID obliga a descartar **HIT (4Ts)** antes que etiquetar como SIC.
-
-5. **Respuesta correcta: B.** *Justificación:* La reducción global es pequeña ($27{,}8\%$ vs $30{,}1\%$), la antitrombina fue el único fármaco con efecto significativo por separado y el sangrado aumentó. El dato en CID es no concluyente, no negativo. No anticoagular terapéuticamente por un SIC $\ge 4$.
-6. **Respuesta correcta: C.** *Justificación:* Cohorte de 419 sépticos (*World J Emerg Med* 2024, `PMID 38855376`). El SIC tiene sensibilidad 0,71 y especificidad 0,49 para mortalidad (Kiya 2025).
+1. **Respuesta correcta: E.** El SIC **identifica riesgo**, no indica un tratamiento. Sin trombosis corresponde profilaxis. **Evidencia:** para predecir mortalidad, el SIC tuvo sensibilidad de $0{,}71$ y especificidad de $0{,}49$ (`PMID 39821194`). La trombomodulina no redujo la mortalidad en SCARLET ($26{,}8\%$ vs $29{,}4\%$; `PMID 31104069`). **Los errores:** A usa un score como indicación; B quita la profilaxis con plaquetas que todavía la permiten; C contradice el ensayo; D trata un número sin sangrado ni procedimiento. **Reevaluar** si aparece trombosis, isquemia digital o una caída rápida de las plaquetas.
+2. **Respuesta correcta: C.** Sacar el SOFA casi no cambió la predicción de CID (Iba 2026, `PMID 42498136`). Para mortalidad, los dos fueron modestos ($0{,}621$ y $0{,}614$), y eso descarta B. **Los errores:** A exagera una diferencia mínima; D pasa de predecir a tratar; E le pide una función que el estudio no evaluó: plaquetas e INR se alteran también por hepatopatía, sangrado o dilución. **Límite:** es un análisis retrospectivo de una sola base de datos. Falta validarlo en otros hospitales.
+3. **Respuesta correcta: D.** Es una **gangrena periférica simétrica**. La tríada es shock, CID y caída de proteína C y antitrombina. El hígado de shock aparece en al menos el $90\%$ de los casos y precede a la isquemia en 2 a 5 días (Warkentin 2021, `PMID 33627309`). **Los errores:** A culpa solo al vasopresor, y dejar caer la presión empeora la isquemia; B no corresponde con pulsos presentes y distribución simétrica; C y E no explican el hígado ni el fibrinógeno bajo. **Conducta:** tratar el foco, usar la menor dosis de vasopresor que mantenga la perfusión y consultar a hematología. No hay un tratamiento específico con beneficio demostrado.
+4. **Respuesta correcta: E.** Caída mayor del $50\%$, entre los días 5 y 10, con trombosis nueva y sin otra causa evidente: el **4Ts es alto** y hay que actuar antes del resultado por sospecha de trombocitopenia inducida por heparina. **Los errores:** A agrega la droga que causa el problema; B la mantiene; C usa warfarina de entrada, que baja la proteína C y puede provocar gangrena; D es insuficiente por reacción cruzada. **Alternativas:** argatrobán, bivalirudina o fondaparinux, según disponibilidad, hígado y riñón. **No olvidar** los lavados con heparina y los catéteres recubiertos.
+5. **Respuesta correcta: B.** El intervalo en la CID es **amplio**: es compatible con un beneficio importante y también con daño (`PMID 41331689`). Incierto no es igual a ineficaz. **Los errores:** A mira el valor central e ignora el intervalo; C confunde falta de precisión con ausencia de efecto; D decide por todos y olvida que se mezclaron fármacos distintos; E es al revés: que no incluya el 1 hace más creíble el daño. **El contexto:** un metaanálisis anterior encontró menos mortalidad solo en los pacientes con CID ($\text{RR } 0{,}72$; `PMID 26670422`). La pregunta sigue abierta.
+6. **Respuesta correcta: A.** Un mismo número puede ser una mejoría o el comienzo de un problema. **Evidencia:** en una cohorte, la **suma de los scores de los días 1 y 3** identificó mejor la fase previa a la CID que el estado del día 1 (AUC $0{,}79$ vs $0{,}62$; `PMID 38855376`). **Los errores:** B y C descartan la evolución; D convierte una tendencia en diagnóstico y en indicación; E es falso: el dímero D es sensible, pero muy poco específico en la sepsis. **Límite:** es un estudio retrospectivo de un centro, y sumar dos días no es igual a medir el cambio. La idea práctica es repetir el coagulograma.
 
 </details>
 

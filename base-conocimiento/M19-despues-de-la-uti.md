@@ -164,73 +164,73 @@ Sedación liviana, delirium y midazolam están en [M11](#module-M11).
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** ¿Qué describe el término PICS según la conferencia de la SCCM?
-- A) Un síndrome exclusivo de los sobrevivientes de sepsis, definido por biomarcadores.
-- B) La debilidad muscular adquirida en la UTI, sin otros dominios.
-- C) Problemas nuevos o que empeoran en la salud física, cognitiva o mental después de una enfermedad crítica, que persisten tras el alta, y que también pueden afectar a la familia.
-- D) El estrés postraumático de los familiares, únicamente.
-- E) Un diagnóstico que requiere una resonancia de cerebro anormal.
+**Pregunta 1.** Seis semanas después de un shock séptico, una paciente consulta porque **olvida turnos, se cansa al subir una escalera y evita salir**. Su pareja no duerme desde la internación. ¿Cómo se interpreta?
+- A) Es una depresión primaria, sin ninguna relación con la internación reciente.
+- B) Es debilidad adquirida en la UTI, que explica por sí sola todos los síntomas.
+- C) Es una recaída de la sepsis, que obliga a iniciar antibióticos ese mismo día.
+- D) Es una evolución normal, que se resuelve siempre antes de los tres meses.
+- E) Es compatible con síndrome post-UTI, que también puede afectar a la familia.
 
-**Pregunta 2.** Sobre la mortalidad después del alta en la sepsis, señalá lo CORRECTO:
-- A) La sobrevida a 5 años de los que se van de alta es mayor del 90%.
-- B) El riesgo de morir es parejo durante los primeros 5 años.
-- C) Las comorbilidades previas pierden peso predictivo con el tiempo.
-- D) El 42% de los sobrevivientes al alta murió después, con la mortalidad concentrada en las primeras semanas y sobrevida del 57% a 5 años.
-- E) No hay exceso de mortalidad frente a la población general.
+**Pregunta 2.** Un paciente de $70$ años se va de alta después de una sepsis. ¿**En qué período** conviene concentrar los controles, según la mortalidad observada en el seguimiento a cinco años?
+- A) A partir del segundo año, cuando el riesgo supera al del período inicial.
+- B) En las primeras semanas, cuando se concentra la mayor parte del riesgo.
+- C) Todos los meses por igual, porque el riesgo es parejo durante cinco años.
+- D) Solo si tuvo shock, porque sin shock no hay más riesgo después del alta.
+- E) Solo durante la internación, porque después del alta ya no hay más riesgo.
 
-**Pregunta 3.** ¿Cómo se interpreta que Arbous 2024 no encontrara diferencias de mortalidad entre sepsis e infección no séptica, mientras que Prescott 2016 sí las encontró?
-- A) Los comparadores eran distintos: Arbous comparó con infección grave en UTI y la misma gravedad; cuanto más parecido es el comparador, más se achica el efecto propio de la sepsis.
-- B) Uno de los dos estudios tiene un error de cálculo.
-- C) La sepsis dejó de matar después de 2016.
-- D) Prescott solo incluyó pacientes pediátricos.
-- E) Arbous midió la mortalidad a 28 días y no a largo plazo.
+**Pregunta 3.** Un estudio comparó a sobrevivientes de sepsis con pacientes con **infección grave en la UTI y gravedad similar**, y no encontró más mortalidad tardía. Otro los comparó con pacientes internados por una infección sin sepsis, y sí la encontró. ¿Cómo se explica?
+- A) Los grupos de comparación son distintos, y responden preguntas diferentes.
+- B) Uno de los dos estudios tiene un error, porque los resultados se contradicen.
+- C) La sepsis dejó de influir en la mortalidad tardía en los últimos años.
+- D) El primero midió solo la mortalidad a 28 días, y por eso no vio cambios.
+- E) El segundo incluyó solo a pacientes pediátricos, con evolución diferente.
 
-**Pregunta 4.** Sobre el deterioro cognitivo después de la UTI (BRAIN-ICU), ¿qué es CORRECTO?
-- A) Afectó solo a mayores de 75 años.
-- B) Se resolvió por completo a los 3 meses.
-- C) Se explicó por la dosis acumulada de benzodiacepinas en todos los análisis.
-- D) Fue raro: menos del 5% de los pacientes.
-- E) El 40% tuvo a los 3 meses déficits como un TCE moderado, persistentes al año, y más días de delirium se asociaron a peor cognición.
+**Pregunta 4.** Un paciente de $45$ años tuvo $9$ días de **delirio** durante un shock séptico. La familia pregunta si puede quedar con problemas de memoria. ¿Qué respondés, según BRAIN-ICU?
+- A) Que es muy raro: los déficits aparecieron en menos del 5 % de los pacientes.
+- B) Que no por su edad: los déficits aparecieron solo en los mayores de 75 años.
+- C) Que es pasajero: los déficits se resolvieron por completo a los tres meses.
+- D) Que es posible: más días de delirio se asociaron a peor función cognitiva al año.
+- E) Que depende de las benzodiacepinas: fueron la causa en todos los análisis.
 
-**Pregunta 5.** Sobre la movilización temprana en el paciente ventilado, señalá lo CORRECTO:
-- A) TEAM mostró que aumentar la movilización redujo la mortalidad a 180 días.
-- B) Schweickert mostró más independencia funcional al alta (59% vs 35%) frente a poca movilización, pero en TEAM aumentar la movilización sobre un cuidado habitual que ya movilizaba no sumó días fuera del hospital y aumentó los eventos adversos.
-- C) La movilización temprana está contraindicada en el paciente ventilado.
-- D) En TEAM, el grupo control no se paró nunca.
-- E) Schweickert y TEAM midieron el mismo desenlace primario.
+**Pregunta 5.** Paciente ventilado hace $3$ días, despierto y estable, en una unidad que **ya moviliza de rutina**. Se propone duplicar las sesiones diarias, "porque más es mejor". ¿Qué mostró el ensayo TEAM?
+- A) Sumó días fuera del hospital, con los mismos eventos adversos.
+- B) No sumó días fuera del hospital, y aumentó los eventos adversos.
+- C) Redujo la mortalidad a 180 días, pero con más eventos adversos.
+- D) No cambió nada, porque ningún paciente llegó a ponerse de pie.
+- E) Demostró que no conviene movilizar a ningún paciente ventilado.
 
-**Pregunta 6.** Un hospital quiere armar un programa telefónico de seguimiento post-sepsis para "bajar reingresos y muertes". Según **ENCOMPASS**:
-- A) El compuesto de reingreso o muerte a 90 días no cambió (48,2% vs 48,0%): la mortalidad bajó al margen, pero los reingresos subieron, y el compuesto los canceló.
-- B) Redujo los reingresos un 30%.
-- C) Aumentó significativamente la mortalidad.
-- D) Fue positivo en todos los subgrupos.
-- E) Se hizo solo en pacientes pediátricos.
+**Pregunta 6.** Un hospital quiere armar un **programa telefónico de seguimiento** después de la sepsis, y espera menos reingresos y menos muertes. Según ENCOMPASS, ¿qué es lo más realista?
+- A) Que bajen los reingresos: fue el beneficio principal demostrado en el ensayo.
+- B) Que bajen los dos desenlaces: el compuesto se redujo en todos los subgrupos.
+- C) Que suban las muertes: el ensayo se detuvo antes de tiempo por seguridad.
+- D) Que no haya información útil: un resultado neutro impide sacar conclusiones.
+- E) Que el compuesto no cambie: la mortalidad puede bajar y los reingresos subir.
 
-**Pregunta 7.** ¿Qué permite el modelo de 3 variables de **Flick 2026** al alta?
-- A) Predecir el reingreso con alta precisión.
-- B) Diagnosticar el deterioro cognitivo.
-- C) Definir qué antibiótico usar si reingresa.
-- D) Separar subtipos con mortalidad a 3 meses entre 5,1% y 45,5% usando el Charlson, los días de internación y el destino al alta; predice muerte y discapacidad, pero no reingreso.
-- E) Reemplazar la epicrisis.
+**Pregunta 7.** Un modelo usa el índice de Charlson, los días de internación y el destino al alta. Separa grupos con una **mortalidad a 3 meses de entre $5{,}1\%$ y $45{,}5\%$**, pero no predice los reingresos. ¿Para qué sirve?
+- A) Para priorizar el seguimiento y la charla sobre pronóstico, junto con la clínica.
+- B) Para decidir a quién conviene reinternar, porque separa bien el riesgo de los pacientes.
+- C) Para negar la rehabilitación a los de mayor riesgo, porque no se benefician.
+- D) Para diagnosticar el deterioro cognitivo, porque los dos problemas coexisten.
+- E) Para reemplazar la epicrisis, porque resume los datos más importantes del caso.
 
-**Pregunta 8.** Sobre la debilidad adquirida en la UTI, ¿cuál es la afirmación CORRECTA?
-- A) Es rara: menos del 5% de los ventilados más de 7 días.
-- B) Solo es neuropatía, sin compromiso muscular.
-- C) En De Jonghe 2002 afectó al 25,3% de los ventilados 7 días o más; los corticoides fueron un fuerte factor de riesgo (OR 14,9) y prolongó la ventilación.
-- D) No se asocia a la duración de la ventilación.
-- E) A los 5 años, los sobrevivientes de SDRA ya caminan normalmente.
+**Pregunta 8.** Paciente ventilado hace $9$ días por sepsis, **despierto y cooperador**. No puede levantar los brazos contra la gravedad, con debilidad simétrica y cara conservada. ¿Cuál es la conducta más adecuada?
+- A) Repetir la dosis de corticoides, porque mejoran la fuerza en la fase aguda.
+- B) Pedir una biopsia muscular, porque sin ella no se puede iniciar el tratamiento.
+- C) Medir la fuerza con la escala MRC, buscar otras causas y empezar rehabilitación.
+- D) Esperar un mes sin evaluar, porque la debilidad desaparece con la extubación.
+- E) Pedir una traqueostomía inmediata, porque la debilidad impide siempre el destete.
 
 <details>
 <summary>Ver respuestas y justificación (Preguntas 1–8)</summary>
 
-1. **Respuesta correcta: C.** *Justificación:* Needham 2012 (`PMID 21946660`).
-2. **Respuesta correcta: D.** *Justificación:* Engoren 2023 (`PMID 37851899`): 42% murió tras el alta, 76% vivos al año, 57% a 5 años; con el tiempo ganan peso las comorbilidades, no al revés.
-3. **Respuesta correcta: A.** *Justificación:* Arbous 2024 (`PMID 39563453`, HR 1,00 frente a infección en UTI con la misma gravedad) y Prescott 2016 (`PMID 27189000`, +10,4 puntos frente a infección internada).
-4. **Respuesta correcta: E.** *Justificación:* BRAIN-ICU (`PMID 24088092`): 40% y 26% a los 3 meses, 34% y 24% al año, en jóvenes y mayores; delirium asociado, sedantes no de forma consistente.
-5. **Respuesta correcta: B.** *Justificación:* Schweickert 2009 (`PMID 19446324`) y TEAM 2022 (`PMID 36286256`): 143 vs 145 días, eventos adversos 9,2% vs 4,1%, y el 77% se paró en ambos grupos.
-6. **Respuesta correcta: A.** *Justificación:* ENCOMPASS (`PMID 40788609`): mortalidad 17,3% vs 20,5%; reingresos 35,9% vs 33,5%.
-7. **Respuesta correcta: D.** *Justificación:* Flick 2026 (`PMID 41231072`).
-8. **Respuesta correcta: C.** *Justificación:* De Jonghe 2002 (`PMID 12472328`): 18,2 vs 7,6 días de ventilación. Herridge 2011: 76% de lo esperado a los 5 años (`PMID 21470008`).
+1. **Respuesta correcta: E.** Los tres dominios están afectados, y también la pareja. Una sola causa no explica todo el cuadro. **Evidencia:** Needham 2012 (`PMID 21946660`). El síndrome incluye problemas **físicos, cognitivos y mentales** nuevos o que empeoran, y la familia puede tener los suyos. **Los errores:** A y B explican solo una parte; C trata una infección sin datos; D promete una recuperación que muchas veces no llega. **No cerrar rápido:** descartá anemia, hipotiroidismo, falla cardíaca, déficits nutricionales y efectos de fármacos. **Qué ofrecer:** evaluación de los tres dominios, rehabilitación, revisión de la medicación y apoyo a la familia.
+2. **Respuesta correcta: B.** El riesgo es máximo apenas después del alta, y es ahí donde el control rinde más. **Evidencia:** Engoren 2023 (`PMID 37851899`): 42% murió tras el alta, 76% vivos al año, 57% a 5 años; con el tiempo ganan peso las comorbilidades, no al revés. **Los errores:** A y C no corresponden a la curva observada; D y E niegan un riesgo demostrado. **Límite:** es una cohorte de un centro, y parte de esas muertes se debe a las enfermedades previas. **En la práctica:** un control en la primera o segunda semana, con revisión de medicación, función renal, nutrición, signos de una nueva infección y un teléfono para consultar.
+3. **Respuesta correcta: A.** El resultado depende del grupo que se elige para comparar. **Evidencia:** Arbous 2024 (`PMID 39563453`, HR 1,00 frente a infección en UTI con la misma gravedad) y Prescott 2016 (`PMID 27189000`, +10,4 puntos frente a infección internada). Cuanto más parecido es el grupo de comparación, menos diferencia queda para atribuirle a la sepsis en sí. **Los errores:** B busca una contradicción que no existe; C saca una conclusión que el diseño no permite; D y E describen mal los estudios. **Regla para leer papers:** antes de mirar el resultado, preguntá "**¿comparado con quién?**". Para el paciente, el mensaje no cambia: después de una sepsis grave hay riesgo alto, y necesita seguimiento.
+4. **Respuesta correcta: D.** El delirio prolongado se asocia a un deterioro cognitivo que puede durar meses, también en personas jóvenes. **Evidencia:** BRAIN-ICU (`PMID 24088092`): 40% y 26% a los 3 meses, 34% y 24% al año, en jóvenes y mayores; delirium asociado, sedantes no de forma consistente. A los 3 meses, el $40\%$ tenía un rendimiento similar al de un traumatismo craneoencefálico moderado, y parte del problema seguía al año. **Los errores:** A, B y C tranquilizan con datos falsos; E afirma una causa que el estudio no mostró de manera consistente. **Límite:** es una asociación. El delirio puede ser causa o reflejo de un cerebro más enfermo. **Qué hacer:** prevenirlo, explicarlo a la familia y programar una evaluación cognitiva después del alta, antes de volver a manejar o a trabajar.
+5. **Respuesta correcta: B.** Movilizar de rutina es razonable, pero intensificarlo por encima de eso no sumó beneficio. **Evidencia:** Schweickert 2009 (`PMID 19446324`) y TEAM 2022 (`PMID 36286256`): 143 vs 145 días, eventos adversos 9,2% vs 4,1%, y el 77% se paró en ambos grupos. **Los errores:** A y C agregan beneficios que no hubo; D es falso: la mayoría se puso de pie en ambos grupos; E va demasiado lejos: el ensayo comparó **más** contra lo habitual, no movilizar contra no movilizar. **La diferencia con Schweickert:** en ese estudio, el grupo control casi no se movilizaba. **En la práctica:** movilizar temprano, con criterios de seguridad y según la tolerancia, sin perseguir una cantidad.
+6. **Respuesta correcta: E.** Un seguimiento más cercano puede detectar problemas que necesitan una reinternación, y el compuesto no lo distingue. **Evidencia:** ENCOMPASS (`PMID 40788609`): mortalidad 17,3% vs 20,5%; reingresos 35,9% vs 33,5%. El compuesto fue de $48{,}2\%$ vs $48{,}0\%$. **Los errores:** A, B y C no corresponden a los resultados; D desperdicia una enseñanza. **Por qué importa:** si un programa detecta antes un problema, puede **aumentar** los reingresos y al mismo tiempo evitar muertes. Sumar los dos en un compuesto esconde ese efecto. **Límite:** la reducción de la mortalidad fue un resultado secundario, y necesita confirmación.
+7. **Respuesta correcta: A.** Un modelo que predice mortalidad sirve para organizar cuidados, no para decidir por sí solo ni para anticipar otros desenlaces. **Evidencia:** Flick 2026 (`PMID 41231072`). **Los errores:** B le pide justamente lo que no predice; C convierte un riesgo en una exclusión; D y E le dan usos que no se estudiaron. **Regla:** un modelo sirve para **el desenlace con el que fue validado**. **Límite:** el destino al alta depende de los recursos de cada sistema de salud. Antes de usarlo en la Argentina, habría que validarlo con pacientes locales.
+8. **Respuesta correcta: C.** La debilidad simétrica con cara conservada, después de varios días de ventilación, orienta a una debilidad adquirida en la UTI. **Evidencia:** De Jonghe 2002 (`PMID 12472328`): 18,2 vs 7,6 días de ventilación. Herridge 2011: 76% de lo esperado a los 5 años (`PMID 21470008`). Un puntaje MRC menor de $48$ sobre $60$ apoya el diagnóstico. **Los errores:** A usa un factor de riesgo como tratamiento; B no hace falta en la mayoría; D pierde tiempo: la debilidad prolonga la ventilación y puede durar años; E se adelanta. **Buscar otra cosa** si hay asimetría, nivel sensitivo, compromiso de la cara, reflejos exaltados o arreflexia que asciende. Corregí fósforo, potasio y magnesio, y revisá bloqueantes musculares.
 
 </details>
 

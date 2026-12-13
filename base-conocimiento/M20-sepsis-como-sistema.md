@@ -153,73 +153,73 @@ La fragilidad y la ACLF como datos pronósticos están en [M18](#module-M18); el
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Sobre la carga global de la sepsis (GBD 2017), señalá lo CORRECTO:
-- A) Causa menos del 2% de las muertes en el mundo.
-- B) Su incidencia y mortalidad ajustadas por edad aumentaron desde 1990.
-- C) Se estimaron 48,9 millones de casos y 11 millones de muertes, casi el 20% de las muertes del mundo, con la mayor carga en África subsahariana y Asia.
-- D) La carga más alta está en Europa occidental.
-- E) El estudio solo incluyó pacientes de UTI.
+**Pregunta 1.** Te piden un dato para abrir una charla sobre la **carga mundial de la sepsis**. ¿Cuál corresponde a las estimaciones publicadas para 2017?
+- A) Cerca de 5 millones de casos y 1 millón de muertes en todo el mundo.
+- B) Cerca de 49 millones de casos, con la mayor carga en Europa occidental.
+- C) Cerca de 49 millones de casos y 11 millones de muertes en el mundo.
+- D) Cerca de 11 millones de muertes, con tasas en aumento desde el año 1990.
+- E) Cerca de 11 millones de muertes, contando solo pacientes internados en UTI.
 
-**Pregunta 2.** En el estudio argentino de Estenssoro 2019, ¿qué explica mejor la diferencia de mortalidad entre hospitales públicos y privados?
-- A) El tratamiento en la UTI fue peor en los hospitales públicos.
-- B) Los pacientes de los hospitales públicos eran mayores.
-- C) No hubo diferencia de mortalidad.
-- D) Los públicos tenían más pacientes con infecciones virales.
-- E) Llegaban con más horas de síntomas, más shock y más multirresistentes; el tratamiento en la UTI no difirió, y la mortalidad a 28 días fue 42% frente a 24%.
+**Pregunta 2.** En un estudio argentino, la mortalidad a 28 días por sepsis fue de **$42\%$ en hospitales públicos y $24\%$ en privados**. El tratamiento en la UTI fue similar. ¿Qué intervención atacaría mejor esa diferencia?
+- A) Cambiar el protocolo de la UTI pública, porque explicó la diferencia.
+- B) Reservar las camas de UTI para los más jóvenes, que evolucionan mejor.
+- C) Aumentar los fluidos iniciales, porque los públicos reanimaban menos.
+- D) Trasladar a todos los pacientes, porque el hospital fue la causa.
+- E) Mejorar el acceso y la detección temprana antes de llegar a la UTI.
 
-**Pregunta 3.** Sobre el tiempo al antibiótico, ¿cuál es la lectura más correcta de la evidencia reciente?
-- A) Cada hora de demora se asocia a más mortalidad en el shock y con NEWS2 alto, pero la asociación es débil o nula en la sepsis sin shock y depende de cómo se analicen los datos.
-- B) La demora no tiene ninguna asociación con la mortalidad, ni siquiera en el shock.
-- C) Cada hora de demora aumenta la mortalidad un 7,6% en todos los pacientes con sospecha de infección.
-- D) Los fluidos rápidos se asociaron a menor mortalidad, pero no el antibiótico.
-- E) Con NEWS2 menor de 7, cada hora de demora triplica la mortalidad.
+**Pregunta 3.** Paciente con **sospecha de infección, sin shock**, NEWS2 de $3$ y diagnóstico dudoso. Hay que decidir si se indica el antibiótico en los próximos minutos. ¿Qué apoya mejor la evidencia?
+- A) Indicarlo ya: cada hora de demora aumenta 7,6 % la mortalidad en toda infección.
+- B) Completar una evaluación rápida: la urgencia es mayor cuando hay shock.
+- C) Indicarlo ya: la asociación con el tiempo es igual con o sin shock.
+- D) Esperar los cultivos: la demora no influye ni siquiera en el shock.
+- E) Esperar 24 horas: con un NEWS2 bajo no puede haber una sepsis.
 
-**Pregunta 4.** Sobre la implementación obligatoria del SEP-1 en EE. UU., señalá lo CORRECTO:
-- A) Redujo la mortalidad a la mitad.
-- B) Disminuyó el uso de antibióticos de amplio espectro.
-- C) Aumentó la medición de lactato sin cambiar la mortalidad, y en otro estudio se asoció a un 24% más de uso de antibióticos.
-- D) Eliminó la necesidad de hemocultivos.
-- E) No cambió ningún proceso de atención.
+**Pregunta 4.** Una autoridad sanitaria quiere **hacer obligatorio un paquete de medidas para la sepsis**, como el SEP-1 de Estados Unidos. ¿Qué enseña esa experiencia?
+- A) Asegura menos muertes, porque el cumplimiento de las medidas aumentó.
+- B) No cambia los procesos, porque los hospitales no modificaron su conducta.
+- C) Reduce el uso de antibióticos, porque obliga a confirmar el diagnóstico.
+- D) Reemplaza el juicio clínico, porque todos los pacientes son similares.
+- E) Puede cambiar los procesos sin mejorar la mortalidad: hay que medir ambos.
 
-**Pregunta 5.** Sobre **PRISM**, ¿qué es CORRECTO?
-- A) La EGDT redujo la mortalidad a 90 días en los pacientes con lactato alto.
-- B) La EGDT tuvo la misma mortalidad a 90 días que el cuidado habitual (24,9% vs 25,4%), con más días de UTI, más soporte cardiovascular y más costos.
-- C) Se basó en un solo ensayo unicéntrico.
-- D) El cuidado habitual tuvo más mortalidad que la EGDT.
-- E) Mostró beneficio en los hospitales que usaban menos vasopresores.
+**Pregunta 5.** Un hospital quiere reinstalar la **terapia guiada por metas (EGDT)** para todos los pacientes con shock séptico, con catéter de saturación venosa central. ¿Qué mostró el metaanálisis PRISM?
+- A) Menor mortalidad, sobre todo en quienes tenían lactato elevado.
+- B) Mortalidad similar al cuidado habitual, con más uso de recursos.
+- C) Menor mortalidad, sobre todo en hospitales con pocos recursos.
+- D) Mayor mortalidad, por exceso de fluidos en las primeras horas.
+- E) Mortalidad similar, con menos días de terapia intensiva y costos.
 
-**Pregunta 6.** El hospital quiere comprar un algoritmo de alerta de sepsis. ¿Qué enseña la validación externa del Epic Sepsis Model?
-- A) El AUC informado por el fabricante siempre se reproduce en otros hospitales.
-- B) Detectó el 95% de las sepsis antes que el equipo.
-- C) Redujo la mortalidad en un ECA multicéntrico.
-- D) En la validación externa tuvo un AUC de 0,63, no detectó el 67% de las sepsis y aportó poco sobre la práctica habitual: hay que exigir validación externa y medir la carga de alertas.
-- E) No generó alertas falsas.
+**Pregunta 6.** Un hospital quiere comprar un **algoritmo de alerta de sepsis**. El fabricante informa un AUC de $0{,}80$ y lo llama "validado". ¿Qué conviene exigir antes?
+- A) Solo el AUC del fabricante, porque casi siempre se reproduce en los demás hospitales.
+- B) Solo una sensibilidad alta, porque las falsas alarmas no tienen consecuencias.
+- C) Una validación propia que mida casos perdidos, falsas alarmas y utilidad clínica.
+- D) Solo la opinión del equipo de sistemas, porque el problema es la integración.
+- E) Solo que alerte antes que el médico, porque eso asegura una menor mortalidad.
 
-**Pregunta 7.** Sobre la prevención de infecciones en la UTI, ¿cuál es la afirmación CORRECTA?
-- A) Una intervención con lista de verificación para catéteres centrales redujo un 66% las bacteriemias, de forma sostenida a 18 meses, en 103 UTI.
-- B) El baño diario con clorhexidina redujo a la mitad las infecciones intrahospitalarias en CLEAN-IT.
-- C) Las bacteriemias por catéter no se pueden prevenir.
-- D) CLEAN-IT mostró más cultivos multirresistentes con clorhexidina.
-- E) La intervención de Pronovost necesitó tecnología costosa.
+**Pregunta 7.** Una UTI con **muchas bacteriemias por catéter** tiene poco presupuesto. ¿Qué medida tiene mejor respaldo para empezar?
+- A) Un baño diario con clorhexidina, como única medida del programa.
+- B) Un cambio del catéter cada siete días, aunque no haya infección.
+- C) Un antibiótico profiláctico, mientras el catéter esté colocado.
+- D) Una lista de verificación al colocar el catéter, con retiro temprano.
+- E) Un equipo de monitoreo automático, antes de cambiar la práctica.
 
-**Pregunta 8.** Paciente de 84 años con demencia avanzada, en shock séptico de foco respiratorio, con falla renal y hepática. La familia pide "hacer todo". Según la evidencia sobre ensayos de tiempo limitado, ¿qué es lo más adecuado?
-- A) Negar el ingreso a la UTI por la edad.
-- B) Indicar todo el soporte sin reevaluación pactada, porque la familia lo pidió.
-- C) Proponer en una reunión formal un período acotado de tratamiento con metas claras y una reevaluación pactada: mejoró la comunicación y redujo los procedimientos no beneficiosos, sin cambiar la mortalidad.
-- D) Evitar hablar del pronóstico para no angustiar a la familia.
-- E) Esperar a que el paciente mejore para hablar de los objetivos de cuidado.
+**Pregunta 8.** Paciente de $84$ años con **demencia avanzada**, shock séptico y falla renal y hepática. No hay directivas previas. La familia pide "hacer todo". ¿Qué es lo más adecuado?
+- A) Acordar un tratamiento por tiempo limitado, con metas y fecha de revisión.
+- B) Negar el ingreso, porque la edad y la demencia contraindican la terapia.
+- C) Indicar todo sin límite, porque el pedido de la familia es una obligación.
+- D) Evitar hablar del pronóstico, porque aumenta la angustia de la familia.
+- E) Esperar a que mejore, porque en la urgencia no se puede hablar de metas.
 
 <details>
 <summary>Ver respuestas y justificación (Preguntas 1–8)</summary>
 
-1. **Respuesta correcta: C.** *Justificación:* Rudd 2020 (`PMID 31954465`): 19,7% de las muertes del mundo; la incidencia ajustada bajó un 37% y la mortalidad un 52,8% desde 1990.
-2. **Respuesta correcta: E.** *Justificación:* Estenssoro 2019 (`PMID 31288865`): los pacientes de los públicos eran más jóvenes (56 vs 64 años), con 48 vs 24 h de síntomas y shock en el 47% vs 35%.
-3. **Respuesta correcta: A.** *Justificación:* Pak 2023 (`PMID 37531612`) y Rhee 2026 (`PMID 42556377`). El 7,6% por hora de Kumar 2006 es en el shock séptico, no en toda infección (`PMID 16625125`). En Seymour 2017, el bolo de fluidos no se asoció a la mortalidad (`PMID 28528569`).
-4. **Respuesta correcta: C.** *Justificación:* Rhee 2021 (`PMID 34928358`): lactato 55% → 77%, mortalidad 20,3% vs 20,4%. Anderson 2022 (`PMID 34739080`): +24,4% de días de antibiótico.
-5. **Respuesta correcta: B.** *Justificación:* PRISM (`PMID 28320242`): 3.723 pacientes de tres ECA, sin beneficio en ningún subgrupo.
-6. **Respuesta correcta: D.** *Justificación:* Wong 2021 (`PMID 34152373`). TREWS (`PMID 35864252`) y COMPOSER (`PMID 38263386`) son observacionales o cuasiexperimentales.
-7. **Respuesta correcta: A.** *Justificación:* Pronovost 2006 (`PMID 17192537`). CLEAN-IT (`PMID 41732706`): sin reducción global, con menos cultivos multirresistentes.
-8. **Respuesta correcta: C.** *Justificación:* Chang 2021 (`PMID 33843946`): reuniones con la familia 60% → 96%, estadía en UTI 8,7 → 7,4 días, mortalidad 58% en ambos períodos. La SSC pide hablar de objetivos de cuidado temprano.
+1. **Respuesta correcta: C.** Son las estimaciones del estudio de carga global publicadas para 2017. **Evidencia:** Rudd 2020 (`PMID 31954465`): 19,7% de las muertes del mundo; la incidencia ajustada bajó un 37% y la mortalidad un 52,8% desde 1990. **Los errores:** A subestima el problema; B equivoca la región: la mayor carga está en África subsahariana y Asia; D invierte la tendencia de las tasas ajustadas por edad; E es falso: se estimó a partir de causas de muerte de la población. **Límite:** son **estimaciones por modelos**, con datos incompletos en los países con mayor carga. Conviene citarlas con el año y con su intervalo.
+2. **Respuesta correcta: E.** Si el tratamiento en la UTI fue parecido, la diferencia hay que buscarla sobre todo antes de la internación. **Evidencia:** Estenssoro 2019 (`PMID 31288865`): los pacientes de los públicos eran más jóvenes (56 vs 64 años), con 48 vs 24 h de síntomas y shock en el 47% vs 35%. **Los errores:** A y C apuntan a un tratamiento que no difirió; B es injusto y además no corresponde: los pacientes de los públicos **ya eran más jóvenes**; D confunde asociación con causa. **Lo que orienta:** llegaban con el doble de horas de síntomas, más shock y más gérmenes resistentes. **Límite:** es un estudio observacional, y quedan diferencias sociales y de acceso que no se pueden ajustar por completo.
+3. **Respuesta correcta: B.** Cuando no hay shock y el diagnóstico es dudoso, hay un margen corto para evaluar antes de indicar. **Evidencia:** Pak 2023 (`PMID 37531612`) y Rhee 2026 (`PMID 42556377`). El 7,6% por hora de Kumar 2006 es en el shock séptico, no en toda infección (`PMID 16625125`). En Seymour 2017, el bolo de fluidos no se asoció a la mortalidad (`PMID 28528569`). **Los errores:** A traslada a todos un dato de pacientes con **shock séptico**; C iguala dos situaciones distintas; D y E son peligrosas: niegan el riesgo en el shock y confían en un solo puntaje. **En la práctica:** con shock o alta probabilidad, antibiótico inmediato, idealmente dentro de la primera hora. Sin shock y con duda, estudio rápido y decisión dentro de las 3 horas (`PMID 34599691`). **Siempre** con reevaluación fijada.
+4. **Respuesta correcta: E.** Cumplir una medida no es lo mismo que mejorar la evolución de los pacientes. **Evidencia:** Rhee 2021 (`PMID 34928358`): lactato 55% → 77%, mortalidad 20,3% vs 20,4%. Anderson 2022 (`PMID 34739080`): +24,4% de días de antibiótico. La medición de lactato subió de $55\%$ a $77\%$, y la mortalidad quedó igual ($20{,}3\%$ vs $20{,}4\%$). **Los errores:** A confunde cumplir con mejorar; B contradice los datos; C es al revés: en otro estudio aumentó el uso; D ignora la variedad de la sepsis. **Límite:** son estudios observacionales, con tendencias previas difíciles de separar. **Para un hospital:** medí también diagnósticos equivocados, antibióticos innecesarios y resultados de los pacientes.
+5. **Respuesta correcta: B.** El protocolo con catéter no superó al cuidado habitual y exigió más recursos. **Evidencia:** PRISM (`PMID 28320242`): 3.723 pacientes de tres ECA, sin beneficio en ningún subgrupo. La mortalidad a 90 días fue de $24{,}9\%$ vs $25{,}4\%$. **Los errores:** A y C buscan subgrupos que no mostraron beneficio; D le atribuye un daño que no se demostró; E invierte el uso de recursos. **Cómo leerlo:** no significa que reanimar temprano no sirva. El cuidado habitual **ya había mejorado**, con detección, antibióticos y fluidos tempranos. **Límite:** los tres ensayos se hicieron en países con muchos recursos.
+6. **Respuesta correcta: C.** El rendimiento de un algoritmo cambia de un hospital a otro, y hay que medirlo donde se va a usar. **Evidencia:** Wong 2021 (`PMID 34152373`). TREWS (`PMID 35864252`) y COMPOSER (`PMID 38263386`) son observacionales o cuasiexperimentales. En la validación externa del modelo de Epic, el AUC fue de $0{,}63$ y **no detectó el $67\%$ de las sepsis**. **Los errores:** A es lo que ese estudio desmintió; B olvida la fatiga de alarmas; D y E miran una parte: alertar antes no asegura que alguien actúe ni que sirva. **Qué pedir:** resultados por sala, umbral fijado de antemano, alertas por cada caso real y un responsable de la respuesta. El rendimiento se revisa periódicamente, porque cambia con el tiempo.
+7. **Respuesta correcta: D.** Es una intervención barata y simple, y redujo las bacteriemias en muchas UTI. **Evidencia:** Pronovost 2006 (`PMID 17192537`). CLEAN-IT (`PMID 41732706`): sin reducción global, con menos cultivos multirresistentes. **Los errores:** A no redujo las infecciones en forma global en CLEAN-IT; B suma riesgos sin prevenir; C selecciona resistencia; E gasta donde no hace falta. **Qué incluía:** higiene de manos, barreras máximas, clorhexidina en la piel, evitar la vía femoral si es posible y **retirar el catéter innecesario**. **Límite:** fue un estudio antes-después, y parte de la mejora puede deberse a otros cambios. El permiso para que enfermería detenga el procedimiento es parte de la intervención.
+8. **Respuesta correcta: A.** Cuando hay incertidumbre, un plazo acordado evita tanto negar el tratamiento como prolongarlo sin sentido. **Evidencia:** Chang 2021 (`PMID 33843946`): reuniones con la familia 60% → 96%, estadía en UTI 8,7 → 7,4 días, mortalidad 58% en ambos períodos. La SSC pide hablar de objetivos de cuidado temprano. **Los errores:** B decide solo por edad y diagnóstico; C olvida que la pregunta es qué querría **el paciente**, y que no hay obligación de indicar lo que no lo beneficia; D y E dejan sola a la familia. **Cómo decirlo:** "Contame cómo era y qué le importaba. Les propongo tratarlo estos tres días y volver a reunirnos el jueves para ver si mejora". **Límite:** fue un estudio antes-después, sin cambios en la mortalidad. El control de los síntomas empieza desde el primer momento.
 
 </details>
 

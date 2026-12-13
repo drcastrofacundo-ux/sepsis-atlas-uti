@@ -189,73 +189,73 @@ Hoy, ni el CMV ni el HSV detectados en el ventilado sin inmunosupresión justifi
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Bacteriemia por *E. coli* productora de BLEE, sensible a piperacilina-tazobactam y a meropenem, en un paciente que ya está estable. ¿Cuál es el tratamiento definitivo con mejor evidencia?
-- A) Piperacilina-tazobactam, porque el antibiograma la informa sensible.
-- B) Ceftriaxona en dosis alta por infusión prolongada.
-- C) Colistina, para guardar los carbapenémicos.
-- D) Meropenem: en MERINO, la piperacilina-tazobactam tuvo 12,3% de mortalidad frente a 3,7%.
-- E) Ceftazidima-avibactam como primera opción.
+**Pregunta 1.** Bacteriemia por *E. coli* **productora de BLEE**, informada como sensible a piperacilina-tazobactam y a meropenem. El paciente está estable en la UTI. ¿Qué tratamiento definitivo conviene?
+- A) Meropenem, aunque el informe diga sensible a piperacilina-tazobactam.
+- B) Piperacilina-tazobactam, porque es activa y evita un carbapenémico.
+- C) Cefepime en infusión prolongada, porque resiste la acción de la BLEE.
+- D) Ceftazidima-avibactam, porque es la primera elección frente a BLEE.
+- E) Colistina, porque permite reservar los carbapenémicos para otro caso.
 
 **Pregunta 2.** *K. pneumoniae* resistente a carbapenémicos en una UTI argentina, con test de carbapenemasas positivo para **NDM**. ¿Qué opción es activa contra este mecanismo?
-- A) Aztreonam-avibactam, o ceftazidima-avibactam combinada con aztreonam.
-- B) Ceftazidima-avibactam sola, porque el avibactam inhibe todas las carbapenemasas.
-- C) Meropenem-vaborbactam, que fue diseñado para las metalo-betalactamasas.
-- D) Imipenem-relebactam, activo frente a las clases A, B, C y D.
-- E) Meropenem en infusión prolongada a dosis máxima, sin otro agregado.
+- A) Ceftazidima-avibactam sola, en infusión extendida.
+- B) Meropenem-vaborbactam, en infusión extendida.
+- C) Ceftazidima-avibactam combinada con aztreonam.
+- D) Imipenem-relebactam, con ajuste a la función renal.
+- E) Meropenem en dosis máxima, en infusión extendida.
 
-**Pregunta 3.** Sobre la epidemiología de las carbapenemasas en la Argentina después de la pandemia (RECAPT-AR), señalá lo CORRECTO:
-- A) La KPC representa más del 90% de las carbapenemasas.
-- B) Las combinaciones de enzimas no se detectaron en el país.
-- C) La colistina conserva sensibilidad mayor del 95% en todas las clases.
-- D) *Escherichia coli* es la especie más frecuente.
-- E) Las MBL (42,0%) y la KPC (39,8%) circulan en proporciones similares, y el aztreonam-avibactam fue activo frente a todas las clases (96–98%).
+**Pregunta 3.** Paciente con shock séptico y *K. pneumoniae* resistente a carbapenémicos. Todavía **no se conoce el tipo de carbapenemasa**. ¿Qué dato de RECAPT-AR pesa más al elegir el tratamiento en la Argentina?
+- A) Que la KPC causa más del 90 % de los casos y alcanza con cubrir esa enzima.
+- B) Que la colistina conserva más del 95 % de sensibilidad en todas las regiones.
+- C) Que no se detectaron bacterias con más de una carbapenemasa en el relevamiento.
+- D) Que las metalobetalactamasas son casi tan frecuentes como la KPC en el país.
+- E) Que *Escherichia coli* es la especie más frecuente y tiene menos resistencia.
 
-**Pregunta 4.** Neumonía asociada a la ventilación por *A. baumannii* resistente a carbapenémicos. ¿Qué afirmación es CORRECTA?
-- A) Colistina con meropenem redujo la mortalidad frente a colistina sola en AIDA y en OVERCOME.
-- B) El cefiderocol mostró menos muertes que la mejor terapia disponible en CREDIBLE-CR.
-- C) En ATTACK, sulbactam-durlobactam fue no inferior a colistina en mortalidad (19% vs 32%), con mucha menos nefrotoxicidad (13% vs 38%).
-- D) La rifampicina adyuvante es el tratamiento de elección.
-- E) La amikacina sola alcanza siempre, porque la sensibilidad local es alta.
+**Pregunta 4.** Neumonía asociada al ventilador por *A. baumannii* **resistente a carbapenémicos**. Están disponibles todas las opciones siguientes y el aislamiento es sensible a ellas. ¿Cuál tiene mejor respaldo?
+- A) Colistina junto con meropenem, en dosis altas.
+- B) Cefiderocol solo, en infusión extendida.
+- C) Sulbactam-durlobactam, junto con imipenem.
+- D) Colistina junto con rifampicina endovenosa.
+- E) Amikacina sola, con control de los niveles.
 
-**Pregunta 5.** Bacteriemia por SAMR tratada con vancomicina. El residente propone sumar cefazolina "para potenciar". Según **CAMERA2**:
-- A) La combinación bajó la mortalidad a 90 días a la mitad.
-- B) No mejoró el compuesto primario, bajó la bacteriemia persistente al día 5, pero la lesión renal aguda fue de 23% frente a 6%.
-- C) Fue igual de segura para el riñón que la vancomicina sola.
-- D) Sumar rifampicina en lugar de cefazolina tuvo beneficio en ARREST.
-- E) Se completó el reclutamiento planeado sin problemas de seguridad.
+**Pregunta 5.** Bacteriemia por SAMR en el día $2$ de vancomicina, con buena evolución. El residente propone **sumar cefazolina** "para potenciarla". ¿Qué respondés, según la evidencia de CAMERA2?
+- A) Sí: limpió antes la sangre y por eso redujo a la mitad la mortalidad a los 90 días.
+- B) Sí: no mejoró la mortalidad, pero fue igual de segura para el riñón que una sola droga.
+- C) No: no tuvo ningún efecto, ni siquiera en la duración de la bacteriemia en esos casos.
+- D) No: conviene sumar rifampicina, que en el ensayo ARREST redujo la mortalidad a 90 días.
+- E) No de rutina: limpió antes la sangre, pero causó más lesión renal y no mejoró el resto.
 
-**Pregunta 6.** Paciente con sepsis adquirida en la UTI, sin neutropenia, con *Candida* en orina, aspirado traqueal y recto, y falla multiorgánica. Hemocultivos negativos. Según **EMPIRICUS**:
-- A) La micafungina empírica no aumentó la sobrevida libre de infección fúngica a 28 días, aunque redujo las infecciones fúngicas nuevas.
-- B) La micafungina empírica redujo la mortalidad a 28 días un 30%.
-- C) Con beta-D-glucano mayor de 80 pg/mL, el beneficio fue significativo.
-- D) Los pacientes con SOFA mayor de 8 tuvieron un beneficio significativo.
-- E) La colonización múltiple obliga a dar fluconazol profiláctico.
+**Pregunta 6.** Paciente con sepsis adquirida en la UTI y falla multiorgánica, **sin neutropenia ni shock refractario**. Tiene *Candida* en orina, aspirado traqueal y recto, con hemocultivos negativos. Se propone micafungina empírica. ¿Qué mostró EMPIRICUS?
+- A) Menos infecciones fúngicas nuevas, con un 30 % menos de mortalidad a 28 días.
+- B) Menos infecciones fúngicas nuevas, sin mejorar la supervivencia a los 28 días.
+- C) Mejor supervivencia solo en los pacientes con beta-D-glucano mayor de 80 pg/mL.
+- D) Mejor supervivencia solo en los pacientes con un SOFA de ingreso mayor de 8 puntos.
+- E) Más infecciones fúngicas nuevas, por selección de especies resistentes en la UTI.
 
-**Pregunta 7.** Mujer de 50 años, sin inmunosupresión, internada en la UTI por gripe A grave. Al día 4 empeora la oxigenación con nuevos infiltrados. ¿Qué conviene tener en cuenta?
-- A) La aspergilosis invasiva solo afecta a pacientes neutropénicos, así que se descarta.
-- B) Hay que sumar baloxavir al oseltamivir porque FLAGSTONE mostró beneficio.
-- C) El oseltamivir ya no sirve pasadas las 48 h y hay que suspenderlo.
-- D) La gripe grave se asocia de forma independiente a aspergilosis invasiva (19% en UTI, 14% sin inmunosupresión), con mortalidad a 90 días del 51%: hay que buscarla.
-- E) Es una neumonía viral pura y no requiere estudios adicionales.
+**Pregunta 7.** Mujer de $50$ años, sin inmunosupresión, en la UTI por **gripe A grave**. En el día $4$ empeora la oxigenación, con nuevos infiltrados y secreciones con sangre. ¿Qué conviene hacer?
+- A) Buscar solo bacterias: la aspergilosis invasiva no ocurre sin neutropenia previa.
+- B) Suspender el oseltamivir: después de las 48 horas ya no tiene ninguna utilidad.
+- C) Sumar baloxavir: la combinación acortó la enfermedad en pacientes internados.
+- D) Buscar sobreinfección bacteriana y aspergilosis, con fibrobroncoscopia si es posible.
+- E) Iniciar corticoides en dosis altas: mejoran la supervivencia en la gripe grave.
 
-**Pregunta 8.** Paciente ventilado hace 6 días, sin inmunosupresión, con PCR de CMV positiva en sangre a carga baja. ¿Qué dice la evidencia?
-- A) El ganciclovir anticipado redujo la mortalidad a 60 días a la mitad.
-- B) La profilaxis con ganciclovir bajó la IL-6 y la mortalidad.
-- C) Ni la profilaxis ni el ganciclovir anticipado mejoraron los desenlaces; la reactivación no justifica tratar de rutina.
-- D) El aciclovir es la droga de elección para el CMV del ventilado.
-- E) Hay que iniciar foscarnet de inmediato.
+**Pregunta 8.** Paciente sin inmunosupresión, ventilado hace $6$ días por sepsis. Una PCR en sangre detecta **citomegalovirus a carga baja**. No tiene signos de enfermedad en ningún órgano. ¿Qué corresponde?
+- A) Iniciar ganciclovir: el tratamiento anticipado redujo a la mitad la mortalidad.
+- B) No tratar de rutina y buscar enfermedad de órgano si la evolución lo sugiere.
+- C) Iniciar ganciclovir: la profilaxis redujo la interleucina 6 y también las muertes.
+- D) Iniciar aciclovir: es la droga de elección para el citomegalovirus en la UTI.
+- E) Iniciar foscarnet: evita la toxicidad medular del ganciclovir en estos casos.
 
 <details>
 <summary>Ver respuestas y justificación (Preguntas 1–8)</summary>
 
-1. **Respuesta correcta: D.** *Justificación:* MERINO (`PMID 30208454`): 12,3% vs 3,7%, sin no inferioridad. La ceftazidima-avibactam se reserva para carbapenemasas.
-2. **Respuesta correcta: A.** *Justificación:* el avibactam no inhibe las MBL; el aztreonam resiste la hidrólisis por MBL pero necesita al avibactam para las BLEE o AmpC acompañantes (Falcone 2021, `PMID 32427286`; RECAPT-AR, `PMID 39766529`). El vaborbactam y el relebactam tampoco inhiben las MBL.
-3. **Respuesta correcta: E.** *Justificación:* RECAPT-AR (`PMID 39766529`): MBL 42,0%, KPC 39,8%, combinaciones 8,3% (NDM + KPC 3,4%), *K. pneumoniae* 76% y colistina entre 27% y 78%.
-4. **Respuesta correcta: C.** *Justificación:* ATTACK (`PMID 37182534`). AIDA (`PMID 29456043`) y OVERCOME (`PMID 37538951`) no mostraron beneficio de la combinación, y en CREDIBLE-CR hubo más muertes con cefiderocol (`PMID 33058795`).
-5. **Respuesta correcta: B.** *Justificación:* CAMERA2 (`PMID 32044943`): 35% vs 39% en el compuesto, bacteriemia persistente 11% vs 20% y lesión renal aguda 23% vs 6%. Se cortó por seguridad. ARREST fue negativo (`PMID 29249276`).
-6. **Respuesta correcta: A.** *Justificación:* EMPIRICUS (`PMID 27706483`): HR 1,35 (0,87–2,08) global, 1,41 con beta-D-glucano mayor de 80 y 1,69 con SOFA mayor de 8, todos sin significación; infecciones nuevas 3% vs 12%.
-7. **Respuesta correcta: D.** *Justificación:* Schauwvlieghe 2018 (`PMID 30076119`). FLAGSTONE fue negativo (`PMID 35085510`). En el internado grave, el inhibidor de la neuraminidasa se indica aunque hayan pasado 48 h; el beneficio es mayor cuanto antes (`PMID 24815805`).
-8. **Respuesta correcta: C.** *Justificación:* Limaye 2017 (`PMID 28829877`) y Papazian 2021 (`PMID 33570708`). El aciclovir se probó para el HSV, no para el CMV (`PMID 31841577`).
+1. **Respuesta correcta: A.** La sensibilidad del laboratorio no garantiza el resultado clínico: frente a BLEE en sangre, el meropenem fue superior en la práctica. **Evidencia:** MERINO (`PMID 30208454`): 12,3% vs 3,7%, sin no inferioridad. La ceftazidima-avibactam se reserva para carbapenemasas. La cifra corresponde a piperacilina-tazobactam frente a meropenem, en mortalidad a 30 días. **Los errores:** B es la opción que no logró mostrar no inferioridad; C puede fallar aunque parezca activo; D gasta una droga de reserva; E es más tóxica y menos eficaz. **Límite:** MERINO incluyó sobre todo bacteriemias de origen urinario. Cuando el paciente mejora y hay sensibilidad, puede pasarse a una quinolona o a cotrimoxazol por vía oral.
+2. **Respuesta correcta: C.** Cada droga cubre lo que le falta a la otra, y por eso la combinación funciona frente a una NDM. **Evidencia:** El avibactam no inhibe las MBL; el aztreonam resiste la hidrólisis por MBL pero necesita al avibactam para las BLEE o AmpC acompañantes (Falcone 2021, `PMID 32427286`; RECAPT-AR, `PMID 39766529`). El vaborbactam y el relebactam tampoco inhiben las MBL. El aztreonam-avibactam en una sola presentación actúa igual, si está disponible. **Los errores:** A falla porque la NDM destruye la ceftazidima y el avibactam no la frena; B y D sirven para KPC, no para NDM; E no supera la hidrólisis. **En la práctica:** el tipo de carbapenemasa define el tratamiento, y por eso conviene pedirlo siempre. La combinación necesita infusiones coordinadas, y el laboratorio tiene que probar la sinergia con un método validado.
+3. **Respuesta correcta: D.** En el país no alcanza con pensar en KPC: las metalobetalactamasas son igual de frecuentes y cambian la droga a elegir. **Evidencia:** RECAPT-AR (`PMID 39766529`): MBL 42,0%, KPC 39,8%, combinaciones 8,3% (NDM + KPC 3,4%), *K. pneumoniae* 76% y colistina entre 27% y 78%. Ceftazidima-avibactam sola dejaría sin cubrir a una parte importante de los casos. El aztreonam-avibactam fue activo en el $96\text{–}98\%$. **Los errores:** A, B, C y E contradicen el relevamiento. **En la práctica:** pedí un test rápido de carbapenemasas y mirá la epidemiología de **tu** UTI, que puede ser distinta del promedio nacional. Sumá colonización previa y antibióticos recibidos.
+4. **Respuesta correcta: C.** Es la opción con un ensayo aleatorizado a favor frente a este germen, y con menos daño renal. **Evidencia:** ATTACK (`PMID 37182534`). AIDA (`PMID 29456043`) y OVERCOME (`PMID 37538951`) no mostraron beneficio de la combinación, y en CREDIBLE-CR hubo más muertes con cefiderocol (`PMID 33058795`). En ATTACK, la mortalidad a 28 días fue de $19\%$ con sulbactam-durlobactam y de $32\%$ con colistina, con menos nefrotoxicidad ($13\%$ vs $38\%$). Los dos grupos recibieron imipenem de base. **Los errores:** A y D suman drogas sin beneficio demostrado; B tiene una señal de alarma en este germen; E llega mal al pulmón. **En la Argentina:** si no hay sulbactam-durlobactam, se discute con infectología un esquema con ampicilina-sulbactam en dosis altas. Antes de tratar, hay que diferenciar infección de colonización.
+5. **Respuesta correcta: E.** Limpiar antes la sangre no alcanzó para mejorar la evolución, y el costo fue más lesión renal. **Evidencia:** CAMERA2 (`PMID 32044943`): 35% vs 39% en el compuesto, bacteriemia persistente 11% vs 20% y lesión renal aguda 23% vs 6%. Se cortó por seguridad. ARREST fue negativo (`PMID 29249276`). **Los errores:** A y B invierten los resultados; C desconoce el efecto microbiológico; D contradice ARREST. **Límite:** el ensayo usó flucloxacilina, cloxacilina o cefazolina, y el resultado es del conjunto: no permite asegurar que el riesgo renal sea igual con las tres. **Lo que sí cambia la evolución:** buscar y drenar focos, retirar catéteres, repetir hemocultivos, hacer un ecocardiograma y ajustar la vancomicina por AUC.
+6. **Respuesta correcta: B.** El antifúngico empírico previno infecciones, pero eso no se tradujo en más supervivencia. **Evidencia:** EMPIRICUS (`PMID 27706483`): HR 1,35 (0,87–2,08) global, 1,41 con beta-D-glucano mayor de 80 y 1,69 con SOFA mayor de 8, todos sin significación; infecciones nuevas 3% vs 12%. El desenlace fue la supervivencia **sin infección fúngica** a 28 días. **Los errores:** A agrega un beneficio que no existió; C y D convierten en positivos dos subgrupos no significativos; E invierte el resultado. **En la práctica:** la colonización múltiple aumenta el riesgo, pero no confirma infección. Con shock sin explicación y factores de riesgo fuertes, como perforación digestiva alta, se puede iniciar y **revisar a los pocos días**.
+7. **Respuesta correcta: D.** La gripe grave favorece la aspergilosis aunque no haya inmunosupresión, y el empeoramiento después de unos días obliga a buscarla. **Evidencia:** Schauwvlieghe 2018 (`PMID 30076119`). FLAGSTONE fue negativo (`PMID 35085510`). En el internado grave, el inhibidor de la neuraminidasa se indica aunque hayan pasado 48 h; el beneficio es mayor cuanto antes (`PMID 24815805`). En esa cohorte, la aspergilosis apareció en el $19\%$ de los pacientes con gripe en la UTI y en el $14\%$ de los que no tenían inmunosupresión, con una mortalidad a 90 días del $51\%$. **Los errores:** A repite una idea superada; B retira un tratamiento que sigue indicado; C contradice FLAGSTONE; E no tiene beneficio demostrado, y los corticoides aumentan el riesgo de aspergilosis. **Qué pedir:** cultivos, lavado con galactomanano y TC. Con sospecha alta, el tratamiento no espera a la confirmación.
+8. **Respuesta correcta: B.** La reactivación en sangre sin enfermedad de órgano es frecuente en el paciente crítico, y tratarla no mejoró los resultados. **Evidencia:** Limaye 2017 (`PMID 28829877`) y Papazian 2021 (`PMID 33570708`). El aciclovir se probó para el HSV, no para el CMV (`PMID 31841577`). **Los errores:** A y C contradicen los ensayos; D confunde virus: el aciclovir tiene muy poca actividad contra el citomegalovirus; E agrega toxicidad renal sin indicación. **Cuándo cambia:** trasplante, inmunosupresión profunda, o colitis, retinitis o neumonitis documentadas. **La idea:** en el paciente crítico, la reactivación suele ser un marcador de gravedad, y tratarla no mejoró la evolución.
 
 </details>
 

@@ -1328,7 +1328,9 @@ assert.ok(!/28,6% en hipertensos/.test(JSON.stringify([optp.alerts, optpHta.aler
 {
   const { readFileSync: leer } = await import('node:fs');
   const datos = JSON.parse(leer(new URL('../src/data/generated/modules.json', import.meta.url), 'utf8'));
-  const REVISADOS = { M12: 10, M01: 6 };
+  const REVISADOS = {
+    M01: 6, M02: 6, M03: 4, M04: 6, M05: 7, M06: 4, M07: 6, M08: 6, M09: 7, M10: 6, M11: 6, M12: 10, M14: 8, M15: 8, M16: 8, M17: 8, M18: 8, M19: 8, M20: 8,
+  };
   for (const [id, total] of Object.entries(REVISADOS)) {
     const preguntas = datos.find((m) => m.id === id).mcqs;
     assert.equal(preguntas.length, total, `${id} debe tener ${total} preguntas`);

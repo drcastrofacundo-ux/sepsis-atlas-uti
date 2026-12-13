@@ -199,73 +199,73 @@ Regla práctica, según la ADA: dar la basal subcutánea **2 h antes** de cortar
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Paciente en shock séptico con noradrenalina, con glucemias capilares de 210 y 230 mg/dL en 6 h. ¿Cuál es la conducta más adecuada?
-- A) Esperar a que supere 250 mg/dL para empezar insulina.
-- B) Iniciar insulina IV por protocolo con meta de 140–180 mg/dL y medir en sangre arterial.
-- C) Buscar una meta de 80–110 mg/dL con insulina IV.
-- D) Indicar insulina subcutánea en escala móvil cada 6 h.
-- E) Suspender la noradrenalina, que es la causa de la hiperglucemia.
+**Pregunta 1.** Paciente en **shock séptico con noradrenalina** y edema. Dos glucemias capilares, separadas por una hora, dan $210$ y $230\text{ mg/dL}$. ¿Cuál es la conducta más adecuada?
+- A) Esperar a superar 250 mg/dL, porque en el shock la insulina aumenta la mortalidad.
+- B) Iniciar insulina endovenosa, con una meta de 80–110 mg/dL durante la fase de shock.
+- C) Iniciar insulina subcutánea según escala, con controles capilares cada seis horas.
+- D) Confirmar en sangre arterial e iniciar insulina endovenosa, con meta de 140–180 mg/dL.
+- E) Suspender la noradrenalina, porque es la causa más probable de la hiperglucemia.
 
-**Pregunta 2.** Sobre la evidencia del control glucémico en el crítico, señalá lo CORRECTO:
-- A) NICE-SUGAR mostró menor mortalidad con la meta de 81–108 mg/dL.
-- B) TGC-fast confirmó el beneficio del control estricto sin nutrición parenteral.
-- C) LUCID mostró menor mortalidad con la meta liberal en diabéticos tipo 2.
-- D) Las guías actuales recomiendan una meta de 110–140 mg/dL para todos.
-- E) La meta liberal de LUCID bajó la hipoglucemia (5% vs 18%) sin mejorar la mortalidad.
+**Pregunta 2.** Paciente con sepsis y **diabetes tipo 2 mal controlada** ($\text{HbA1c}$ de $10\%$). Se discute tolerar glucemias de hasta $250\text{ mg/dL}$. ¿Qué mostró LUCID con esa estrategia?
+- A) Menos hipoglucemias, con menor mortalidad a los 90 días.
+- B) Más hipoglucemias, porque los controles fueron menos frecuentes.
+- C) Menos hipoglucemias, sin mejorar la mortalidad a los 90 días.
+- D) Igual cantidad de hipoglucemias, con menor mortalidad a 90 días.
+- E) Más infecciones y más muertes, que obligaron a detener el ensayo.
 
-**Pregunta 3.** Ventilado en shock séptico con noradrenalina en dosis alta, al segundo día. ¿Qué estrategia nutricional tiene mejor respaldo?
-- A) Aporte inicial bajo (alrededor de 6 kcal/kg/día y poca proteína) y progresar al estabilizarse, como en NUTRIREA-3.
-- B) Nutrición enteral plena de 25 kcal/kg/día desde el primer día.
-- C) Agregar nutrición parenteral el día 2 para completar las calorías.
-- D) Proteína de 2,2 g/kg/día desde el ingreso para frenar el catabolismo.
-- E) Ayuno completo hasta suspender la noradrenalina.
+**Pregunta 3.** Paciente ventilado, en el día $2$ de un shock séptico. La noradrenalina está **estable en $0{,}25\ \mu\text{g/kg/min}$**, el lactato baja y el abdomen es normal. ¿Qué estrategia nutricional conviene?
+- A) Aporte completo por vía enteral desde hoy, para evitar la pérdida de músculo.
+- B) Aporte inicial bajo de calorías y proteínas, y aumento gradual al estabilizarse.
+- C) Aporte completo con nutrición parenteral, hasta que se suspenda la noradrenalina.
+- D) Aporte bajo de calorías, con proteínas en dosis altas para frenar el catabolismo.
+- E) Ayuno hasta suspender la noradrenalina, porque todo aporte enteral está contraindicado.
 
-**Pregunta 4.** Paciente con shock séptico, sin cardiopatía isquémica ni sangrado, con hemoglobina de 7,8 g/dL. Según **TRISS**:
-- A) Transfundir hasta superar 10 g/dL.
-- B) Transfundir hasta superar 9 g/dL, porque bajó la mortalidad.
-- C) Indicar eritropoyetina en lugar de transfundir.
-- D) No transfundir: el umbral bajo tuvo la misma mortalidad a 90 días (43,0% vs 45,0%) con muchas menos unidades.
-- E) Transfundir 2 unidades para mejorar el aporte de oxígeno.
+**Pregunta 4.** Paciente con shock séptico, **sin cardiopatía isquémica ni sangrado**, con hemoglobina de $7{,}8\text{ g/dL}$ y perfusión en mejoría. ¿Qué corresponde?
+- A) Transfundir hasta 9 g/dL, porque ese umbral redujo la mortalidad a 90 días.
+- B) Transfundir hasta 10 g/dL, porque el shock aumenta el consumo de oxígeno.
+- C) Transfundir dos unidades, porque con una sola no mejora el transporte.
+- D) No transfundir por ahora, y volver a evaluar si baja de 7 g/dL o sangra.
+- E) Indicar eritropoyetina, porque reduce la mortalidad y evita transfundir.
 
-**Pregunta 5.** Paciente con 25.000 plaquetas que necesita una vía central guiada por eco. Según **PACER**:
-- A) No transfundir fue no inferior y ahorró costos.
-- B) La transfusión de plaquetas aumentó las complicaciones trombóticas.
-- C) No transfundir dio más sangrado por el catéter (11,9% vs 4,8%) y no cumplió la no inferioridad.
-- D) La eco elimina el riesgo de sangrado sin importar las plaquetas.
-- E) Hay que esperar a superar 100.000 plaquetas para colocar el catéter.
+**Pregunta 5.** Paciente con sepsis y **$25.000$ plaquetas/µL**, sin sangrado. Necesita una vía central guiada por ecografía, sin urgencia extrema. ¿Qué conducta tiene mejor respaldo?
+- A) Transfundir plaquetas antes: sin transfusión hubo más sangrado por el catéter.
+- B) No transfundir: la omisión resultó no inferior y además redujo los costos.
+- C) No transfundir: la ecografía elimina el riesgo de sangrado del procedimiento.
+- D) Transfundir hasta 100.000, porque por debajo el procedimiento es inseguro.
+- E) No colocar la vía: con menos de 50.000 plaquetas está siempre contraindicada.
 
-**Pregunta 6.** Sobre la fiebre en la sepsis, ¿cuál es la afirmación CORRECTA?
-- A) HEAT mostró que el paracetamol IV redujo la mortalidad a 90 días.
-- B) ASTER mostró que el paracetamol aumenta la hipotensión y la falla hepática.
-- C) El enfriamiento externo está demostrado en ECA de fase 3 para reducir la mortalidad.
-- D) Bajar la frecuencia cardíaca fue el mediador del beneficio del enfriamiento.
-- E) En ASTER, el paracetamol no cambió los días sin soporte orgánico; hubo menos SDRA a 7 días como hallazgo secundario.
+**Pregunta 6.** Paciente con sepsis, $39{,}2\,^\circ\text{C}$, despierto y sin daño neurológico. El equipo indica paracetamol horario "para proteger los órganos". ¿Qué mostró ASTER?
+- A) Aumentó los días sin soporte de órganos: conviene indicarlo en toda sepsis.
+- B) Redujo la mortalidad a 28 días: conviene indicarlo aunque no haya fiebre.
+- C) Aumentó la hipotensión y la falla hepática: conviene evitarlo en la sepsis.
+- D) Aumentó la mortalidad: la fiebre protege y nunca conviene tratarla en la UTI.
+- E) No aumentó los días sin soporte de órganos: usarlo por confort es razonable.
 
-**Pregunta 7.** Paciente ventilado, sin shock, sin coagulopatía ni hepatopatía, con nutrición enteral bien tolerada. Recibe pantoprazol desde el ingreso. Según la guía SCCM/ASHP 2024:
-- A) Debe seguir con pantoprazol mientras esté ventilado, porque la ventilación es el principal factor de riesgo.
-- B) Puede suspenderse: la ventilación sola no es un factor de riesgo firme y la nutrición enteral probablemente protege.
-- C) Hay que pasar a ranitidina IV, que tiene menos interacciones.
-- D) Hay que duplicar la dosis para prevenir la neumonía.
-- E) Debe continuar al alta para evitar el sangrado de rebote.
+**Pregunta 7.** Paciente ventilado hace $5$ días, **sin shock, coagulopatía ni hepatopatía**, con nutrición enteral completa bien tolerada. Recibe pantoprazol desde el ingreso. ¿Qué corresponde?
+- A) Mantenerlo: la ventilación mecánica sola obliga a usarlo hasta la extubación.
+- B) Cambiarlo por ranitidina: tiene el mismo efecto y menos riesgo de neumonía.
+- C) Suspenderlo: ya no tiene factores de riesgo claros y recibe nutrición enteral.
+- D) Duplicar la dosis: con cinco días de ventilación aumenta el riesgo de sangrado.
+- E) Mantenerlo hasta el alta: suspenderlo antes causa un sangrado de rebote.
 
-**Pregunta 8.** Sobre **REVISE**, señalá lo CORRECTO:
-- A) El pantoprazol bajó el sangrado clínicamente importante (1,0% vs 3,5%) sin cambiar la mortalidad a 90 días.
-- B) El pantoprazol redujo la mortalidad a 90 días un 20%.
-- C) El pantoprazol aumentó significativamente la neumonía asociada a la ventilación.
-- D) Incluyó pacientes no ventilados con nutrición oral.
-- E) Comparó IBP con anti-H2.
+**Pregunta 8.** Paciente en shock séptico, ventilado, con **plaquetas de $45.000$ e INR de $1{,}9$**. Se discute la profilaxis de úlcera por estrés. ¿Qué beneficio cabe esperar del pantoprazol, según REVISE?
+- A) Menos sangrado digestivo importante, con menor mortalidad a 90 días.
+- B) Menos sangrado digestivo importante, sin cambios en la mortalidad.
+- C) Igual sangrado digestivo, con un aumento significativo de neumonía.
+- D) Igual sangrado digestivo, con un aumento de *Clostridioides difficile*.
+- E) Menos sangrado digestivo, solo en los pacientes que no reciben enteral.
 
 <details>
 <summary>Ver respuestas y justificación (Preguntas 1–8)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* SSC 2021 (`PMID 34599691`) y ADA 2026 (`PMID 41358892`): iniciar con 180 o más confirmado y meta de 140–180 con infusión por protocolo. En shock con vasopresores, el capilar concuerda mal (`PMID 37474427`). La meta de 80–110 aumentó la mortalidad en NICE-SUGAR (`PMID 19318384`).
-2. **Respuesta correcta: E.** *Justificación:* LUCID (`PMID 35608484`). NICE-SUGAR mostró más mortalidad con la meta estricta (`PMID 19318384`) y TGC-fast no mostró beneficio (`PMID 37754283`).
-3. **Respuesta correcta: A.** *Justificación:* NUTRIREA-3 (`PMID 36958363`): alta de UTI más rápida y menos complicaciones digestivas. NUTRIREA-2 mostró más isquemia intestinal con enteral plena en el shock (`PMID 29128300`), EPaNIC desaconseja la parenteral precoz (`PMID 21714640`) y la proteína alta no ayudó en EFFORT (`PMID 37126818`).
-4. **Respuesta correcta: D.** *Justificación:* TRISS (`PMID 25270275`): mediana de 1 frente a 4 unidades, con igual isquemia. AABB 2023 recomienda la estrategia restrictiva (`PMID 38316008`).
-5. **Respuesta correcta: C.** *Justificación:* PACER (`PMID 37224197`): RR 2,45 de sangrado grado 2 a 4 sin transfusión, con plaquetas entre 10.000 y 50.000.
-6. **Respuesta correcta: E.** *Justificación:* ASTER (`PMID 38762798`): 20,2 vs 19,6 días, sin hipotensión ni daño hepático. HEAT fue neutro (`PMID 26436473`). El análisis de Schortgen es secundario y la mediadora fue la temperatura, no la frecuencia cardíaca (`PMID 26202042`).
-7. **Respuesta correcta: B.** *Justificación:* SCCM/ASHP 2024 (`PMID 39007578`) y Huang 2018 (`PMID 29374489`): con enteral, la profilaxis no bajó el sangrado y aumentó la neumonía. La ranitidina fue retirada por FDA y EMA.
-8. **Respuesta correcta: A.** *Justificación:* REVISE (`PMID 38875111`): HR 0,30 para sangrado y 0,94 (0,85–1,04) para mortalidad, en ventilados, frente a placebo. La comparación IBP frente a anti-H2 fue PEPTIC (`PMID 31950977`).
+1. **Respuesta correcta: D.** Hay que confirmar el valor en sangre arterial, porque el capilar falla en el shock, y tratar con una meta que no cause hipoglucemia. **Evidencia:** SSC 2021 (`PMID 34599691`) y ADA 2026 (`PMID 41358892`): iniciar con 180 o más confirmado y meta de 140–180 con infusión por protocolo. En shock con vasopresores, el capilar concuerda mal (`PMID 37474427`). La meta de 80–110 aumentó la mortalidad en NICE-SUGAR (`PMID 19318384`). **Los errores:** A demora un tratamiento indicado desde $180\text{ mg/dL}$; B repite la meta que causó daño; C usa una vía de absorción errática en el shock; E retira el soporte vital. **Para la guardia:** potasio antes de empezar, controles cada hora hasta la estabilidad y un plan para cuando se corta la nutrición, que es el momento típico de la hipoglucemia.
+2. **Respuesta correcta: C.** Una meta más alta evitó hipoglucemias, pero no mejoró los desenlaces del paciente. **Evidencia:** LUCID (`PMID 35608484`). NICE-SUGAR mostró más mortalidad con la meta estricta (`PMID 19318384`) y TGC-fast no mostró beneficio (`PMID 37754283`). En LUCID, la hipoglucemia bajó de $18\%$ a $5\%$. **Los errores:** A y D agregan un beneficio en la mortalidad; B invierte el resultado principal; E no ocurrió. **Límite:** el ensayo no demostró que tolerar más sea mejor ni peor para sobrevivir: el intervalo fue amplio. Puede ser razonable aceptar valores algo mayores en quien vive con hiperglucemia crónica, sin perder de vista cetosis, poliuria y osmolaridad.
+3. **Respuesta correcta: B.** Al principio de la enfermedad crítica, forzar el aporte completo no ayuda y puede dañar el intestino. **Evidencia:** NUTRIREA-3 (`PMID 36958363`): alta de UTI más rápida y menos complicaciones digestivas. NUTRIREA-2 mostró más isquemia intestinal con enteral plena en el shock (`PMID 29128300`), EPaNIC desaconseja la parenteral precoz (`PMID 21714640`) y la proteína alta no ayudó en EFFORT (`PMID 37126818`). NUTRIREA-3 usó cerca de $6\text{ kcal/kg/día}$ en la primera semana. **Los errores:** A aumenta las complicaciones digestivas; C suma riesgo sin beneficio temprano; D contradice EFFORT, sobre todo si hay lesión renal; E exagera: con shock estable se puede empezar bajo. **Señales para frenar:** vasopresor en ascenso, distensión, dolor o lactato que vuelve a subir. **No olvidar:** tiamina, fosfato y riesgo de realimentación.
+4. **Respuesta correcta: D.** Sin isquemia ni sangrado, tolerar una hemoglobina más baja es igual de seguro y ahorra transfusiones. **Evidencia:** TRISS (`PMID 25270275`): mediana de 1 frente a 4 unidades, con igual isquemia. AABB 2023 recomienda la estrategia restrictiva (`PMID 38316008`). En TRISS, la mortalidad a 90 días fue de $43{,}0\%$ con el umbral de $7$ y de $45{,}0\%$ con el de $9\text{ g/dL}$. **Los errores:** A le atribuye un beneficio que no tuvo; B usa una meta abandonada; C expone de más: si hace falta, se transfunde **una** unidad y se reevalúa; E no actúa a tiempo y tiene riesgo trombótico. **Cuándo cambia:** isquemia miocárdica aguda, sangrado activo o hipoxemia grave permiten un umbral mayor.
+5. **Respuesta correcta: A.** Omitir la transfusión no demostró ser segura en este rango de plaquetas, ni siquiera con ecografía. **Evidencia:** PACER (`PMID 37224197`): RR 2,45 de sangrado grado 2 a 4 sin transfusión, con plaquetas entre 10.000 y 50.000. En PACER, el sangrado de grado 2 a 4 fue de $11{,}9\%$ sin transfusión y de $4{,}8\%$ con ella. **Los errores:** B invierte el resultado; C atribuye a la ecografía una protección total: en el ensayo se usó y hubo sangrados; D fija una meta excesiva; E puede dejar sin acceso a un paciente en shock. **Límite:** más de la mitad de los sangrados fue de grado 2, y en los más graves la diferencia no fue significativa. En una urgencia, el catéter no espera: elegí un sitio que se pueda comprimir y un operador con experiencia.
+6. **Respuesta correcta: E.** El paracetamol puede aliviar, pero no demostró proteger los órganos. **Evidencia:** ASTER (`PMID 38762798`): 20,2 vs 19,6 días, sin hipotensión ni daño hepático. HEAT fue neutro (`PMID 26436473`). El análisis de Schortgen es secundario y la mediadora fue la temperatura, no la frecuencia cardíaca (`PMID 26202042`). **Los errores:** A y B agregan beneficios que no aparecieron; C y D agregan daños que el ensayo no encontró. **El matiz:** hubo menos SDRA a 7 días en el grupo tratado. Es un hallazgo secundario, y solo genera una hipótesis. **Cuándo sí controlar la temperatura:** daño cerebral agudo, hipertermia grave o gran consumo de oxígeno mal tolerado.
+7. **Respuesta correcta: C.** La indicación se revisa todos los días: sin factores de riesgo y con nutrición enteral, el beneficio esperable es bajo. **Evidencia:** SCCM/ASHP 2024 (`PMID 39007578`) y Huang 2018 (`PMID 29374489`): con enteral, la profilaxis no bajó el sangrado y aumentó la neumonía. La ranitidina fue retirada por FDA y EMA. **Los errores:** A convierte un factor discutido en una obligación; B propone una droga retirada del mercado en muchos países; D y E no tienen respaldo. **El matiz:** REVISE se hizo en ventilados y encontró menos sangrado con pantoprazol, con una diferencia absoluta de $2{,}5$ puntos. Por eso mantenerlo en un paciente de riesgo también es razonable. **Lo que no hay que hacer:** dejarlo indicado al alta sin motivo.
+8. **Respuesta correcta: B.** En el paciente ventilado de alto riesgo, la profilaxis evita sangrados, pero no cambia la supervivencia. **Evidencia:** REVISE (`PMID 38875111`): HR 0,30 para sangrado y 0,94 (0,85–1,04) para mortalidad, en ventilados, frente a placebo. La comparación IBP frente a anti-H2 fue PEPTIC (`PMID 31950977`). El sangrado importante fue de $1{,}0\%$ con pantoprazol y de $3{,}5\%$ con placebo. **Los errores:** A le suma un beneficio que no tuvo; C y D niegan el efecto principal y agregan daños que el ensayo no confirmó; E inventa una condición. **Para este paciente:** shock, ventilación y coagulopatía suman riesgo, y la profilaxis está indicada. Hay que anotar cuándo se va a suspender.
 
 </details>
 

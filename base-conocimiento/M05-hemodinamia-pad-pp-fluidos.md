@@ -274,67 +274,65 @@ Motor ANDROMEDA-SHOCK-2:
 
 > *Nota pedagógica:* las respuestas y justificaciones tripartitas figuran consolidadas al pie de la subsección para evitar sesgo durante el estudio.
 
-**Pregunta 1.** Ingresa a guardia un varón de $58\text{ años}$ con shock séptico abdominal tras $1.000\text{ mL}$ de Ringer lactato iniciales. Signos vitales actuales en línea arterial: $\text{PAS } 98\text{ mmHg}$, $\text{PAD } 42\text{ mmHg}$ ($\text{PAM } 61\text{ mmHg}$), $\text{FC } 126\text{ lpm}$, $\text{CRT } 4{,}4\text{ s}$, $\text{PVC } 7\text{ mmHg}$. Aún no tiene vasopresores iniciados. Considerando la fisiopatología Windkessel y la evidencia de Ko et al. (2026), ARISE FLUIDS (2026) y ANDROMEDA-SHOCK-2 (2025), ¿cuál es la interpretación y conducta inicial MÁS adecuada?
-- A) Como la presión de pulso es de $56\text{ mmHg}$ (normal), la caída de la PAM se debe exclusivamente a hipovolemia; debe recibir otros $30\text{ mL/kg}$ de cristaloides antes de considerar noradrenalina.
-- B) La combinación de $\text{PAD } 42\text{ mmHg}$ ($< 50\text{ mmHg}$) con taquicardia ($\text{DSI } 3{,}0$) traduce vasoplejia arterial severa; iniciar noradrenalina precoz mientras se personalizan eventuales bolos solo según perfusión y fluido-respuesta reduce el riesgo de sobrecarga pulmonar sin empeorar supervivencia.
-- C) Se debe fijar de entrada una meta de $\text{PAM } 80\text{–}85\text{ mmHg}$ para proteger la perfusión renal en las primeras 24 h independientemente de sus antecedentes.
-- D) El paciente presenta un $\text{DSI}$ basal de $3{,}0$, lo que permite predecir con $>90\%$ de certeza mortalidad hospitalaria y contraindica cualquier bolo adicional de fluidos.
-- E) La $\text{PP}$ de $56\text{ mmHg}$ confirma hiperdinamia por miocardiopatía séptica leve, por lo que está indicado asociar esmolol para bajar la frecuencia cardíaca y prolongar la diástole.
+**Pregunta 1.** Varón de $58\text{ años}$ con shock séptico abdominal, después de $1.000\text{ mL}$ de Ringer lactato. Tiene $\text{PA } 98/42\text{ mmHg}$ ($\text{PAM } 61$), $\text{FC } 126\text{ lpm}$ y llenado capilar de $4{,}4\text{ s}$. Todavía no recibe vasopresores. ¿Cuál es el paso más adecuado?
+- A) Completar 30 mL/kg de cristaloides antes de pensar en iniciar un vasopresor.
+- B) Esperar a tener una vía central antes de iniciar noradrenalina, aunque demore una hora.
+- C) Iniciar noradrenalina ahora y decidir más fluidos según la respuesta y la tolerancia.
+- D) Iniciar esmolol para bajar la frecuencia y alargar el tiempo de la diástole.
+- E) Iniciar noradrenalina con una meta de PAM de 85 mmHg para proteger el riñón.
 
-**Pregunta 2.** Paciente de $74\text{ años}$, hipertenso crónico conocido, en shock séptico de foco urinario bajo ventilación mecánica controlada ($V_T\ 6\text{ mL/kg}$), con noradrenalina a $0{,}22\ \mu\text{g/kg/min}$ (etiqueta bitartrato). Presenta $\text{PAS } 136\text{ mmHg}$, $\text{PAD } 48\text{ mmHg}$ ($\text{PAM } 77\text{ mmHg}$), $\text{FC } 96\text{ lpm}$, $\text{CRT } 2{,}6\text{ s}$ y diuresis $0{,}7\text{ mL/kg/h}$. Un colega sugiere subir noradrenalina hasta alcanzar $\text{PAM } 85\text{ mmHg}$ por el antecedente de HTA crónica, mientras otro propone suspenderla porque la PAS está en $136\text{ mmHg}$. ¿Qué postura respalda la evidencia 2025–2026?
-- A) Subir la PAM a $80\text{–}85\text{ mmHg}$ porque los ensayos recientes demostraron menor necesidad de diálisis y menor mortalidad en hipertensos crónicos.
-- B) Suspender de golpe la noradrenalina guiándose exclusivamente por la PAS de $136\text{ mmHg}$, dado que la $\text{PP}$ de $88\text{ mmHg}$ demuestra tono vascular normal.
-- C) Reconocer que $\text{PP } 88\text{ mmHg}$ ($> 70\text{ mmHg}$ en $>65\text{ años}$, Ji 2026) con $\text{PAD } 48\text{ mmHg}$ ($< 50$) refleja rigidez arterial más vasoplejia residual y que escalar rutinariamente a PAM $80\text{–}85\text{ mmHg}$ en hipertensos aumentó la mortalidad en OPTPRESS 2025; no escalar vasopresor si la perfusión tisular ($\text{CRT}$, diuresis) es adecuada y evaluar si tolera destete suave vigilando $E_{\text{adyn}}$ y $\text{PAD}$.
-- D) Administrar nitroglicerina en baja dosis para bajar la $\text{PAS}$ a $110\text{ mmHg}$ y reducir la presión de pulso a $62\text{ mmHg}$.
-- E) Iniciar albúmina al $20\%$ de rutina para corregir la compliance arterial y normalizar la onda dícrota.
+**Pregunta 2.** Paciente de $74\text{ años}$, hipertenso crónico, con shock séptico urinario. Recibe noradrenalina $0{,}12\ \mu\text{g/kg/min}$ y tiene $\text{PA } 136/48\text{ mmHg}$ ($\text{PAM } 77$), llenado capilar de $2{,}4\text{ s}$ y diuresis de $0{,}7\text{ mL/kg/h}$. Se discute la meta de presión. ¿Qué conducta tiene mejor respaldo?
+- A) Llevar la PAM a 80–85 mmHg, porque el hipertenso crónico necesita más presión.
+- B) Suspender la noradrenalina de golpe, porque una sistólica de 136 ya no la justifica.
+- C) Iniciar nitroglicerina para bajar la sistólica y reducir así la presión de pulso.
+- D) No subir la meta: perfunde bien, y se puede probar un descenso gradual del vasopresor.
+- E) Cambiar a vasopresina sola, porque la diastólica baja indica falla de la noradrenalina.
 
-**Pregunta 3.** Mujer de $63\text{ años}$ en posoperatorio de peritonitis fecal, séptica, con distensión abdominal marcada ($\text{PIA } 18\text{ mmHg}$), ventilada con $P_{\text{plat}}\ 26\text{ cmH}_2\text{O}$, en ritmo sinusal con $\text{PVC } 16\text{ mmHg}$, $\text{PAM } 64\text{ mmHg}$, $\text{PPV } 17\%$ y ecografía hepática con vena porta pulsátil ($60\%$). Se realiza una maniobra de elevación pasiva de piernas (PLR) y el $\text{VTI}$ sube apenas un $5\%$. ¿Cuál es el análisis hemodinámico correcto?
-- A) El $\text{PPV}$ de $17\%$ es el estándar de oro absoluto en ritmo sinusal y obliga a administrar un bolo de $500\text{ mL}$ de cristaloides, ignorando el resultado de la PLR.
-- B) La $\text{PIA}$ de $18\text{ mmHg}$ reduce drásticamente el rendimiento de la PLR (riesgo de falso negativo por colapso de cava inferior), mientras la $P_{\text{plat}}$ elevada infla artificialmente la $\text{PPV}$ y la pulsatilidad portal ($>50\%$) más $\text{PVC } 16$ alertan intolerancia a fluidos / congestión venosa; requiere descomprimir/revisar PIA y extremar cautela antes de aportar más volumen.
-- C) El aumento de $5\%$ en el $\text{VTI}$ descarta totalmente cualquier beneficio potencial de mejorar la precarga derecha, incluso tras descompresión abdominal.
-- D) La combinación de $\text{PVC } 16$ y $\text{PAM } 64$ da una $\text{MPP}$ de $48\text{ mmHg}$, lo cual es normal y excluye riesgo de LRA congestiva.
-- E) El resultado obliga a indicar inmediatamente un inotrópico puro como dobutamina a $10\ \mu\text{g/kg/min}$ para bajar la $\text{PVC}$.
+**Pregunta 3.** Mujer de $63\text{ años}$, posoperatorio de peritonitis, sedada y ventilada. Tiene $\text{PAM } 63\text{ mmHg}$, llenado capilar de $4\text{ s}$ y **presión intraabdominal de $18\text{ mmHg}$**. La elevación pasiva de piernas aumenta el VTI solo un $5\%$. ¿Cómo se interpreta?
+- A) Puede ser un falso negativo: conviene una oclusión teleespiratoria o una minicarga.
+- B) Descarta la respuesta a fluidos: no corresponde hacer ninguna otra prueba dinámica.
+- C) Demuestra una falla del ventrículo derecho: corresponde iniciar dobutamina sin más estudios.
+- D) Confirma que responde: en la hipertensión abdominal el aumento esperado es del 5 %.
+- E) Obliga a repetir la maniobra con 1.000 mL de cristaloides para vencer la presión.
 
-**Pregunta 4.** En la revista de sala comparan dos pacientes con shock séptico en su hora $12$, ambos con $\text{PAD } 52\text{ mmHg}$ y $\text{FC } 100\text{ lpm}$ recibiendo noradrenalina a $0{,}25\ \mu\text{g/kg/min}$. Sin embargo, la Unidad A prescribe la droga expresada como **noradrenalina base** y la Unidad B como **noradrenalina bitartrato monohidrato**. Al calcular el **VNERi** según los umbrales de Goury et al. (2025) ($\text{corte crítico } < 2{,}6$; $\text{nadir } 6{,}7$), ¿qué ocurre si el médico de la Unidad A no realiza conversión?
-- A) Obtiene un VNERi artificialmente bajo ($1{,}04$ en lugar de $2{,}08$), sobreestimando falsamente la severidad.
-- B) Obtiene un VNERi idéntico ($2{,}08$), porque la fórmula anula automáticamente las unidades de masa.
-- C) Obtiene un VNERi de $2{,}08$ cuando el equivalente real en bitartrato ($0{,}50\ \mu\text{g/kg/min}$) arroja un VNERi de **$1{,}04$** ($< 2{,}6$); al omitir la conversión subestima a la mitad la severidad vasopléjica real.
-- D) La conversión solo aplica si la concentración de preparación supera los $4\text{ mg}$ en $50\text{ mL}$.
-- E) El bitartrato monohidrato es menos potente en proporción $1{,}22:1$ respecto de la base, por lo que la corrección cambia menos de $20\%$.
+**Pregunta 4.** Dos pacientes tienen $\text{PAD } 52\text{ mmHg}$, $\text{FC } 100\text{ lpm}$ y noradrenalina "a $0{,}25\ \mu\text{g/kg/min}$". En la unidad A la dosis está expresada en **base**; en la unidad B, en **bitartrato monohidrato**. El índice VNERi ($\text{PAD}/[\text{dosis} \times \text{FC}]$) se publicó con dosis en bitartrato. ¿Qué es correcto?
+- A) El índice de B debe calcularse con 0,50: da 1,04, y refleja peor respuesta que el de A.
+- B) El índice de A debe calcularse con 0,50: da 1,04, y refleja peor respuesta que el de B.
+- C) Los dos índices son de 2,08: la sal no modifica la dosis de droga activa que se infunde.
+- D) El índice de A debe calcularse con 0,12: da 4,33, y refleja mejor respuesta que el de B.
+- E) Los dos índices son de 1,04: el bitartrato y la base se convierten con el mismo factor.
 
-**Pregunta 5.** Respecto a la interacción entre **fluido-respuesta** y **fluido-tolerancia** en sepsis demostrada por Muñoz et al. (2024) y Si et al. (2026), señale la afirmación CORRECTA:
-- A) Si la vena cava inferior mide menos de $2{,}0\text{ cm}$, queda descartada la presencia de congestión venosa en los flujos portal o intrarrenal.
-- B) Aproximadamente la mitad ($53\%$) de los pacientes fluido-respondedores ($\text{FR}+$) ya presentan signos de congestión orgánica, y en presencia de SDRA el $\text{EVLWI}$ aumenta incluso cuando el paciente responde al bolo con mayor gasto cardíaco.
-- C) En los pacientes no respondedores ($\text{FR}-$), administrar un único bolo de $500\text{ mL}$ raramente empeora el puntaje VExUS ($<10\%$).
-- D) Cuando un paciente es $\text{FR}+$ y muestra elevación de $\text{PVC}$ de $2\text{ mmHg}$ tras un bolo sin aumento de gasto cardíaco, debe administrarse un segundo bolo más rápido para superar la compliancia ventricular derecha.
-- E) En ARISE FLUIDS (2026), la estrategia restrictiva redujo el edema pulmonar a costa de un aumento significativo de la mortalidad a 90 días.
+**Pregunta 5.** Paciente con shock séptico y **prueba de respuesta a fluidos negativa**, válida y repetida. Todavía tiene llenado capilar de $4\text{ s}$. El médico de guardia quiere dar otros $500\text{ mL}$ "para probar". ¿Qué es lo más esperable?
+- A) Que el gasto aumente igual, porque la mala perfusión indica que todavía falta volumen.
+- B) Que no cambie nada, porque 500 mL no alcanzan para modificar la congestión venosa.
+- C) Que baje el agua pulmonar, porque la carga mejora el drenaje linfático del pulmón.
+- D) Que el gasto no aumente y empeore la congestión venosa: conviene buscar otra intervención.
+- E) Que la congestión empeore solo si la vena cava inferior mide más de 2 cm antes de la carga.
 
-<!-- practica-2026-11-26 -->
-**Pregunta 6.** La revisión Cochrane 2026 de soluciones balanceadas vs salino 0,9% (23 estudios, 36.452 participantes) concluyó que:
-- A) Las balanceadas reducen la mortalidad un 30%.
-- B) Hay poca o ninguna diferencia en mortalidad (OR 0,95; IC95% 0,90–1,01) con certeza alta.
-- C) El salino reduce la LRA.
-- D) Las balanceadas aumentan la hiperkalemia grave.
-- E) No hay datos en adultos.
+**Pregunta 6.** La revisión Cochrane 2026 comparó soluciones balanceadas con salino al $0{,}9\%$ en pacientes críticos. Para mortalidad encontró un $\text{OR}$ de $0{,}95$ (IC95% $0{,}90\text{–}1{,}01$), con **certeza alta**. ¿Cómo se interpreta?
+- A) Las balanceadas reducen la mortalidad un 5 %, porque el resultado está por debajo de 1.
+- B) Las balanceadas reducen la mortalidad, porque la certeza de la evidencia fue alta.
+- C) La diferencia en mortalidad es poca o ninguna, y es improbable que el efecto sea grande.
+- D) No se puede concluir nada, porque el intervalo de confianza incluye el valor de 1.
+- E) Las dos soluciones son equivalentes en todos los pacientes y en todos los desenlaces.
 
-**Pregunta 7.** En el ECA chileno de **señales de intolerancia a fluidos** (LUS, VExUS, E/e' y PVC como semáforo antes de cada bolo):
-- A) Se demostró menor mortalidad.
-- B) El grupo semáforo recibió más volumen.
-- C) Se detuvo antes (35 de 62 pacientes); el grupo semáforo recibió menos volumen de protocolo y tuvo mejor PaO₂/FiO₂ a 6 h, sin diferencias en lactato ni CRT, por lo que el efecto sigue siendo incierto.
-- D) El VExUS solo bastó para decidir cada bolo.
-- E) Se incluyeron pacientes en ventilación espontánea sin hipoperfusión.
+**Pregunta 7.** Un ensayo aleatorizado usó señales de **intolerancia a fluidos** como límite antes de cada carga. Mejoró la $\text{PaO}_2/\text{FiO}_2$ a las $6\text{ h}$, sin cambios en el lactato ni en el llenado capilar. Se detuvo antes de tiempo, con $35$ de $62$ pacientes previstos. ¿Qué uso es razonable hoy?
+- A) Adoptarlo como protocolo, porque ya demostró una reducción de la mortalidad a 28 días.
+- B) Descartarlo, porque un ensayo detenido antes de tiempo no aporta ninguna información.
+- C) Usar solo el VExUS para decidir, porque fue la señal que explicó todo el beneficio.
+- D) Suspender los fluidos a todos, porque restringir mejoró la perfusión en pocas horas.
+- E) Evaluar la tolerancia antes de cada carga, sabiendo que el beneficio clínico es incierto.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–5)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–7)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* (1) Fisiopatología: $\text{PAD} < 50\text{ mmHg}$ con taquicardia ($\text{DSI } 3{,}0$) expresa vasoplejia arterial con acortamiento diastólico insuficiente para sostener presión de retroceso Windkessel. (2) Evidencia: Ko et al. (2026) hallaron beneficio máximo de NA muy precoz cuando $\text{PAD} < 50$ ($\text{aOR } 0{,}48$), ARISE FLUIDS (2026) demostró menos edema pulmonar ($0{,}6\%$ vs $5{,}0\%$) y ANDROMEDA-SHOCK-2 (2025) integró $\text{PAD} < 50$ + $\text{CRT}$ logrando mayor Win Ratio ($1{,}16$) y días libres de soporte orgánico. (3) Descarte: A desconoce el daño por sobrecarga; C contradice OPTPRESS 2025; D confunde el pobre valor basal de Sarkar 2026 ($\text{AUC } 0{,}402$) con certeza pronóstica; E es peligroso (STRESS-L, M06) en vasoplejia no resucitada.
-2. **Respuesta correcta: C.** *Justificación:* (1) $\text{PP } 88\text{ mmHg}$ en anciano se debe a baja $C_{\text{art}}$ y no a hiperflujo; $\text{PAD } 48 < 50\text{ mmHg}$ señala persistencia de vasoplejia relativa. (2) OPTPRESS (2025) demostró mayor mortalidad con meta $80\text{–}85\text{ mmHg}$ ($39{,}3\%$ vs $28{,}6\%$) sin beneficio en hipertensos crónicos, y Ji et al. (2026) asociaron $\text{PP} > 70\text{ mmHg}$ a mayor mortalidad en $>65\text{ años}$. (3) Descarte: A afirma lo contrario a OPTPRESS; B suspende abruptamente sin evaluar $E_{\text{adyn}}$ (<0,94 Guinot 2015); D/E carecen de indicación en shock séptico vasopléjico.
-3. **Respuesta correcta: B.** *Justificación:* (1) En HIA ($\text{PIA } 18\text{ mmHg}$), la PLR colapsa su sensibilidad (AUROC $0{,}96 \to 0{,}71$) por compresión de cava, mientras $P_{\text{plat}}$ alta eleva $\text{PPV}$ sin reflejar precarga transmural real (Valenti 2021). (2) La pulsatilidad portal $\ge 50\%$ traduce congestión orgánica venosa avanzada (intolerancia a fluidos). (3) Descarte: A, C, D y E malinterpretan el artefacto de presiones no transmurales y pueden precipitar fallo biventricular/edema pulmonar.
-4. **Respuesta correcta: C.** *Justificación:* (1) $0{,}25\ \mu\text{g/kg/min}$ de base equivalen a $0{,}50\ \mu\text{g/kg/min}$ de bitartrato monohidrato (razón $2{,}00:1$, ver M06). (2) $\text{VNERi}_{\text{real}} = 52 / (0{,}50 \times 100) = 1{,}04$ (muy por debajo del umbral crítico $<2{,}6$ de Goury 2025, mortalidad $56\%$), mientras usar $0{,}25$ da $2{,}08$ (subestimación del $50\%$). (3) E confunde la razón del clorhidrato ($1{,}22:1$) con la del bitartrato ($2{,}00:1$).
-5. **Respuesta correcta: B.** *Justificación:* (1) Muñoz et al. (2024) hallaron congestión en el $53\%$ de los $\text{FR}+$ y Si et al. (2026) observaron ascenso de $\text{EVLWI}$ en SDRA incluso en $\text{FR}+$, además de congestión venosa en $55\%$ de pacientes con $\text{VCI} < 2\text{ cm}$. (2) Descarte: C es falsa porque en $\text{FR}-$ de Si et al. el VExUS empeoró en **$73\%$**; D viola el punto z de Magder (2015); E tergiversa ARISE FLUIDS (mortalidad 90 d NS $16{,}4\%$ vs $14{,}4\%$).
-
-6. **Respuesta correcta: B.** *Justificación:* `PMID 42011817`. La LRA probablemente tampoco difiere (OR 0,87; certeza moderada).
-7. **Respuesta correcta: C.** *Justificación:* `PMID 42995612`. Prometedor pero chico y detenido temprano.
+1. **Respuesta correcta: C.** Una diastólica de $42$ con taquicardia orienta a **tono vascular bajo**, y solo con volumen no se corrige. **Evidencia:** en una cohorte de $1.104$ pacientes, la noradrenalina muy temprana se asoció a menos mortalidad solo cuando la diastólica era menor de $50$ (Ko 2026, `PMID 41593462`; observacional). En ARISE FLUIDS, vasopresores antes y menos fluidos dieron los mismos días fuera del hospital, con menos edema pulmonar ($0{,}6\%$ vs $5{,}0\%$; `PMID 42274006`). **Los errores:** A demora el vasopresor; B también: puede empezarse por una vía periférica buena y vigilada; D frena una taquicardia compensadora; E usa una meta sin beneficio demostrado. **Límite:** no significa suspender los fluidos, sino no hacerlos obligatorios.
+2. **Respuesta correcta: D.** Perfunde bien con $\text{PAM } 77$. **Evidencia:** en OPTPRESS (mayores de $65$), la meta alta aumentó la mortalidad a 90 días ($39{,}3\%$ vs $28{,}6\%$), sin beneficio tampoco en los hipertensos crónicos (`PMID 40358717`). Esas cifras son de toda la población del ensayo, no del subgrupo hipertenso. **Los errores:** A repite una idea que el ensayo no confirmó; B retira de golpe y arriesga hipotensión; C baja también la diastólica; E no tiene motivo. **La trampa:** la presión de pulso de $88$ refleja sobre todo arterias rígidas. Mirar solo la sistólica engaña en un sentido, y solo la diastólica, en el otro.
+3. **Respuesta correcta: A.** Con hipertensión abdominal, la sangre de las piernas puede no llegar al tórax. **Evidencia:** en Si 2026 ($n = 88$; `PMID 42469838`), el AUROC de la maniobra cayó de $0{,}96$ a $0{,}71$, con 16 falsos negativos entre 22 respondedores. La oclusión teleespiratoria ($0{,}89$) y la minicarga ($0{,}90$) se mantuvieron. **Los errores:** B toma por válida una prueba que no lo es; C no se deduce del dato; D inventa un umbral; E da un litro sin saber si sirve. **No olvidar:** la hipertensión abdominal también se trata: descompresión gástrica, sedación, drenaje de colecciones y aviso temprano a cirugía.
+4. **Respuesta correcta: B.** $1\text{ mg}$ de base equivale a $2\text{ mg}$ de bitartrato monohidrato. La unidad A infunde $0{,}50$ en bitartrato: $52/(0{,}50 \times 100) = \mathbf{1{,}04}$. B ya está en esa unidad: $52/(0{,}25 \times 100) = \mathbf{2{,}08}$. Con la misma presión y frecuencia, A necesita **el doble de droga**. **Fuente:** Goury 2025 expresó las dosis en bitartrato, y encontró que la mortalidad aumentaba con un índice menor de $6{,}7$, con otro quiebre en $2{,}6$ (`PMID 40133652`). **Los errores:** A y D convierten al revés; C y E ignoran la diferencia. **Límite:** el índice es pronóstico y observacional. No hay ensayos que lo usen para decidir un segundo vasopresor.
+5. **Respuesta correcta: D.** Sin respuesta en el gasto, el volumen va a las venas y a los tejidos. **Evidencia:** en Si 2026 ($n = 64$; `PMID 41572378`), el VExUS empeoró tras la carga en el $73\%$ de los no respondedores y en el $5\%$ de los respondedores. **Los errores:** A confunde necesidad con respuesta; B contradice el estudio; C es al revés: en el SDRA el agua pulmonar aumentó; E se apoya en una sola medida: en ese estudio, 21 de 38 pacientes con VCI menor de $2\text{ cm}$ tenían alguna alteración en las venas de los órganos. **Otra intervención** puede ser ajustar el vasopresor, evaluar la función cardíaca con ecografía o controlar el foco.
+6. **Respuesta correcta: C.** El intervalo es **estrecho**: descarta un beneficio grande y un daño importante. La certeza alta se refiere a cuánto confiamos en esa estimación, no a que haya beneficio (`PMID 42011817`). **Los errores:** A y B ven un efecto que no está demostrado; D pasa por alto que un resultado neutro y preciso también informa; E extiende la conclusión a desenlaces con certeza menor, como la lesión renal. **Para la guardia:** elegí según el paciente. Con hipercloremia o acidosis conviene una balanceada; con traumatismo craneoencefálico, evitá las hipotónicas.
+7. **Respuesta correcta: E.** Es un estudio **pequeño, con un desenlace fisiológico** y detenido por dificultades para reclutar (`PMID 42995612`). Apoya una práctica razonable y de bajo riesgo: preguntarse si el paciente tolera el volumen antes de darlo. No prueba que mejore la supervivencia. **Los errores:** A inventa un resultado; B descarta información útil; C no surge del diseño, que combinó varias señales; D va más allá de los datos: la perfusión no cambió. **Detalle:** el volumen del protocolo fue menor ($250$ vs $650\text{ mL}$), pero el total acumulado desde antes del ingreso al estudio fue parecido.
 
 </details>
 

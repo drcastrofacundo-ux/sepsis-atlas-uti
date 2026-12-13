@@ -62,7 +62,7 @@ Como el diámetro del anillo aórtico ($\text{TSVI}$) no cambia de un minuto a o
   - Disfunción diastólica del VI ($e'$ lateral/septal reducida, $E/e'$ elevado): **$46\%$**.
   - Disfunción del ventrículo derecho (VD): **$47\%$**.
 - **Peligro oculto del fenotipo hiperdinámico (Chotalia et al. 2026):** demostró que los pacientes sépticos con **VI hiperdinámico** (FEVI supranormal / vaciamiento sistólico exagerado) presentan una **mortalidad de $46\%$**, prácticamente indistinguible de los pacientes con **VD dilatado ($47\%$)**. La hiperdinamia traduce vasoplejia extrema, depleción grave de precarga o estrés catecolaminérgico extremo con riesgo de colapso dinámico.
-- **Obstrucción dinámica del tracto de salida izquierdo — LVOTO / SAM (Li et al. 2025):** detectada en el **$20\text{–}22\%$** de los pacientes con shock séptico estudiados por ecografía dirigida, asociando una **mortalidad del $53\%$**.
+- **Obstrucción dinámica del tracto de salida izquierdo — LVOTO / SAM (Chauvet et al. 2015):** detectada en el **$22\%$** de $218$ pacientes con shock séptico temprano, con una **mortalidad a 28 días del $55\%$ vs $33\%$** sin obstrucción (`PMID 26082197`). Li et al. 2025 es una revisión con tres casos, útil para el manejo según la causa (`PMID 41316420`).
   - *Mecanismo:* cavidad pequeña + taquicardia + exceso catecolaminérgico endógeno/exógeno succiona la valva anterior mitral hacia el septo (**SAM**, movimiento anterior sistólico) generando un gradiente dinámico subaórtico ("daga" en Doppler continuo).
   - *Implicancia terapéutica crítica:* los **inotrópicos ($\beta_1$-adrenérgicos) están absolutamente contraindicados** porque empeoran la obstrucción y colapsan la presión! Se maneja suspendiendo inotrópicos, optimizando precarga si hay fluido-tolerancia, manteniendo tono vascular $\alpha$ puro (NA/vasopresina) y considerando $\beta$-bloqueo cauteloso de acción corta solo si persiste hipercontractilidad severa tras reponer precarga.
 - **FEVI clásica vs. Strain Longitudinal Global (LVGLS):**
@@ -79,7 +79,7 @@ Como el diámetro del anillo aórtico ($\text{TSVI}$) no cambia de un minuto a o
 - **No hay definición consensuada.** Las dos revisiones de referencia de 2025 (Aissaoui, *Eur Heart J*; Sato, *Chest*) dan una definición conceptual — disfunción sistólica y/o diastólica aguda, uni o biventricular, no atribuible a enfermedad coronaria — pero no criterios operativos, y no existe statement de ESICM ni SCCM. El criterio que usan los trabajos es **FEVI $\le 50\%$ y/o caída absoluta $\ge 10\%$** del basal. Por eso las prevalencias van de 5–32% (sistólica VI), 20–57% (diastólica) y **18–79% (VD)**: ante una cifra de prevalencia, la pregunta correcta es *¿con qué corte y a qué hora del ingreso?*
 - **Otro clustering, otro ganador (Shvilkina 2026, $n = 2.071$, sin cardiopatía previa, eco hasta el día 14):** cinco fenotipos ecocardiográficos; el de **dilatación de VD** tuvo la mayor mortalidad (36,9% vs 19,6% del normal; OR 2,3). Junto con Chotalia 2026, la convergencia es que **el fenotipo "FEVI baja" no es el que más pesa**. Ambos son retrospectivos unicéntricos.
 - **Datá el eco.** Como la prevalencia de los tres fenotipos es parabólica (pico $< 48$ h, caída a las 72 h; Wang 2025), un eco a las 6 h y otro a las 96 h del mismo paciente pueden dar fenotipos distintos sin que haya cambiado la trayectoria. En el informe conviene anotar **las horas desde el inicio de la sepsis** al lado del hallazgo, y reportar el fenotipo (normal / hiperdinámico / VD dilatado / bajo gasto), no solo la FEVI.
-- **Sin software de strain: MAPSE septal (Brault 2023, $n = 71$).** En modo M, un **MAPSE septal $\le 1{,}2$ cm** detecta función de VI anormal con sensibilidad 0,88 y especificidad 0,63. Sirve sobre todo para **descartar**: un MAPSE $> 1{,}2$ cm hace poco probable la disfunción longitudinal. No hubo datos nuevos 2024–2026.
+- **Sin software de strain: MAPSE septal (Brault 2023, $n = 71$).** En modo M, un **MAPSE septal $\le 1{,}2$ cm** detecta función de VI anormal aunque la FEVI sea normal: el 87% de los pacientes con MAPSE $< 1{,}2$ cm tenía disfunción con strain alterado, y el 60% conservaba la FEVI. Con MAPSE $\ge 1{,}2$ cm, la FEVI fue normal en 17 de 18. No hubo datos nuevos 2024–2026.
 - **Acoplamiento ventrículo-arterial, otra U (Lian 2024):** óptimo cerca de 1,19 para mortalidad a 30 días. Con FEVI, GLS y acoplamiento, el patrón de la cardiomiopatía séptica no es "cuanto peor, peor" sino **"cuanto más lejos del centro, peor"**.
 - **TAPSE como predictor aislado, con cautela (Habib 2025, $n = 100$):** el AUC de 0,887 con corte en 2 cm es implausiblemente alto para un solo parámetro (unicéntrico, mortalidad basal del 62%, corte probablemente optimizado sobre la propia muestra). Interesante, no usable.
 - **Inotrópicos sin beneficio en supervivencia.** Levosimendán vs dobutamina (Zhao 2025, RCT $n = 50$) mejoró FEVI, índice cardíaco, troponina y BNP a las 72 h **sin cambiar la mortalidad a 28 días**; el metaanálisis con análisis secuencial (Rodríguez 2025, MDPI) alcanzó solo el 31% del tamaño muestral necesario. Mismo patrón que LeoPARDS: **mejoran números, no vidas** (ver M06).
@@ -103,7 +103,7 @@ Como el diámetro del anillo aórtico ($\text{TSVI}$) no cambia de un minuto a o
 ## 3. Mitos vs. Evidencia — Cómo NO sobreinterpretarlo
 
 1. **Mito: "Tiene FEVI 68% y VTI 24 cm: el corazón está bárbaro, el problema es puro tono o le falta volumen."**
-   - **Realidad (Chotalia 2026; Li 2025):** el fenotipo hiperdinámico en shock séptico tiene **$46\%$ de mortalidad** y en **$20\text{–}22\%$ esconde un LVOTO/SAM** con mortalidad del **$53\%$**. Mirar el tracto de salida con Doppler color/continuo antes de indicar catecolaminas $\beta$ o dar por resuelta la bomba!
+   - **Realidad (Chotalia 2026; Chauvet 2015):** el fenotipo hiperdinámico en shock séptico tiene **$46\%$ de mortalidad**, y el **$22\%$ de los pacientes con shock séptico temprano tuvo obstrucción dinámica**, con mortalidad del **$55\%$**. Mirar el tracto de salida con Doppler color/continuo antes de indicar catecolaminas $\beta$ o dar por resuelta la bomba!
 2. **Mito: "La troponina elevada en sepsis confirma miocardiopatía séptica isquémica o requiere cateterismo/dobutamina urgente."**
    - **Realidad (COMTESS / Lörstad 2026; Choi 2025):** la hs-cTnT no correlaciona ni con microcirculación coronaria ($\text{IMR}$, $P = 0{,}899$), ni con $\text{MRR}$ ($P = 0{,}987$), ni con FEVI. Diagnosticar SCM requiere ecocardiografía (LVGLS, diastólica, VD y TAPSE/PSAP), no troponinas aisladas.
 3. **Mito: "VExUS positivo significa siempre sobrecarga de volumen que exige furosemida agresiva."**
@@ -126,72 +126,70 @@ Como el diámetro del anillo aórtico ($\text{TSVI}$) no cambia de un minuto a o
 
 ### 5.1 Preguntas de Opción Múltiple (estilo Examen Integrador SATI — 5 opciones)
 
-**Pregunta 1.** Paciente de $66\text{ años}$ en shock séptico bajo noradrenalina $0{,}30\ \mu\text{g/kg/min}$ y dobutamina $7{,}5\ \mu\text{g/kg/min}$ empeora bruscamente con hipotensión severa. El POCUS de guardia muestra un ventrículo izquierdo pequeño, paredes hiperdinámicas (FEVI visual $>70\%$), movimiento sistólico anterior de la válvula mitral (**SAM**) y espectro Doppler continuo en TSVI en forma de "daga" tardosistólica con gradiente pico de $68\text{ mmHg}$. Según **Li et al. (2025)** y **Chotalia et al. (2026)**, ¿cuál es la conducta inmediata correcta?
-- A) Duplicar la dosis de dobutamina a $15\ \mu\text{g/kg/min}$ para vencer el gradiente subaórtico.
-- B) Suspender inmediatamente la dobutamina, corregir la eventual hipovolemia con precaución, sostener la poscarga con vasopresores $\alpha$/vasopresina y revaluar la obstrucción dinámica (presente en $20\text{–}22\%$ de casos y asociada a mortalidad del $53\%$).
-- C) Administrar un bolo de furosemida de $80\text{ mg}$ IV para descongestionar el VI hipercontráctil.
-- D) Asumir que la FEVI $> 70\%$ descarta compromiso hemodinámico cardíaco y esperar evolución de la troponina T ultrasensible.
-- E) Indicar nitroprusiato endovenoso para reducir la poscarga ventricular izquierda.
+**Pregunta 1.** Paciente de $66\text{ años}$ en shock séptico, con noradrenalina y dobutamina a $7{,}5\ \mu\text{g/kg/min}$, que empeora bruscamente. El eco muestra un ventrículo izquierdo pequeño e hiperdinámico, **movimiento sistólico anterior de la mitral** y un gradiente de $68\text{ mmHg}$ en el tracto de salida, con forma de "daga". ¿Cuál es la conducta inmediata?
+- A) Suspender la dobutamina, sostener la poscarga y dar volumen con control ecográfico.
+- B) Subir la dobutamina a 15 µg/kg/min para que el ventrículo supere la obstrucción.
+- C) Dar furosemida en bolo, porque el ventrículo hiperdinámico indica sobrecarga de volumen.
+- D) Iniciar nitroprusiato, porque al bajar la poscarga disminuye el gradiente de salida.
+- E) Mantener todo igual, porque una fracción de eyección alta descarta un problema cardíaco.
 
-**Pregunta 2.** Un residente observa que un paciente séptico tiene **hs-cTnT en $420\text{ ng/L}$** y solicita coronariografía de urgencia asumiendo que la elevación enzimática demuestra disfunción microvascular coronaria grave o caída proporcional de FEVI. Según el estudio **COMTESS (Lörstad et al. 2026)** y **Choi et al. (2025)**, ¿qué afirmación es correcta?
-- A) La hs-cTnT presenta una correlación lineal casi perfecta ($r > 0{,}85$, $p < 0{,}001$) con el índice de resistencia microvascular coronaria ($\text{IMR}$) y con la FEVI.
-- B) En COMTESS, la hs-cTnT no correlacionó significativamente con $\text{IMR}$ ($P = 0{,}899$), $\text{MRR}$ ($P = 0{,}987$) ni FEVI, aunque existió un $61\%$ de disfunción microvascular coronaria y $22\%$ de enfermedad coronaria oclusiva oculta; la evaluación mecánica debe guiarse por ecocardiografía (ej. GLS y $\text{TAPSE}/\text{PSAP}$).
-- C) Ningún paciente con shock séptico presenta enfermedad coronaria oclusiva oculta asociada ($<1\%$).
-- D) Una $\text{TAPSE}/\text{PSAP} < 0{,}55\text{ mm/mmHg}$ descarta por completo la afectación del ventrículo derecho.
-- E) El GLS presenta una relación lineal donde valores más negativos ($<-26\%$) siempre garantizan menor mortalidad que valores entre $-23\%$ y $-16\%$.
+**Pregunta 2.** Paciente séptica con troponina T de $420\text{ ng/L}$. No tiene dolor torácico, cambios isquémicos en el ECG ni alteraciones segmentarias de la motilidad. Un residente pide una coronariografía urgente "porque la troponina confirma un infarto". ¿Cuál es la mejor conducta?
+- A) Hacer la coronariografía urgente, porque ese valor de troponina confirma la oclusión.
+- B) No hacer más estudios, porque en la sepsis la troponina alta nunca se debe a las coronarias.
+- C) Iniciar dobutamina, porque el valor de troponina indica cuánto bajó la fracción de eyección.
+- D) Repetir ECG, troponina y eco, y reservar la coronariografía para una sospecha de infarto.
+- E) Iniciar heparina en dosis plena, porque la troponina confirma una trombosis microvascular.
 
-**Pregunta 3.** Al realizar un protocolo **VExUS** en un paciente séptico ventilado con $\text{PEEP } 14\text{ cmH}_2\text{O}$ e insuficiencia tricuspídea moderada-severa previa, usted obtiene: $\text{VCI } 2{,}3\text{ cm}$, vena suprahepática con onda $S$ invertida, vena porta pulsátil al $55\%$ y flujo renal monofásico. ¿Cuál es la interpretación MÁS rigurosa?
-- A) La inversión de la onda $S$ suprahepática confirma con $100\%$ de especificidad sobrecarga de fluidos pura; debe recibir furosemida a dosis máximas aunque esté vasopléjico.
-- B) Si el paciente tuviera $\text{VCI } 1{,}7\text{ cm}$, sería imposible que existiera congestión portal o renal (Si et al. 2026).
-- C) El trazado corresponde fenotípicamente a VExUS grado 3, pero la **insuficiencia tricuspídea severa y la PEEP elevada son confusores directos** que alteran el Doppler hepático/venoso; además un estudio prospectivo en sepsis (*AIC* 2025, `n=108`) mostró límites de VExUS como predictor aislado. Debe integrarse con función de VD, $\text{PIA}$, VTI y clínica de perfusión.
-- D) El protocolo RUSH y la ecografía diafragmática reemplazan totalmente el Doppler esplácnico para decidir desresucitación.
-- E) El score VExUS evalúa principalmente el flujo arterial esplácnico y el gradiente del TSVI.
+**Pregunta 3.** Paciente séptico ventilado con $\text{PEEP } 14\text{ cmH}_2\text{O}$ e **insuficiencia tricuspídea severa** conocida. El eco muestra VCI de $2{,}3\text{ cm}$, onda $S$ invertida en la suprahepática, porta con pulsatilidad del $55\%$ y flujo renal monofásico. ¿Cómo se interpreta?
+- A) Confirma sobrecarga de volumen: corresponde furosemida en dosis altas sin más estudios.
+- B) Sugiere congestión, pero la valvulopatía y la PEEP alteran el Doppler: hay que integrar.
+- C) No tiene ningún valor: con insuficiencia tricuspídea no debe hacerse Doppler venoso.
+- D) Confirma respuesta a fluidos: una cava grande asegura que el gasto aumente con volumen.
+- E) Descarta congestión: con ventilación mecánica esos patrones se consideran normales.
 
-**Pregunta 4.** Respecto a la cronología de la miocardiopatía séptica (**Wang 2025**) y al ultrasonido pulmonar/diafragmático (**BLUE, LUS, Zhou 2026**), señale la opción CORRECTA:
-- A) En Wang et al. ($n=17.008$), la disfunción sistólica del VI ocurre en el $33\%$, la diastólica en $46\%$ y la del VD en $47\%$, con pico de aparición dentro de las primeras $< 48\text{ h}$.
-- B) La miocardiopatía séptica suele aparecer recién entre los días $10$ y $14$ de internación en UCI.
-- C) Un LUS score $> 17$ puntos predice éxito garantizado de extubación sin edema pulmonar.
-- D) El metaanálisis de Zhou 2026 sobre ecografía diafragmática carece de sesgos geográficos o de QUADAS-2 y superó al estudio europeo Vivier en ensayos multicéntricos.
-- E) El protocolo RUSH tiene una especificidad inferior al $50\%$ en el shock indiferenciado.
+**Pregunta 4.** Durante la prueba de ventilación espontánea, un paciente desarrolla taquipnea e hipertensión. En los cuatro puntos anteriores del tórax, las **líneas B pasan de 3 a 11 en total**. ¿Cuál es la explicación más probable?
+- A) Atelectasia por reabsorción: corresponde subir la FiO₂ y repetir la prueba en una hora.
+- B) Debilidad del diafragma: las líneas B aumentan cuando la excursión es insuficiente.
+- C) Edema pulmonar inducido por el destete: tratar la causa antes de volver a intentar.
+- D) Neumotórax a tensión: el aumento de las líneas B es su signo ecográfico más específico.
+- E) Hallazgo normal: toda prueba de ventilación agrega líneas B sin significado clínico.
 
-<!-- practica-2026-11-26 -->
-**Pregunta 5.** Sobre la cardiomiopatía séptica, señale la afirmación CORRECTA:
-- A) Existe una definición consensuada de ESICM/SCCM desde 2025.
-- B) La FEVI es mejor predictor de mortalidad que el strain longitudinal.
-- C) La prevalencia de los fenotipos es parabólica (pico $< 48$ h, caída a las 72 h): conviene registrar las horas desde el inicio de la sepsis y el fenotipo, no solo la FEVI.
-- D) El fenotipo hiperdinámico tiene la mortalidad más baja.
-- E) La troponina de ingreso predice disfunción ecocardiográfica en el séptico sin cardiopatía.
+**Pregunta 5.** Paciente con shock séptico. El eco de la hora $6$ muestra función ventricular izquierda normal. A las $30\text{ h}$ necesita más noradrenalina y tiene llenado capilar de $4\text{ s}$. El residente opina que no hace falta repetir el eco "porque ya salió normal". ¿Qué corresponde?
+- A) No repetirlo: un eco normal a las 6 horas descarta la miocardiopatía séptica.
+- B) Repetirlo al séptimo día, que es cuando la disfunción alcanza su mayor frecuencia.
+- C) Pedir troponina en lugar del eco, porque predice mejor la función ventricular.
+- D) Repetirlo ahora: la disfunción puede aparecer durante los dos primeros días.
+- E) Iniciar dobutamina sin repetirlo, porque a las 30 horas la disfunción es segura.
 
-**Pregunta 6.** Sin software de strain, un **MAPSE septal $> 1{,}2$ cm** en modo M sirve sobre todo para:
-- A) Confirmar disfunción sistólica del VD.
-- B) Descartar disfunción longitudinal del VI (sensibilidad 0,88).
-- C) Diagnosticar obstrucción del TSVI.
-- D) Estimar la PVC.
-- E) Predecir respuesta a fluidos.
+**Pregunta 6.** Paciente con shock séptico, sin software de strain. La fracción de eyección visual es de $60\%$, pero el **MAPSE septal es de $0{,}9\text{ cm}$**. ¿Cómo se interpreta?
+- A) Es un error de medición: con una eyección normal, el MAPSE septal también es normal.
+- B) Indica una falla aislada del ventrículo derecho, porque se mide en el anillo tricuspídeo.
+- C) Confirma una obstrucción del tracto de salida, porque el septum se desplaza muy poco.
+- D) Predice la respuesta a fluidos: corresponde dar una carga de 500 mL y volver a medir.
+- E) Sugiere disfunción longitudinal del ventrículo izquierdo, aunque la eyección sea normal.
 
 <details>
-<summary>Ver respuestas y justificación tripartita (Preguntas 1–4)</summary>
+<summary>Ver respuestas y justificación (Preguntas 1–6)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* Li et al. (2025) hallaron LVOTO/SAM en $20\text{–}22\%$ de shock séptico ($53\%$ mort) y Chotalia (2026) demostró $46\%$ mort en hiperdinamia. Dobutamina, furosemida y vasodilatadores empeoran gravemente el gradiente subaórtico dinámico.
-2. **Respuesta correcta: B.** *Justificación:* Integra **COMTESS / Lörstad 2026** (con su fe de erratas en *Crit Care* 30:480 — Ítem #14), **Choi 2025**, **TAPSE/PSAP $<0{,}55$** y la **curva en U del GLS de Huespe 2026** (rango óptimo $-23\%$ a $-16\%$).
-3. **Respuesta correcta: C.** *Justificación:* Enumera con rigor los confusores de VExUS (IT, PEEP, PIA, cirrosis), el límite en sepsis (*AIC* 2025, `n=108`) y el hallazgo de Si 2026 ($55\%$ alteración venosa pese a $\text{VCI} < 2\text{ cm}$).
-4. **Respuesta correcta: A.** *Justificación:* Cita exactamente Wang 2025 (`n=17.008`), corrige LUS ($>17$ predice *fracaso* por WIPO) y resume la auditoría crítica de Zhou 2026 ($20/23$ estudios en China, inflación Youden vs Vivier negativo).
-
-5. **Respuesta correcta: C.** *Justificación:* Wang 2025 (`PMID 40853197`); no hay definición consensuada (Aissaoui 2025; Sato 2025); hiperdinámico con 46% de mortalidad (Chotalia 2026); troponina sin valor (Choi 2025).
-6. **Respuesta correcta: B.** *Justificación:* Brault 2023 (`PMID 37638090`): MAPSE $\le 1{,}2$ cm con sensibilidad 0,88 y especificidad 0,63; útil como descarte.
+1. **Respuesta correcta: A.** Es una **obstrucción dinámica del tracto de salida**. Empeora con más contractilidad, menos volumen y menos poscarga, justo lo que proponen B, C y D. E confunde eyección alta con buen gasto: un ventrículo casi vacío puede eyectar el $80\%$ de muy poco. **Evidencia:** en Chauvet 2015 ($n = 218$), el $22\%$ tuvo obstrucción en el shock séptico temprano, con más mortalidad a 28 días ($55\%$ vs $33\%$; `PMID 26082197`). La mayoría respondía a fluidos. **Si persiste:** noradrenalina o vasopresina, control de la taquicardia y, en casos elegidos, un betabloqueante de acción corta con mucha vigilancia. Esto último se apoya en series y reportes (`PMID 41316420`).
+2. **Respuesta correcta: D.** La troponina señala **daño miocárdico**, no su causa. **Evidencia:** en COMTESS, no se relacionó con los índices de la microcirculación coronaria. El $61\%$ tenía disfunción microvascular y el $22\%$ enfermedad coronaria obstructiva no conocida (`PMID 42393752`). Por eso ni A ni B son correctas: no alcanza para indicar el cateterismo, pero tampoco permite olvidarse de las coronarias. C y E tratan un número. **Límite:** COMTESS estudió a 55 pacientes seleccionados para coronariografía, y ese $22\%$ no se aplica a todos los sépticos. Con dolor, ST elevado, arritmia ventricular o alteración segmentaria nueva, la conducta cambia.
+3. **Respuesta correcta: B.** Los números corresponden a un VExUS alto, pero la onda $S$ invertida puede deberse a la **insuficiencia tricuspídea** sola. La alteración de porta y riñón tiene más peso, porque depende menos de la válvula, aunque tampoco es específica. **Los errores:** A salta de una imagen a un tratamiento; C y E descartan un dato útil; D invierte el significado de una cava grande. **La otra trampa:** una cava chica no descarta congestión. En Si 2026, 21 de 38 pacientes con VCI menor de $2\text{ cm}$ tenían alguna alteración en las venas de los órganos (`PMID 41572378`). Integrá ventrículo derecho, presión abdominal, balance y evolución.
+4. **Respuesta correcta: C.** Un aumento de **seis o más líneas B** en cuatro puntos anteriores tuvo sensibilidad y especificidad del $88\%$ para edema inducido por el destete entre las pruebas fallidas (Ferré 2019, `PMID 30863935`). **Los errores:** A y B no explican un aumento difuso y rápido; D es al revés: ver líneas B descarta neumotórax en ese punto; E no se sostiene, porque en las pruebas exitosas fue poco frecuente (2 de 29). **Conducta:** reconectar, tratar la presión y la sobrecarga, y buscar isquemia o disfunción diastólica. **Límite:** fueron 42 pacientes. El cambio importa más que el valor aislado.
+5. **Respuesta correcta: D.** La disfunción cardíaca de la sepsis **cambia con las horas**. **Evidencia:** en un metaanálisis de 65 estudios, la frecuencia máxima se observó dentro de las $48\text{ h}$: sistólica izquierda $33\%$, diastólica $46\%$ y derecha $47\%$, y luego bajó (`PMID 40853197`). Las tres se asociaron a más mortalidad. **Los errores:** A toma una foto como si fuera la película; B llega tarde; C reemplaza una imagen por un marcador que no mide función; E trata sin confirmar. **Para la guardia:** repetí el eco cuando cambia la clínica, anotá la hora y las drogas en curso, y mirá también el ventrículo derecho.
+6. **Respuesta correcta: E.** La función longitudinal puede caer antes que la fracción de eyección. **Evidencia:** en Brault 2023 ($n = 71$), de los pacientes con MAPSE septal menor de $1{,}2\text{ cm}$, el $87\%$ tenía disfunción con strain alterado, y el $60\%$ conservaba la eyección (`PMID 37638090`). **Los errores:** A supone que los dos miden lo mismo; B confunde el MAPSE con el TAPSE; C requiere Doppler; D le da un uso que no tiene. **Límite:** es un estudio chico. La calcificación del anillo, la cirugía mitral y el bloqueo de rama alteran la medida. El hallazgo pide vigilancia, no inotrópicos por sí solo.
 
 </details>
 
 ### 5.2 Casos "Detectá el error de guardia" (2 casos)
 1. **Caso 1 — "Subamos la dobutamina porque la FEVI dio 60%, la troponina dio 500 y sigue con lactato en 5":** Paciente hipovolémico con cavidad VI pequeña y TSVI estrecho cuya presión cae tras cada aumento de inotrópico.
-   - *Error oculto:* no buscó **LVOTO/SAM** por Doppler continuo ($20\text{–}22\%$, Li 2025) y asumió que hs-cTnT alta implica déficit inotrópico isquémico (**COMTESS**: sin relación con IMR/FEVI).
+   - *Error oculto:* no buscó **LVOTO/SAM** por Doppler continuo ($22\%$, Chauvet 2015) y asumió que hs-cTnT alta implica déficit inotrópico isquémico (**COMTESS**: sin relación con IMR/FEVI).
 2. **Caso 2 — "La VCI mide 1,6 cm en la vista subcostal, así que paso 1.000 mL sin mirar porta ni riñón":** Paciente cirrótico/séptico con $\text{PIA } 14\text{ mmHg}$ que comprime la cava intrahepática.
    - *Error oculto:* en **Si et al. (2026)**, el **$55\%$ de los pacientes con $\text{VCI} < 2\text{ cm}$ ya tenían alteración venosa en porta/riñón**; usar la cava comprimida por PIA como patente libre de volumen precipita congestión esplácnica y pulmonar.
 
 ### 5.3 Flashcards de repaso rápido (6 tarjetas)
 1. **¿Qué precisión diagnóstica aporta el protocolo RUSH vs evaluación clínica inicial?** → Sensibilidad **$85\%$**, especificidad **$95\%$**; eleva precisión de **$47\% \to 89\%$**.
-2. **¿Cuál es la frecuencia y mortalidad del LVOTO/SAM en shock séptico (Li 2025)?** → **$20\text{–}22\%$** de los casos, mortalidad **$53\%$**; **prohibido usar inotrópicos $\beta$**.
-3. **¿Cuál es la zona óptima del LVGLS en shock séptico según Huespe 2026?** → Curva en U con óptimo **$-23\%$ a $-16\%$**; peor mortalidad tanto $> -16\%$ como $< -23\%$.
+2. **¿Cuál es la frecuencia y mortalidad del LVOTO/SAM en shock séptico (Chauvet 2015)?** → **$22\%$** de los casos, mortalidad **$55\%$** (vs $33\%$); **prohibido usar inotrópicos $\beta$**.
+3. **¿Cuál es la zona óptima del LVGLS en sepsis según Huespe 2026?** → Entre **$-23\%$ y $-16\%$**, donde hubo menos eventos cardiovasculares mayores en el seguimiento.
 4. **¿Qué demostró COMTESS (Lörstad 2026) sobre la hs-cTnT y la microcirculación coronaria?** → $61\%$ CMD y $22\%$ CAD oculta, pero **hs-cTnT NO correlaciona con IMR ($P=0{,}899$), MRR ($P=0{,}987$) ni FEVI**.
 5. **¿Qué indican TAPSE/PSAP < 0,55 y EPSS > 9,5 mm?** → Desacoplamiento **VD-arteria pulmonar** (`TAPSE/PSAP < 0,55`) y FEVI severamente deprimida (`EPSS > 9,5 mm`, $\text{LR } 9{,}5$).
 6. **¿Qué LUS score predice WIPO en el destete y cuáles son los confusores de VExUS?** → LUS **$> 17$** (un **aumento** de $\ge 6$ líneas B durante la prueba: S/E $88\%$); VExUS confundido por **IT severa, PEEP alta, PIA elevada y cirrosis**.
