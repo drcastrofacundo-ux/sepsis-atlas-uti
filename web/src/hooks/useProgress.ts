@@ -16,6 +16,23 @@ export interface ProgressStore {
 
 const STORAGE_KEY = 'sepsis_atlas_uti_progress_v1';
 
+// Modulos cuyas preguntas se reescribieron: una respuesta guardada antes de esta
+// fecha corresponde a otra version y se descarta para no mostrar un acierto falso.
+const MCQS_REESCRITAS: Record<string, string> = {
+  M12: '2026-12-13T18:32:00.000Z',
+};
+
+function descartarRespuestasViejas(
+  answers: Record<string, McqAnswerState>
+): Record<string, McqAnswerState> {
+  return Object.fromEntries(
+    Object.entries(answers).filter(([id, a]) => {
+      const corte = MCQS_REESCRITAS[id.split('-')[0]];
+      return !corte || (a.answeredAt ?? '') >= corte;
+    })
+  );
+}
+
 const EMPTY_STORE: ProgressStore = {
   mcqAnswers: {},
   reviewedCases: {},
@@ -29,7 +46,7 @@ function loadInitialStore(): ProgressStore {
     if (!raw) return EMPTY_STORE;
     const parsed = JSON.parse(raw) as Partial<ProgressStore>;
     return {
-      mcqAnswers: parsed.mcqAnswers ?? {},
+      mcqAnswers: descartarRespuestasViejas(parsed.mcqAnswers ?? {}),
       reviewedCases: parsed.reviewedCases ?? {},
       masteredFlashcards: parsed.masteredFlashcards ?? {},
       visitedModules: parsed.visitedModules ?? {},

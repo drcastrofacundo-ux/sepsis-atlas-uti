@@ -38,7 +38,7 @@ En el shock indiferenciado, el protocolo **RUSH** (*Rapid Ultrasound for Shock a
 1. **La Bomba (corazón):** actividad contráctil global (visual + **EPSS**: una distancia del punto E mitral al septo **$> 9{,}5\text{ mm}$** tiene $\text{LR } 9{,}5$ para FEVI severamente reducida), derrame pericárdico/taponamiento, tamaño y función del **ventrículo derecho ($\text{VD}$)** ($\text{TAPSE} < 15\text{–}17\text{ mm}$, cambio de área fraccional $\text{FAC} < 35\%$, relación $\text{VD/VI} > 1{,}0$ y rectificación septal — **signo de la D** en eje corto). En SDRA, la disfunción aguda del VD afecta al **$\sim 30\%$** ($\text{OR } 2{,}49$).
 2. **El Tanque (precarga y fugas):** diámetro y colapsabilidad de VCI (solo evaluable como puerta de entrada y con extremos), líquido libre peritoneal/pleural y **ultrasonido pulmonar**:
    - **Protocolo BLUE:** precisión diagnóstica del **$90{,}5\%$** en insuficiencia respiratoria aguda (perfiles A, B, C, A/B).
-   - **LUS score ($0\text{–}36$ puntos en 12 zonas):** cuantifica pérdida de aireación; en falla de destete por edema pulmonar inducido por desvinculación (**WIPO**), un score **$> 17$** predice fracaso, y hallar **$\ge 6$ líneas B bilaterales** ofrece sensibilidad/especificidad del **$88\%$**.
+   - **LUS score ($0\text{–}36$ puntos en 12 zonas):** cuantifica pérdida de aireación; en falla de destete por edema pulmonar inducido por desvinculación (**WIPO**), un score **$> 17$** predice fracaso, y un **aumento de $\ge 6$ líneas B** entre el inicio y el final de la prueba, en cuatro puntos anteriores, tuvo sensibilidad y especificidad del **$88\%$** entre las pruebas fallidas (Ferré 2019, `PMID 30863935`). Cuenta el cambio, no un número aislado.
 3. **Las Tuberías (grandes vasos):** aorta abdominal (aneurisma/disección) y compresión venosa femoral/poplítea (TEP/TVP).
 
 ### 1.2 Medición cuantitativa de flujo: TSVI y VTI
@@ -194,7 +194,7 @@ Como el diámetro del anillo aórtico ($\text{TSVI}$) no cambia de un minuto a o
 3. **¿Cuál es la zona óptima del LVGLS en shock séptico según Huespe 2026?** → Curva en U con óptimo **$-23\%$ a $-16\%$**; peor mortalidad tanto $> -16\%$ como $< -23\%$.
 4. **¿Qué demostró COMTESS (Lörstad 2026) sobre la hs-cTnT y la microcirculación coronaria?** → $61\%$ CMD y $22\%$ CAD oculta, pero **hs-cTnT NO correlaciona con IMR ($P=0{,}899$), MRR ($P=0{,}987$) ni FEVI**.
 5. **¿Qué indican TAPSE/PSAP < 0,55 y EPSS > 9,5 mm?** → Desacoplamiento **VD-arteria pulmonar** (`TAPSE/PSAP < 0,55`) y FEVI severamente deprimida (`EPSS > 9,5 mm`, $\text{LR } 9{,}5$).
-6. **¿Qué LUS score predice WIPO en el destete y cuáles son los confusores de VExUS?** → LUS **$> 17$** ($\ge 6$ líneas B bilaterales S/E $88\%$); VExUS confundido por **IT severa, PEEP alta, PIA elevada y cirrosis**.
+6. **¿Qué LUS score predice WIPO en el destete y cuáles son los confusores de VExUS?** → LUS **$> 17$** (un **aumento** de $\ge 6$ líneas B durante la prueba: S/E $88\%$); VExUS confundido por **IT severa, PEEP alta, PIA elevada y cirrosis**.
 7. **¿Qué predice la curva en U del GLS de Huespe 2026?** → Eventos cardiovasculares mayores en el seguimiento (zona de menor riesgo −23% a −16%), no mortalidad en la internación.
 
 ---
