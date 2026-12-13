@@ -75,8 +75,9 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
   - **PROWESS-SHOCK (2012):** drotrecogina alfa activada (proteína C recombinante) fue neutra a 28 y 90 días y retirada del mercado.
   - **SCARLET (Vincent 2019):** trombomodulina alfa recombinante en coagulopatía séptica resultó globalmente neutra en mortalidad a 28 d ($p = 0{,}318$).
 - **Sentencia actualizada — Wang et al. 2026 (Metaanálisis de 18 ECAs, `n = 8.053`):**
-  - **Mortalidad global en sepsis:** reducción pequeña (**$\text{RR } 0{,}92$**; IC95% $0{,}86\text{–}0{,}98$; $p = 0{,}02$; $I^2 = 3\%$), traccionada por fármacos que no tenemos (antitrombina fue el único con señal propia; gabexato). No es "neutra", pero tampoco es una indicación.
-  - **Subgrupo con CID basal — 6 ECAs y apenas $n = 356$ randomizados en toda la literatura:** $\text{RR } 0{,}87$ (IC95% $0{,}62\text{–}1{,}22$). Ese IC no dice "no funciona": dice "no sabemos". La doctrina de "anticoagular solo al CID+" descansa sobre menos pacientes que un brazo de ARISS.
+  - **Mortalidad global en sepsis:** reducción pequeña (**$\text{RR } 0{,}92$**; IC95% $0{,}86\text{–}0{,}98$; $p = 0{,}02$; $I^2 = 3\%$), con la antitrombina como único fármaco con reducción significativa por separado (sin diferencias demostradas entre fármacos). En números absolutos: $27{,}8\%$ vs $30{,}1\%$. No es "neutra", pero tampoco es una indicación.
+  - **Subgrupo con CID basal — 6 ECAs y apenas $n = 356$ randomizados en este metaanálisis:** $\text{RR } 0{,}87$ (IC95% $0{,}62\text{–}1{,}22$). Ese IC no dice "no funciona": dice "no sabemos". La doctrina de "anticoagular solo al CID+" descansa sobre pocos pacientes.
+  - **No todos los metaanálisis coinciden:** Umemura 2016 (24 ECAs, $n = 14.767$; `PMID 26670422`) encontró lo inverso: sin beneficio en la sepsis global y con menor mortalidad en la CID séptica ($\text{RR } 0{,}72$; IC95% $0{,}62\text{–}0{,}85$). Wang excluyó los esquemas combinados. Esa discordancia es parte de por qué la pregunta sigue abierta en CID.
   - **Reversión del score de CID:** $\text{RR } 1{,}62$ — mejora un desenlace de laboratorio sin traducirse en supervivencia.
   - **Seguridad:** aumento significativo de **sangrado ($\text{RR } 1{,}32$**; 12 ECAs, $n = 7.947$). Es el efecto más robusto y reproducible de anticoagular en sepsis.
   - *Conclusión clínica 2026:* fuera de indicaciones tromboembólicas confirmadas (TEP, TVP, válvula mecánica, ECMO) o ensayos experimentales, **no está recomendada la anticoagulación terapéutica sistémica para tratar sepsis, SIC ni CID**.
@@ -113,7 +114,7 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 ## 3. Mitos vs. Evidencia — Cómo NO sobreinterpretarlo
 
 1. **Mito: "Cumple SIC ≥ 4 al ingreso → hay que anticoagular con heparina a dosis plena o antitrombina para evitar trombosis renal."**
-   - **Realidad (Wang 2026; Kiya 2025):** la mitad de los pacientes con SIC basal sobrevive sin CID ni anticoagulación (especificidad $0{,}49$), y el metaanálisis de 18 ECAs ($n=8.053$) mostró neutralidad en mortalidad global ($\text{RR } 0{,}92$) y en subgrupo CID ($\text{RR } 0{,}87$ NS) con **$\text{RR } 1{,}32$ de sangrado mayor**.
+   - **Realidad (Wang 2026; Kiya 2025):** la mitad de los pacientes con SIC basal sobrevive sin CID ni anticoagulación (especificidad $0{,}49$), y el metaanálisis de 18 ECAs ($n=8.053$) mostró una reducción pequeña de la mortalidad global ($\text{RR } 0{,}92$; IC95% $0{,}86\text{–}0{,}98$), un resultado no concluyente en el subgrupo con CID ($\text{RR } 0{,}87$; $0{,}62\text{–}1{,}22$) y **más sangrado ($\text{RR } 1{,}32$)**. No alcanza para indicar anticoagulación terapéutica.
 2. **Mito: "Tiene 38.000 plaquetas/mm³ y está en UCI séptico: suspendo automáticamente la profilaxis con enoxaparina/heparina."**
    - **Realidad (Chen 2026):** en ausencia de sangrado activo, mantener profilaxis entre $30.000\text{–}50.000/\text{mm}^3$ asoció **$\text{aHR } 0{,}51$**; evaluar sangrado clínico, no suspender por reflejo ante $<50\text{k}$ (bajo $30\text{k}$ o sangrado, usar profilaxis mecánica).
 3. **Mito: "El score SIC clásico usa plaquetas, INR y solo el puntaje SOFA cardiovascular."**
@@ -129,7 +130,7 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 
 - **Nombre UI:** *Simulador Integrado de Coagulopatía Séptica (SIC vs. SIC-2), Trayectoria Días 1–3 y Decisor de Seguridad Hemostática*
 - **Controles:** `Plaquetas día 1` y `Plaquetas día 3` ($10\text{k–}350\text{k}$), `INR` ($0{,}9\text{–}3{,}0$), `Fibrinógeno` ($50\text{–}600\text{ mg/dL}$), `Dímero-D` ($0{,}2\text{–}20\ \mu\text{g/mL}$), `SOFA 4 órganos` ($0\text{–}16$), `AST/ALT > 10× (Shock Liver)`, `Actividad Antitrombina (%)` ($20\text{–}120\%$), `Esquistocitos / Exposición heparina día 5–10`.
-- **Salidas:** cálculo paralelo de **SIC clásico ($\ge 4$)**, **SIC-2 (Iba 2026)**, **ISTH Overt DIC ($\ge 5$)**, alerta de **trayectoria Kiya 2025**, advertencia de resistencia a heparina ($\text{AT} < 50\%$), riesgo de **SPG** si CID + *shock liver*, y guía de tromboprofilaxis **Chen 2026 ($30\text{k–}50\text{k}$)** frente a prohibición de anticoagulación terapéutica empírica (**Wang 2026**).
+- **Salidas:** cálculo paralelo de **SIC clásico ($\ge 4$)**, **SIC-2 (Iba 2026)**, **ISTH Overt DIC ($\ge 5$)**, alerta de **trayectoria Kiya 2025**, advertencia de resistencia a heparina ($\text{AT} < 50\%$), riesgo de **SPG** si CID + *shock liver*, y guía de tromboprofilaxis **Chen 2026 ($30\text{k–}50\text{k}$)** y aviso de no anticoagular en dosis terapéutica sin trombosis (**Wang 2026**).
 - **SVG:** capilar séptico mostrando fibrinogénesis por $\text{FT}$ endotelial, malla **NET $>50\ \mu\text{m}$** ($\text{CitH3}/\text{MPO}$), bloqueo por **$\text{PAI-1}$** y depleción de $\text{AT}/\text{PC}$.
 
 ---
@@ -140,7 +141,7 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 
 **Pregunta 1.** Paciente séptico en día 2 con plaquetas $85.000/\text{mm}^3$, INR $1{,}45$, fibrinógeno $240\text{ mg/dL}$, dímero-D $3{,}8\ \mu\text{g/mL}$ y puntaje SOFA de 4 órganos de $7$ puntos, sin eventos tromboembólicos ni sangrado activo. Su residente consulta si debe iniciar infusión de heparina a dosis terapéutica plena o trombomodulina para frenar la coagulopatía inducida por sepsis (SIC). A la luz de **Kiya (2025)** y **Wang et al. (2026)**, ¿qué responde usted?
 - A) Sí, porque cumplir $\text{SIC} \ge 4$ en día 2 predice mortalidad $>95\%$ con especificidad del $98\%$ y la anticoagulación terapéutica reduce la mortalidad un $30\%$ en ECAs.
-- B) No debe indicarse anticoagulación terapéutica empírica por SIC/CID aislada: en **Kiya 2025** la SIC mostró especificidad de apenas $0{,}49$ (importa la trayectoria días 1–3) y en el metaanálisis **Wang 2026** ($18$ ECAs, `n=8.053`) los anticoagulantes no redujeron la mortalidad global ($\text{RR } 0{,}92$) ni en CID ($\text{RR } 0{,}87$ NS) pero sí aumentaron el **sangrado mayor ($\text{RR } 1{,}32$)**.
+- B) No debe indicarse anticoagulación terapéutica empírica por SIC/CID aislada: en **Kiya 2025** la SIC mostró especificidad de apenas $0{,}49$ (importa la trayectoria días 1–3) y en el metaanálisis **Wang 2026** ($18$ ECAs, `n=8.053`) la reducción de mortalidad global fue pequeña ($\text{RR } 0{,}92$), no concluyente en CID ($\text{RR } 0{,}87$; IC95% $0{,}62\text{–}1{,}22$) y con más **sangrado ($\text{RR } 1{,}32$)**.
 - C) Se debe iniciar trombomodulina recombinante porque SCARLET demostró reducción de mortalidad del $20\%$ en todos los casos.
 - D) El score SIC evalúa únicamente las plaquetas y el INR, sin ningún componente de disfunción orgánica en su versión clásica.
 - E) Está indicada profilaxis doble con aspirina + heparina plena mientras el fibrinógeno supere $200\text{ mg/dL}$.
@@ -184,12 +185,12 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 <details>
 <summary>Ver respuestas y justificación tripartita (Preguntas 1–4)</summary>
 
-1. **Respuesta correcta: B.** *Justificación:* Integra **Kiya 2025** ($S\ 0{,}71 / E\ 0{,}49$, mejora con trayectoria días 1–3 hasta $\text{AUC } 0{,}79$) y **Wang 2026** (`n=8.053`, global $\text{RR } 0{,}92$, CID $\text{RR } 0{,}87$ NS, sangrado $\text{RR } 1{,}32$). Descarta SCARLET (negativo) y corrige la composición del SIC (4 órganos SOFA).
+1. **Respuesta correcta: B.** *Justificación:* Integra **Kiya 2025** ($S\ 0{,}71 / E\ 0{,}49$, mejora con trayectoria días 1–3 hasta $\text{AUC } 0{,}79$) y **Wang 2026** (`n=8.053`, reducción global pequeña: $\text{RR } 0{,}92$, IC95% $0{,}86\text{–}0{,}98$; CID no concluyente: $\text{RR } 0{,}87$; sangrado $\text{RR } 1{,}32$). Descarta SCARLET (negativo) y corrige la composición del SIC (4 órganos SOFA).
 2. **Respuesta correcta: B.** *Justificación:* Chen 2026 (`n=938`) mostró $\text{aHR } 0{,}51$ manteniendo profilaxis en $30\text{k–}50\text{k}$ plaquetas sin sangrado. **SIC-2 (Iba 2026)** precisamente *elimina* SOFA ($\text{AUC } 0{,}850$ vs $0{,}854$). Hay $0$ ECAs humanos positivos anti-NET (Retter 2025).
 3. **Respuesta correcta: B.** *Justificación:* Describe fielmente la fisiopatología de la SPG (CID + fallo hepático isquémico con colapso de proteína C/AT + vasoconstricción/bajo flujo) y previene el error fatal de dejar la PAM en $42\text{ mmHg}$.
 4. **Respuesta correcta: B.** *Justificación:* Día 5–10 de heparina + caída $>50\%$ + nueva trombosis sin consumo típico de CID obliga a descartar **HIT (4Ts)** antes que etiquetar como SIC.
 
-5. **Respuesta correcta: B.** *Justificación:* La señal global viene de fármacos no disponibles (antitrombina, gabexato); el efecto más reproducible es el sangrado. No anticoagular terapéuticamente por un SIC $\ge 4$.
+5. **Respuesta correcta: B.** *Justificación:* La reducción global es pequeña ($27{,}8\%$ vs $30{,}1\%$), la antitrombina fue el único fármaco con efecto significativo por separado y el sangrado aumentó. El dato en CID es no concluyente, no negativo. No anticoagular terapéuticamente por un SIC $\ge 4$.
 6. **Respuesta correcta: C.** *Justificación:* Cohorte de 419 sépticos (*World J Emerg Med* 2024, `PMID 38855376`). El SIC tiene sensibilidad 0,71 y especificidad 0,49 para mortalidad (Kiya 2025).
 
 </details>
@@ -203,7 +204,7 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 ### 5.3 Flashcards de repaso rápido (5 tarjetas)
 1. **¿Qué elimina y qué rendimiento logra el score SIC-2 (Iba 2026, `PMID 42498136`)?** → Elimina el cálculo de **SOFA multiorgánico** manteniendo rendimiento casi idéntico para CID (**$\text{AUC } 0{,}850$ vs $0{,}854$**).
 2. **¿Por qué un solo valor de SIC al día 1 es insuficiente (Kiya 2025, `n = 9.319`)?** → Tiene especificidad **$0{,}49$** (la mitad sobrevive); evaluar **trayectoria días 1–3** sube el AUC de **$0{,}62 \to 0{,}79$**.
-3. **¿Qué concluyó Wang et al. (2026, 18 ECAs, `n = 8.053`) sobre anticoagulantes en sepsis y CID?** → Neutro en mortalidad global ($\text{RR } 0{,}92$) y en subgrupo CID ($\text{RR } 0{,}87$ NS), con **más sangrado mayor ($\text{RR } 1{,}32$)**.
+3. **¿Qué concluyó Wang et al. (2026, 18 ECAs, `n = 8.053`) sobre anticoagulantes en sepsis y CID?** → **Reducción pequeña** de la mortalidad global ($\text{RR } 0{,}92$; IC95% $0{,}86\text{–}0{,}98$), **no concluyente en CID** ($\text{RR } 0{,}87$; $n = 356$) y **más sangrado** ($\text{RR } 1{,}32$). No cambia la conducta: no anticoagular en dosis terapéutica por SIC o CID sin trombosis.
 4. **¿Qué mostró Chen et al. (2026) respecto a tromboprofilaxis con plaquetas $30.000\text{–}50.000/\text{mm}^3$?** → Mantener profilaxis farmacológica (sin sangrado activo) asoció **$\text{aHR } 0{,}51$** de menor mortalidad.
 5. **¿Cuál es la causa real de la Gangrena Periférica Simétrica (SPG)?** → **CID microtrombótica + depleción de proteína C/AT por *shock liver* + hipoperfusión/vasopresor** (no solo dosis de noradrenalina).
 6. **¿Qué pasó con la DNasa sola en modelos murinos de sepsis?** → Bajó los NETs pero aumentó la carga bacteriana; solo con antibiótico mejoró la sobrevida: la inmunotrombosis es defensa antes que patología.
@@ -216,7 +217,7 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 2. **Kiya GT et al.** A comparison of DIC scoring systems and their performance to predict mortality in sepsis (meta-analysis, 21 estudios, $n=9.319$). *PLoS One*. 2025;20(1):e0315797. `PMID 39821194`. Trayectoria del SIC días 1–3 ($n=419$): *World J Emerg Med* 2024, `PMID 38855376`.
 3. **Retter A et al.** NETosis ($>50\ \mu\text{m}$), CitH3, MPO, and PAI-1 fibrinolytic shutdown in sepsis. 2025.
 4. **Abe T et al.** Complement system activation through the alternative pathway associates with DIC to increase mortality in sepsis ($n=49$). 2025. `PMID 39952229` (revista y volumen sin verificar).
-5. **Wang Q et al.** Efficacy and safety of anticoagulant therapy in patients with sepsis: meta-analysis of 18 RCTs ($n=8.053$). *Thromb J*. 2026;24:4. DOI 10.1186/s12959-025-00812-x (sin PMID obtenido).
+5. **Wang Q et al.** Efficacy and safety of anticoagulant therapy in patients with sepsis: meta-analysis of 18 RCTs ($n=8.053$). *Thromb J*. 2026;24:4. DOI 10.1186/s12959-025-00812-x. `PMID 41331689`. **Umemura Y et al.** Anticoagulant therapy in three specific populations with sepsis: meta-analysis of RCTs. *J Thromb Haemost*. 2016. `PMID 26670422`.
 6. **Vincent JL et al. (SCARLET, *JAMA* 2019); Warren BL (KyberSept, *JAMA* 2001); Jaimes F (HETRASE, *Crit Care* 2009); Ranieri VM (PROWESS-SHOCK, *NEJM* 2012).**
 7. **Chen et al.** Pharmacologic thromboprophylaxis in septic patients with thrombocytopenia $30\text{–}50 \times 10^9/\text{L}$ ($n=938$, $\text{aHR } 0.51$). 2026.
 8. **Iba T, Helms J, Levy JH.** Sepsis-induced coagulopathy (SIC) in the management of sepsis. *Ann Intensive Care*. 2024;14(1):148. `PMID 39302568`.
@@ -231,4 +232,5 @@ Cuando la inflamación se descontrola sistémicamente, el proceso pierde localiz
 
 ### Registro de correcciones de auditoría (`00-matriz-fuentes.md`)
 - **Ítem #8b:** Corregida la descripción errónea del score SIC clásico como "plaquetas + INR + SOFA CV"; documentado su uso real de **4 órganos del SOFA** (respiratorio, cardiovascular, hepático y renal) y añadido **SIC-2 (Iba 2026)** que prescinde del SOFA con AUC $0{,}850$.
-- **Auditoría terapéutica:** Remarcada la ausencia de ECAs humanos positivos anti-NET (**Retter 2025**) y la contraindicación de anticoagulación terapéutica rutinaria en SIC/CID según **Wang 2026**.
+- **Auditoría terapéutica:** Remarcada la ausencia de ECAs humanos positivos anti-NET (**Retter 2025**) y que la anticoagulación terapéutica rutinaria no está recomendada en SIC/CID sin trombosis.
+- **Wang 2026 (2026-12-13):** Unificado en todo el módulo. La mortalidad global bajó poco ($\text{RR } 0{,}92$, significativo), no fue neutra, y el sangrado informado es total, no "mayor".
