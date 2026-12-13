@@ -1324,25 +1324,28 @@ assert.ok(!/28,6% en hipertensos/.test(JSON.stringify([optp.alerts, optpHta.aler
   assert.deepEqual(vacios, [], `Casos sin resolucion: ${vacios.join(', ')}`);
 }
 
-// Examen M12: ni la letra ni el largo pueden delatar la respuesta correcta.
+// Preguntas ya revisadas: ni la letra ni el largo pueden delatar la correcta.
 {
   const { readFileSync: leer } = await import('node:fs');
   const datos = JSON.parse(leer(new URL('../src/data/generated/modules.json', import.meta.url), 'utf8'));
-  const preguntas = datos.find((m) => m.id === 'M12').mcqs;
-  assert.equal(preguntas.length, 10, 'M12 debe tener 10 preguntas');
-  let masLarga = 0;
-  for (const letra of 'ABCDE') {
-    const n = preguntas.filter((q) => q.correcta === letra).length;
-    assert.equal(n, 2, `M12: la letra ${letra} es correcta ${n} veces`);
+  const REVISADOS = { M12: 10, M01: 6 };
+  for (const [id, total] of Object.entries(REVISADOS)) {
+    const preguntas = datos.find((m) => m.id === id).mcqs;
+    assert.equal(preguntas.length, total, `${id} debe tener ${total} preguntas`);
+    for (const letra of 'ABCDE') {
+      const n = preguntas.filter((q) => q.correcta === letra).length;
+      assert.ok(n >= Math.floor(total / 5) && n <= Math.ceil(total / 5), `${id}: la letra ${letra} es correcta ${n} veces`);
+    }
+    let masLarga = 0;
+    for (const q of preguntas) {
+      assert.ok(q.justificacion.length > 200, `${q.id} sin justificacion`);
+      const largos = q.opciones.map((o) => o.texto.length);
+      const correcta = q.opciones.find((o) => o.letra === q.correcta).texto.length;
+      if (correcta === Math.max(...largos) && largos.filter((l) => l === correcta).length === 1) masLarga += 1;
+      assert.ok(Math.max(...largos) <= 1.4 * Math.min(...largos), `${q.id}: opciones de largo muy desigual`);
+    }
+    assert.ok(masLarga <= Math.ceil(total * 0.3), `${id}: la correcta es la mas larga en ${masLarga} preguntas`);
   }
-  for (const q of preguntas) {
-    assert.ok(q.justificacion.length > 200, `${q.id} sin justificacion`);
-    const largos = q.opciones.map((o) => o.texto.length);
-    const correcta = q.opciones.find((o) => o.letra === q.correcta).texto.length;
-    if (correcta === Math.max(...largos) && largos.filter((l) => l === correcta).length === 1) masLarga += 1;
-    assert.ok(Math.max(...largos) <= 1.4 * Math.min(...largos), `${q.id}: opciones de largo muy desigual`);
-  }
-  assert.ok(masLarga <= 3, `M12: la correcta es la mas larga en ${masLarga} preguntas`);
 }
 
 console.log(

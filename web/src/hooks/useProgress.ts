@@ -20,6 +20,7 @@ const STORAGE_KEY = 'sepsis_atlas_uti_progress_v1';
 // fecha corresponde a otra version y se descarta para no mostrar un acierto falso.
 const MCQS_REESCRITAS: Record<string, string> = {
   M12: '2026-12-13T18:32:00.000Z',
+  M01: '2026-12-13T22:29:00.000Z',
 };
 
 function descartarRespuestasViejas(

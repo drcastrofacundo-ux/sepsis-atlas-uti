@@ -217,9 +217,9 @@ Como el diámetro del anillo aórtico ($\text{TSVI}$) no cambia de un minuto a o
 14. **Habib T et al.** TAPSE in septic shock. *J Anesth Analg Crit Care*. 2025;5:24. `PMID 40307938` (AUC probablemente sobreestimado).
 15. **Zhao F et al.** Levosimendan vs dobutamine in septic cardiomyopathy (RCT, $n=50$). *Front Cardiovasc Med*. 2025;12:1641604. DOI 10.3389/fcvm.2025.1641604. **Rodríguez EE et al.** Levosimendan vs dobutamine, meta-analysis with TSA. *J Clin Med*. 2025;14(15):5496 (MDPI; solo como fondo).
 16. **Ford VJ et al.** Myocyte damage and mass loss in septic cardiomyopathy. *bioRxiv* 2025. `PMID 40747418` (**preprint, modelo animal, no revisado por pares**).
-17. **Wu Z et al.** Long-term cardiovascular outcomes in adult sepsis survivors (meta-analysis). *World J Emerg Med*. 2025;16(5):423-430. DOI 10.5847/wjem.j.1920-8642.2025.098 (sin PMID confirmado).
+17. **Wu Z et al.** Long-term cardiovascular outcomes in adult sepsis survivors (meta-analysis). *World J Emerg Med*. 2025;16(5):423-430. DOI 10.5847/wjem.j.1920-8642.2025.098 `PMID 40979787`.
 
-> Fuente de la sección 2.3: síntesis propia *Disfunción miocárdica séptica 2024–2026* (bóveda, 2026-08-06), con su estado de verificación: la mayoría verificada por abstract; Ford es preprint; Wu sin PMID.
+> Fuente de la sección 2.3: síntesis propia *Disfunción miocárdica séptica 2024–2026* (bóveda, 2026-08-06), con su estado de verificación: la mayoría verificada por abstract; Ford es preprint.
 
 ### Registro de correcciones de auditoría (`00-matriz-fuentes.md`)
 - **Ítem #14:** Corregido el dogma tradicional de la troponina integrando **COMTESS / Lörstad 2026** con su fe de erratas oficial (*Crit Care* 30:480) y **Choi 2025**: hs-cTnT no refleja $\text{IMR}$, $\text{MRR}$ ni FEVI, siendo superada por **LVGLS en curva U (Huespe 2026)** y **$\text{TAPSE}/\text{PSAP} < 0{,}55$**.
