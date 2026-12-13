@@ -1316,6 +1316,14 @@ const optp = simulateM05(M05_PRESETS.find((p) => p.id === 'anciano_rigido').inpu
 const optpHta = simulateM05({ ...M05_PRESETS[0].inputs, pas: 100, pad: 52, htaCronica: true });
 assert.ok(!/28,6% en hipertensos/.test(JSON.stringify([optp.alerts, optpHta.alerts])), 'M05 OPTPRESS: 39,3 vs 28,6 es la poblacion general');
 
+// Contenido: ningun caso puede quedar sin explicacion al revelarlo.
+{
+  const { readFileSync: leer } = await import('node:fs');
+  const datos = JSON.parse(leer(new URL('../src/data/generated/modules.json', import.meta.url), 'utf8'));
+  const vacios = datos.flatMap((m) => m.casosError).filter((c) => !c.resolucion?.trim()).map((c) => c.id);
+  assert.deepEqual(vacios, [], `Casos sin resolucion: ${vacios.join(', ')}`);
+}
+
 console.log(
   `OK verify-engines: M03(ALI=${aliA.aliDirecto}/IFC=${aliA.ifcPalacios}), M05(VNERi=${m05Bit.vneri?.toFixed(2)}, PIA block=OK, Guyton punto sobre ambas curvas), M09(ARC ${m09Cont.pctFt4xMic_24_48.toFixed(0)}% vs ${m09Bolus.pctFt4xMic_24_48.toFixed(0)}%, Cefepime trough=${cefLra.troughTotal48h.toFixed(1)} mg/L), M14(hemocultivos ${m14Ok.rendimientoFinal.toFixed(1)}% vs ${m14Mal.rendimientoFinal.toFixed(1)}%), M15(PCP=${m15Trampa.pcpKg.toFixed(0)} kg, VT=${m15Trampa.vtPorKgPcp.toFixed(1)} mL/kg, cor pulmonale ${m15Vd.corPulmonale.puntaje}/4), M16(NDM ${m16Ndm.activas.length} activas / ${m16Ndm.noActivas.length} no activas), M17(${m17Shock.kcalKgDia} kcal/kg en shock, basal ${m17Trans.basalUi} U, PACER plaquetas=${m17Pacer.transfundirPlaquetas}), M18(qSOFA ${m18Emb.qsofa} vs qSOFA-P ${m18Emb.qsofaP} en la embarazada, PAM anciano=${m18Anc.pam.toFixed(0)}), M19(Caso 1 → ${m19Caso1.subtipo.nombre}, ${activas.length}/5 banderas), M20(codificación 30%→${m20Cod.mortalidadAparente.toFixed(0)}%, Epic ${m20Epic.alertasPorSepsisDetectada.toFixed(1)} alertas/sepsis), Glosario(${Object.keys(GLOSARIO).length} siglas, ${clavesPedidas} referencias desde los simuladores)`
 );
